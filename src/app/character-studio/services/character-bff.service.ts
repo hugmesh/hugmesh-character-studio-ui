@@ -51,6 +51,26 @@ export class CharacterBffService {
   private readonly session = inject(SessionService);
   private readonly base = '/bff/user';
 
+  /** Where the Owncast remote's federation entry is served. The fe-gateway gates it
+   *  with the same route-access row as the `/owncast/**` pages (ROLE_OWNCAST). */
+  static readonly OWNCAST_ENTRY = '/owncast/remoteEntry.json';
+
+  /**
+   * Whether this session can open the Owncast remote (hugmesh-generator#619). Asks the
+   * gateway for the remote's entry file, which route access gates exactly like the
+   * remote's pages: a 2xx means the pages open too. A 403, any other answer, a network
+   * error or no answer within the load bound reads as "no", so a link to the remote is
+   * only offered when following it lands on the remote rather than on the refusal.
+   */
+  async canOpenOwncast(): Promise<boolean> {
+    try {
+      const res = await this.getBounded(CharacterBffService.OWNCAST_ENTRY);
+      return res.ok;
+    } catch {
+      return false;
+    }
+  }
+
   /** Persist the active character definition (subject derived server-side). */
   async saveDefinition(def: VnCharacter): Promise<void> {
     const res = await fetch(`${this.base}/vn-character`, {

@@ -127,3 +127,40 @@ describe('ExportPanelComponent — export fidelity + status mapping', () => {
     expect(component.status()).toBe('Avatar export failed.');
   });
 });
+
+/**
+ * "Go live as an avatar" only for a session that can open Owncast
+ * (hugmesh-generator#619). The link is a full-page navigation to the Owncast remote;
+ * without access it only ever led to a refusal.
+ */
+describe('ExportPanelComponent — Go live link follows Owncast access', () => {
+  const pack: PartManifest = {
+    packId: 'p', version: '1', displayName: 'P', canvas: { width: 10, height: 10 },
+    slots: [{ slot: 'body', zOrder: 0, required: true, anchor: { x: 0, y: 0 },
+              parts: [{ id: 'b', displayName: 'B', file: 'b.svg' }] }],
+  };
+
+  async function render(access: boolean): Promise<ComponentFixture<ExportPanelComponent>> {
+    await TestBed.configureTestingModule({ imports: [ExportPanelComponent] }).compileComponents();
+    spyOn(TestBed.inject(CharacterBffService), 'canOpenOwncast').and.resolveTo(access);
+    TestBed.inject(CharacterStateService).init(pack, undefined, []);
+    const f = TestBed.createComponent(ExportPanelComponent);
+    f.componentRef.setInput('pack', pack);
+    f.detectChanges();
+    await f.whenStable();
+    f.detectChanges();
+    return f;
+  }
+
+  it('shows the link, pointing at the avatar cam, when the gateway allows Owncast', async () => {
+    const link = (await render(true)).nativeElement.querySelector('[data-testid="cs-go-live"]');
+    expect(link).not.toBeNull();
+    expect(link.getAttribute('href')).toBe('/owncast/avatar-cam');
+  });
+
+  it('leaves the link out when the session cannot open Owncast', async () => {
+    const f = await render(false);
+    expect(f.nativeElement.querySelector('[data-testid="cs-go-live"]')).toBeNull();
+    expect(f.nativeElement.querySelector('[data-testid="cs-export-download"]')).not.toBeNull();
+  });
+});

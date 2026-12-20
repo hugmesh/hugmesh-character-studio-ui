@@ -95,3 +95,51 @@ describe('CharacterBffService — bounded restore GET', () => {
     expect(got).toBeNull();
   }));
 });
+
+/**
+ * OWNCAST ACCESS PROBE (hugmesh-generator#619): "Go live as an avatar" is a full-page
+ * navigation to `/owncast/avatar-cam`. A member without ROLE_OWNCAST used to follow it
+ * straight into a refusal. The probe asks for the remote's entry file, which route
+ * access gates exactly like its pages, and only a 2xx counts as access.
+ */
+describe('CharacterBffService — canOpenOwncast', () => {
+  let service: CharacterBffService;
+
+  beforeEach(() => {
+    TestBed.configureTestingModule({});
+    service = TestBed.inject(CharacterBffService);
+  });
+
+  it('asks for the Owncast remote entry and answers true on a 2xx', async () => {
+    const fetchSpy = spyOn(window, 'fetch').and.resolveTo(new Response('{}', { status: 200 }));
+    expect(await service.canOpenOwncast()).toBeTrue();
+    expect(fetchSpy.calls.mostRecent().args[0]).toBe('/owncast/remoteEntry.json');
+    expect((fetchSpy.calls.mostRecent().args[1] as RequestInit).signal).toBeDefined();
+  });
+
+  it('answers false on the gateway refusal (403)', async () => {
+    spyOn(window, 'fetch').and.resolveTo(new Response(null, { status: 403 }));
+    expect(await service.canOpenOwncast()).toBeFalse();
+  });
+
+  it('answers false when the remote is not served (404) or the request fails', async () => {
+    const spy = spyOn(window, 'fetch').and.resolveTo(new Response(null, { status: 404 }));
+    expect(await service.canOpenOwncast()).toBeFalse();
+    spy.and.rejectWith(new TypeError('network down'));
+    expect(await service.canOpenOwncast()).toBeFalse();
+  });
+
+  it('answers false when the gateway never answers, within the load bound', fakeAsync(() => {
+    spyOn(window, 'fetch').and.callFake(
+      (_input: RequestInfo | URL, init?: RequestInit) =>
+        new Promise<Response>((_resolve, reject) => {
+          init?.signal?.addEventListener('abort', () => reject(init.signal!.reason));
+        }),
+    );
+    let answer: boolean | undefined;
+    service.canOpenOwncast().then((ok) => (answer = ok));
+    tick(BFF_LOAD_TIMEOUT_MS);
+    flushMicrotasks();
+    expect(answer).toBeFalse();
+  }));
+});

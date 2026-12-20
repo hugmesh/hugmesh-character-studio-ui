@@ -30,6 +30,14 @@ export class ExportPanelComponent {
   /** The Owncast remote's avatar cam (see hugmesh-owncast-ui `avatar-cam`). */
   static readonly GO_LIVE_HREF = '/owncast/avatar-cam';
   readonly goLiveHref = ExportPanelComponent.GO_LIVE_HREF;
+  /** "Go live as an avatar" is offered only once the gateway confirms this session
+   *  can open the Owncast remote (hugmesh-generator#619). Off until then, so a member
+   *  without Owncast access is never offered a link that only leads to a refusal. */
+  readonly canGoLive = signal(false);
+
+  constructor() {
+    void this.bff.canOpenOwncast().then((ok) => this.canGoLive.set(ok));
+  }
 
   private async composePng(): Promise<Blob> {
     const def = this.state.character();
