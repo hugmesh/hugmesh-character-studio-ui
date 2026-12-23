@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-detail{fill:var(--region-detail,#4a3a2c)}</style>
+  <style>.region-detail{fill:var(--region-detail,#605157)}</style>
   <!-- Ball antennae: paired springy two-segment stalks rising from the crown with round ball tips and small base knobs -->
   <circle class="region-detail" cx="470" cy="206" r="16"/>
-  <path class="region-detail" d="M462 212 Q440 168 424 132 L440 124 Q456 162 478 202 Z"/>
-  <path class="region-detail" d="M428 138 Q412 108 402 92 L418 84 Q428 104 442 130 Z"/>
+  <path class="region-detail" d="M458.8 205.7Q440.3 168.4 426.2 137Q424 132 429.4 129.3L434.6 126.7Q440 124 442.3 129.3Q456.3 162 474.8 196.1Q478 202 472.6 205.4L467.4 208.6Q462 212 458.8 205.7Z"/>
+  <path class="region-detail" d="M424.7 131.9Q412.7 109.6 404.4 95.9Q402 92 407.4 89.3L412.6 86.7Q418 84 420.4 88.8Q428.5 104.9 439.1 124.6Q442 130 437.2 132.7L432.8 135.3Q428 138 424.7 131.9Z"/>
   <circle class="region-detail" cx="410" cy="78" r="30"/>
   <circle class="region-detail" cx="554" cy="206" r="16"/>
-  <path class="region-detail" d="M562 212 Q584 168 600 132 L584 124 Q568 162 546 202 Z"/>
-  <path class="region-detail" d="M596 138 Q612 108 622 92 L606 84 Q596 104 582 130 Z"/>
+  <path class="region-detail" d="M565.2 205.7Q583.7 168.4 597.8 137Q600 132 594.6 129.3L589.4 126.7Q584 124 581.7 129.3Q567.7 162 549.2 196.1Q546 202 551.4 205.4L556.6 208.6Q562 212 565.2 205.7Z"/>
+  <path class="region-detail" d="M599.3 131.9Q611.3 109.6 619.6 95.9Q622 92 616.6 89.3L611.4 86.7Q606 84 603.6 88.8Q595.5 104.9 584.9 124.6Q582 130 586.8 132.7L591.2 135.3Q596 138 599.3 131.9Z"/>
   <circle class="region-detail" cx="614" cy="78" r="30"/>
 </svg>

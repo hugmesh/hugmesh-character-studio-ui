@@ -59,7 +59,8 @@ describe('SvgRigService CSS-injection hardening', () => {
     // close tag is gone by counting: exactly one `</style>` may remain.)
     expect(svg.match(/<\/style>/g)?.length).toBe(1);
     expect(svg).not.toContain('<script');
-    expect(svg).not.toContain('url(');
+    // The outline filter is the composite's own; no other reference may appear.
+    expect(svg.replaceAll('url(#finish)', '')).not.toContain('url(');
     expect(svg).not.toContain('alert(1)');
     // The injection literal must be gone; the safe part default is used instead.
     expect(svg).not.toContain(malicious);
@@ -133,6 +134,7 @@ describe('SvgRigService CSS-injection hardening', () => {
  */
 describe('SvgRigService slot blend (body-type spectrum axis)', () => {
   let svc: SvgRigService;
+  const partsIn = (svg: string) => svg.match(/<path d="[AB]"/g)?.length;
 
   const pack: PartManifest = {
     packId: 'p',
@@ -173,9 +175,9 @@ describe('SvgRigService slot blend (body-type spectrum axis)', () => {
 
   it('renders a single unblended layer when no slotBlend is set for the slot', async () => {
     const svg = await svc.compose(charWith(), pack);
-    expect(svg.match(/<g/g)?.length).toBe(1);
+    expect(partsIn(svg)).toBe(1);
     expect(svg).toContain('d="A"');
-    expect(svg).not.toContain('opacity');
+    expect(svg).not.toContain('opacity:');
   });
 
   it('crossfades both parts as opacity-complementary layers at a fractional t', async () => {
@@ -188,32 +190,32 @@ describe('SvgRigService slot blend (body-type spectrum axis)', () => {
 
   it('collapses to the target part alone at t=1 (no residual base layer)', async () => {
     const svg = await svc.compose(charWith({ body: { toId: 'b', t: 1 } }), pack);
-    expect(svg.match(/<g/g)?.length).toBe(1);
+    expect(partsIn(svg)).toBe(1);
     expect(svg).toContain('d="B"');
     expect(svg).not.toContain('d="A"');
-    expect(svg).not.toContain('opacity');
+    expect(svg).not.toContain('opacity:');
   });
 
   it('collapses to the base part alone at t=0 (same shape as no blend)', async () => {
     const svg = await svc.compose(charWith({ body: { toId: 'b', t: 0 } }), pack);
-    expect(svg.match(/<g/g)?.length).toBe(1);
+    expect(partsIn(svg)).toBe(1);
     expect(svg).toContain('d="A"');
-    expect(svg).not.toContain('opacity');
+    expect(svg).not.toContain('opacity:');
   });
 
   it('clamps t above 1 to a full swap instead of an out-of-range opacity', async () => {
     const svg = await svc.compose(charWith({ body: { toId: 'b', t: 1.7 } }), pack);
-    expect(svg.match(/<g/g)?.length).toBe(1);
+    expect(partsIn(svg)).toBe(1);
     expect(svg).toContain('d="B"');
-    expect(svg).not.toContain('opacity');
+    expect(svg).not.toContain('opacity:');
   });
 
   it('clamps a negative or non-finite t to 0 rather than crashing or misrendering', async () => {
     for (const bad of [-1, NaN, Infinity, -Infinity]) {
       const svg = await svc.compose(charWith({ body: { toId: 'b', t: bad } }), pack);
-      expect(svg.match(/<g/g)?.length).toBe(1);
+      expect(partsIn(svg)).toBe(1);
       expect(svg).toContain('d="A"');
-      expect(svg).not.toContain('opacity');
+      expect(svg).not.toContain('opacity:');
     }
   });
 
@@ -222,21 +224,21 @@ describe('SvgRigService slot blend (body-type spectrum axis)', () => {
     const svg = await svc.compose(charWith({ body: { toId: 'b', t: malicious } }), pack);
     expect(svg).not.toContain('<script');
     expect(svg).not.toContain(malicious);
-    expect(svg.match(/<g/g)?.length).toBe(1);
+    expect(partsIn(svg)).toBe(1);
     expect(svg).toContain('d="A"');
   });
 
   it('falls back to the single base-part render when toId is not a part in the slot', async () => {
     const svg = await svc.compose(charWith({ body: { toId: 'not-a-real-part', t: 0.5 } }), pack);
-    expect(svg.match(/<g/g)?.length).toBe(1);
+    expect(partsIn(svg)).toBe(1);
     expect(svg).toContain('d="A"');
   });
 
   it('is ignored for a slot an active expression is currently swapping', async () => {
     const svg = await svc.compose(charWith({ body: { toId: 'b', t: 0.5 } }), pack, { body: 'b' });
     // The expression override wins outright — no crossfade with the base pick.
-    expect(svg.match(/<g/g)?.length).toBe(1);
+    expect(partsIn(svg)).toBe(1);
     expect(svg).toContain('d="B"');
-    expect(svg).not.toContain('opacity');
+    expect(svg).not.toContain('opacity:');
   });
 });

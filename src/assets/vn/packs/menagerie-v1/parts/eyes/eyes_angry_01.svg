@@ -1,12 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-iris{fill:var(--region-iris,#3a78c2)}.region-detail{fill:var(--region-detail,#33303b)}.region-line{fill:none;stroke:var(--region-line,#4a3526);stroke-width:14;stroke-linecap:round}</style>
-  <!-- Angry glare: iris cut by a hard lid slanting down toward the nose, sharp brow-side lid line -->
-  <path class="region-iris" d="M406 282 L476 306 Q474 332 440 334 Q406 328 406 282 Z"/>
-  <path class="region-iris" d="M618 282 L548 306 Q550 332 584 334 Q618 328 618 282 Z"/>
-  <circle class="region-detail" cx="446" cy="312" r="13"/>
-  <circle class="region-detail" cx="578" cy="312" r="13"/>
-  <path class="region-line" d="M398 278 L482 306"/>
-  <path class="region-line" d="M626 278 L542 306"/>
-  <circle fill="#ffffff" cx="436" cy="300" r="5"/>
-  <circle fill="#ffffff" cx="588" cy="300" r="5"/>
+  <style>.region-iris{fill:var(--region-iris,#3f7fd0)}.region-pupil{fill:var(--region-pupil,#2c2440)}.region-line{fill:none;stroke:var(--region-line,#54404c);stroke-width:14;stroke-linecap:round;stroke-linejoin:round}</style>
+  <!-- Angry eyes, set above the muzzle -->
+  <path class="region-iris" d="M391.8 282L480.2 309.6Q480.2 357.6 436 362.4Q385.8 351.6 391.8 282Z"/>
+  <circle class="region-pupil" cx="440" cy="327.6" r="15.2"/>
+  <circle fill="#ffffff" cx="421.3" cy="319.2" r="9.2"/>
+  <circle fill="#ffffff" cx="448.9" cy="346.8" r="5.1"/>
+  <path class="region-line" d="M385 274.8Q428 288 487 310.8"/>
+  <path class="region-iris" d="M632.2 282L543.8 309.6Q543.8 357.6 588 362.4Q638.2 351.6 632.2 282Z"/>
+  <circle class="region-pupil" cx="584" cy="327.6" r="15.2"/>
+  <circle fill="#ffffff" cx="573.3" cy="319.2" r="9.2"/>
+  <circle fill="#ffffff" cx="600.9" cy="346.8" r="5.1"/>
+  <path class="region-line" d="M639 274.8Q596 288 537 310.8"/>
 </svg>

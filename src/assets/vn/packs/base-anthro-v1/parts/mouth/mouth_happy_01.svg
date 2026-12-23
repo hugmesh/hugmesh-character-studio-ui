@@ -1,5 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-line{fill:none;stroke:var(--region-line,#4a3526);stroke-width:14;stroke-linecap:round}</style>
-  <!-- happy: upturned smile (placeholder) -->
-  <path class="region-line" d="M460 432 q52 48 104 0"/>
+  <style>.region-accent{fill:var(--region-accent,#f08a9c)}.region-line{fill:none;stroke:var(--region-line,#5a4450);stroke-width:14;stroke-linecap:round;stroke-linejoin:round}</style>
+  <!-- Open laugh with a tooth -->
+  <path class="region-accent" d="M452 434Q512 456 572 434Q566 506 512 510Q458 506 452 434Z"/>
+  <path class="region-line" d="M452 434Q512 456 572 434Q566 506 512 510Q458 506 452 434Z"/>
+  <path fill="#ffffff" d="M536 450Q542 472 549 470Q556 466 558 444Z"/>
 </svg>

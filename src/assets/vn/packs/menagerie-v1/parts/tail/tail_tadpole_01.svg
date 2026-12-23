@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-fur{fill:var(--region-fur,#79b356)}.region-accent{fill:var(--region-accent,#a8d4c4)}.region-line{fill:none;stroke:var(--region-line,#4a8a6a);stroke-width:9;stroke-linecap:round}</style>
+  <style>.region-fur{fill:var(--region-fur,#90c771)}.region-accent{fill:var(--region-accent,#bae2d3)}.region-line{fill:none;stroke:var(--region-line,#4a8a6a);stroke-width:9;stroke-linecap:round}</style>
   <!-- Tadpole tail: broad rounded paddle with a translucent-look accent fin edge around a muscular core, rippled membrane lines -->
-  <path class="region-accent" d="M632 664 Q760 592 876 620 Q966 648 970 736 Q968 830 872 872 Q764 912 664 800 Q628 748 632 664 Z"/>
-  <path class="region-fur" d="M626 686 Q756 660 866 700 Q930 726 924 764 Q906 802 828 796 Q716 788 634 748 Q618 716 626 686 Z"/>
-  <circle class="region-fur" cx="650" cy="712" r="46"/>
-  <path class="region-line" d="M744 618 Q752 640 748 662"/>
-  <path class="region-line" d="M822 636 Q830 656 826 678"/>
-  <path class="region-line" d="M756 810 Q764 840 756 866"/>
-  <path class="region-line" d="M852 812 Q858 836 850 858"/>
-  <circle class="region-accent" cx="742" cy="724" r="10"/>
-  <circle class="region-accent" cx="802" cy="744" r="9"/>
-  <circle class="region-accent" cx="686" cy="700" r="8"/>
+  <path class="region-accent" d="M658.7 635.8Q779.6 581.4 889 604.4Q979 628.8 983 705.3Q981 787.1 885 823.6Q777 858.4 677 761Q643.9 720.9 643.5 658.9Q644 642.7 658.7 635.8Z"/>
+  <path class="region-fur" d="M653.2 659.3Q775.6 641.3 879 674Q943 696.6 937 729.7Q919 762.7 841 757.5Q737.3 751.1 658.7 720.8Q646.2 715.8 639.1 702.1Q633.5 688.2 634.7 674.9Q637.4 661.8 653.2 659.3Z"/>
+  <ellipse class="region-fur" cx="663" cy="684.4" rx="47.9" ry="40"/>
+  <path class="region-line" d="M757 602.7Q765 621.8 761 640.9"/>
+  <path class="region-line" d="M835 618.3Q843 635.7 839 654.9"/>
+  <path class="region-line" d="M769 769.7Q777 795.8 769 818.4"/>
+  <path class="region-line" d="M865 771.4Q871 792.3 863 811.5"/>
+  <circle class="region-accent" cx="755" cy="694.9" r="9.3"/>
+  <circle class="region-accent" cx="815" cy="712.3" r="8.4"/>
+  <circle class="region-accent" cx="699" cy="674" r="7.5"/>
 </svg>

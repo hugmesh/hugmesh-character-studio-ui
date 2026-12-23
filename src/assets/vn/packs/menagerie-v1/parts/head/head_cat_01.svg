@@ -1,15 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-fur{fill:var(--region-fur,#8f97a3)}.region-accent{fill:var(--region-accent,#e8e3da)}.region-detail{fill:var(--region-detail,#d98a94)}</style>
+  <style>.region-fur{fill:var(--region-fur,#a8afba)}.region-accent{fill:var(--region-accent,#ece7df)}.region-detail{fill:var(--region-detail,#dc939c)}</style>
   <!-- Cat head: round skull, small triangular ears with pink inner, soft cheek fluff, short pale muzzle with tiny wedge nose -->
-  <path class="region-fur" d="M370 208 L332 84 L458 142 Z"/>
-  <path class="region-fur" d="M654 208 L692 84 L566 142 Z"/>
-  <path class="region-detail" d="M378 190 L354 112 L436 150 Z"/>
-  <path class="region-detail" d="M646 190 L670 112 L588 150 Z"/>
+  <g class="ear-l"><path class="region-fur" d="M365.6 193.7L336.4 98.3Q332 84 345.6 90.3L444.4 135.7Q458 142 446 151L382 199Q370 208 365.6 193.7Z"/><path class="region-detail" d="M373.6 175.7L358.4 126.3Q354 112 367.6 118.3L422.4 143.7Q436 150 423.7 158.5L390.3 181.5Q378 190 373.6 175.7Z"/></g>
+  <g class="ear-r"><path class="region-fur" d="M658.4 193.7L687.6 98.3Q692 84 678.4 90.3L579.6 135.7Q566 142 578 151L642 199Q654 208 658.4 193.7Z"/><path class="region-detail" d="M650.4 175.7L665.6 126.3Q670 112 656.4 118.3L601.6 143.7Q588 150 600.3 158.5L633.7 181.5Q646 190 650.4 175.7Z"/></g>
   <circle class="region-fur" cx="512" cy="330" r="200"/>
-  <path class="region-fur" d="M330 352 L276 378 L330 404 Z"/>
-  <path class="region-fur" d="M334 408 L284 442 L340 456 Z"/>
-  <path class="region-fur" d="M694 352 L748 378 L694 404 Z"/>
-  <path class="region-fur" d="M690 408 L740 442 L684 456 Z"/>
+  <path class="region-fur" d="M316.5 358.5L289.5 371.5Q276 378 289.5 384.5L316.5 397.5Q330 404 330 389L330 367Q330 352 316.5 358.5Z"/>
+  <path class="region-fur" d="M321.6 416.4L296.4 433.6Q284 442 298.6 445.6L325.4 452.4Q340 456 338.1 441.1L335.9 422.9Q334 408 321.6 416.4Z"/>
+  <path class="region-fur" d="M707.5 358.5L734.5 371.5Q748 378 734.5 384.5L707.5 397.5Q694 404 694 389L694 367Q694 352 707.5 358.5Z"/>
+  <path class="region-fur" d="M702.4 416.4L727.6 433.6Q740 442 725.4 445.6L698.6 452.4Q684 456 685.9 441.1L688.1 422.9Q690 408 702.4 416.4Z"/>
   <ellipse class="region-accent" cx="512" cy="420" rx="76" ry="54"/>
-  <path class="region-detail" d="M490 392 h44 l-22 26 Z"/>
+  <path class="region-detail" d="M501.6 392L522.4 392Q534 392 526.5 400.8L519.5 409.2Q512 418 504.5 409.2L497.5 400.8Q490 392 501.6 392Z"/>
+  <ellipse fill="#f2a0b3" opacity="0.55" cx="374" cy="404" rx="32" ry="18"/>
+  <ellipse fill="#f2a0b3" opacity="0.55" cx="650" cy="404" rx="32" ry="18"/>
 </svg>

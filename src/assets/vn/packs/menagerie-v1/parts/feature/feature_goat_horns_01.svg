@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-detail{fill:var(--region-detail,#a08c6c)}.region-accent{fill:var(--region-accent,#c4b394)}</style>
+  <style>.region-detail{fill:var(--region-detail,#aa987a)}.region-accent{fill:var(--region-accent,#dacaad)}</style>
   <!-- Goat horns: paired scimitar horns rising from the crown and sweeping back, with ridge bands and base rings -->
-  <path class="region-detail" d="M452 162 Q430 70 346 44 Q380 96 390 150 Q394 178 398 196 Q424 186 452 162 Z"/>
-  <path class="region-detail" d="M572 162 Q594 70 678 44 Q644 96 634 150 Q630 178 626 196 Q600 186 572 162 Z"/>
-  <path class="region-accent" d="M436 128 Q420 84 392 62 Q408 96 414 134 Q424 134 436 128 Z"/>
-  <path class="region-accent" d="M588 128 Q604 84 632 62 Q616 96 610 134 Q600 134 588 128 Z"/>
+  <path class="region-detail" d="M448 147.3Q425.3 75 359.4 48.7Q346 44 354.3 57.4Q381.3 102.9 390 150Q392.7 169 395.4 183.4Q398 196 410.2 190.6Q424.4 183.5 439.1 172.4Q452 162 448 147.3Z"/>
+  <path class="region-detail" d="M576 147.3Q598.7 75 664.6 48.7Q678 44 669.7 57.4Q642.7 102.9 634 150Q631.3 169 628.6 183.4Q626 196 613.8 190.6Q599.6 183.5 584.9 172.4Q572 162 576 147.3Z"/>
+  <path class="region-accent" d="M432.8 119.7Q420.4 89.5 401.8 70.7Q392 62 397.9 75.6Q407.7 99.9 412.6 126.1Q414 134 421 133.3Q424.4 132.7 428.1 131.4Q436 128 432.8 119.7Z"/>
+  <path class="region-accent" d="M591.2 119.7Q603.6 89.5 622.2 70.7Q632 62 626.1 75.6Q616.3 99.9 611.4 126.1Q610 134 603 133.3Q599.6 132.7 595.9 131.4Q588 128 591.2 119.7Z"/>
   <ellipse class="region-accent" cx="424" cy="180" rx="30" ry="14"/>
   <ellipse class="region-accent" cx="600" cy="180" rx="30" ry="14"/>
 </svg>

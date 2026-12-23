@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-fur{fill:var(--region-fur,#a97d4e)}.region-accent{fill:var(--region-accent,#ead9b8)}.region-detail{fill:var(--region-detail,#3e2e22)}</style>
+  <style>.region-fur{fill:var(--region-fur,#c69c71)}.region-accent{fill:var(--region-accent,#f1e1c2)}.region-detail{fill:var(--region-detail,#53454b)}</style>
   <!-- Deer head: large oval ears held out to the sides, slender tapered muzzle with cream accent patch, brow spots, dark rounded nose. -->
-  <ellipse class="region-fur" cx="318" cy="208" rx="108" ry="50" transform="rotate(-32 318 208)"/>
-  <ellipse class="region-fur" cx="706" cy="208" rx="108" ry="50" transform="rotate(32 706 208)"/>
-  <ellipse class="region-detail" cx="300" cy="198" rx="64" ry="24" transform="rotate(-32 300 198)"/>
-  <ellipse class="region-detail" cx="724" cy="198" rx="64" ry="24" transform="rotate(32 724 198)"/>
+  <g class="ear-l"><path class="region-fur" d="M291.5 165.6C342.1 134 395 127.3 409.6 150.8C424.2 174.2 395.1 218.8 344.5 250.4C293.9 282 241 288.7 226.4 265.2C211.8 241.8 240.9 197.2 291.5 165.6Z"/><path class="region-detail" d="M287.3 177.6C317.3 158.9 347.3 152.8 354.3 164.1C361.3 175.3 342.7 199.6 312.7 218.4C282.7 237.1 252.7 243.2 245.7 231.9C238.7 220.7 257.3 196.4 287.3 177.6Z"/></g>
+  <g class="ear-r"><path class="region-fur" d="M732.5 165.6C783.1 197.2 812.2 241.8 797.6 265.2C783 288.7 730.1 282 679.5 250.4C628.9 218.8 599.8 174.2 614.4 150.8C629 127.3 681.9 134 732.5 165.6Z"/><path class="region-detail" d="M736.7 177.6C766.7 196.4 785.3 220.7 778.3 231.9C771.3 243.2 741.3 237.1 711.3 218.4C681.3 199.6 662.7 175.3 669.7 164.1C676.7 152.8 706.7 158.9 736.7 177.6Z"/></g>
   <circle class="region-fur" cx="512" cy="330" r="196"/>
-  <path class="region-fur" d="M436 392 Q512 352 588 392 L570 486 Q512 528 454 486 Z"/>
-  <path class="region-accent" d="M458 412 Q512 380 566 412 L552 480 Q512 510 472 480 Z"/>
-  <ellipse class="region-accent" cx="440" cy="264" rx="17" ry="10"/>
-  <ellipse class="region-accent" cx="584" cy="264" rx="17" ry="10"/>
-  <path class="region-detail" d="M486 398 Q512 386 538 398 Q534 420 512 426 Q490 420 486 398 Z"/>
+  <path class="region-fur" d="M449.3 385.6Q512 358.4 574.7 385.6Q588 392 585.2 406.7L572.8 471.3Q570 486 557.9 493.9Q512 520.1 466.1 493.9Q454 486 451.2 471.3L438.8 406.7Q436 392 449.3 385.6Z"/>
+  <path class="region-accent" d="M470.9 405.3Q512 386.7 553.1 405.3Q566 412 563 426.7L555 465.3Q552 480 540 487.6Q512 502.4 484 487.6Q472 480 469 465.3L461 426.7Q458 412 470.9 405.3Z"/>
+  <circle class="region-accent" cx="440" cy="264" r="13.5"/>
+  <circle class="region-accent" cx="584" cy="264" r="13.5"/>
+  <path class="region-detail" d="M499.6 393.4Q512 390.6 524.4 393.4Q538 398 533.4 410.8Q526.7 422 512 426Q497.3 422 490.6 410.8Q486 398 499.6 393.4Z"/>
+  <ellipse fill="#f2a0b3" opacity="0.55" cx="374" cy="404" rx="32" ry="18"/>
+  <ellipse fill="#f2a0b3" opacity="0.55" cx="650" cy="404" rx="32" ry="18"/>
 </svg>

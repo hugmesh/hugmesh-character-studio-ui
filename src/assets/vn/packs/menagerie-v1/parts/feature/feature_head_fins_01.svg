@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-fur{fill:var(--region-fur,#6b7f92)}.region-accent{fill:var(--region-accent,#bfe6ee)}</style>
+  <style>.region-fur{fill:var(--region-fur,#8ea2b4)}.region-accent{fill:var(--region-accent,#c8ecf3)}</style>
   <!-- Head fins: webbed fan fins flaring out from the ear position on each side, pale membrane with fin-ray spines -->
-  <path class="region-accent" d="M372 262 Q240 258 168 150 Q292 108 396 190 Q402 230 372 262 Z"/>
-  <path class="region-fur" d="M384 232 L190 148 L200 134 Z"/>
-  <path class="region-fur" d="M384 240 L212 196 L216 180 Z"/>
-  <path class="region-fur" d="M384 250 L252 240 L254 224 Z"/>
-  <ellipse class="region-fur" cx="386" cy="222" rx="28" ry="42" transform="rotate(24 386 222)"/>
-  <path class="region-accent" d="M652 262 Q784 258 856 150 Q732 108 628 190 Q622 230 652 262 Z"/>
-  <path class="region-fur" d="M640 232 L834 148 L824 134 Z"/>
-  <path class="region-fur" d="M640 240 L812 196 L808 180 Z"/>
-  <path class="region-fur" d="M640 250 L772 240 L770 224 Z"/>
-  <ellipse class="region-fur" cx="638" cy="222" rx="28" ry="42" transform="rotate(-24 638 222)"/>
+  <path class="region-accent" d="M357.1 261.2Q243.2 252.4 176.4 162Q168 150 182.1 145.6Q290.9 114.7 384.1 181.1Q396 190 397 204Q396.7 228.8 381.5 250.4Q372 262 357.1 261.2Z"/>
+  <path class="region-fur" d="M370.2 226L195.4 150.3Q190 148 193.4 143.2L196.6 138.8Q200 134 205.2 136.7L370.8 224.9Q384 232 370.2 226Z"/>
+  <path class="region-fur" d="M369.5 236.3L217.4 197.4Q212 196 213.4 190.6L214.6 185.4Q216 180 221.3 181.9L369.9 235Q384 240 369.5 236.3Z"/>
+  <path class="region-fur" d="M369 248.9L257.5 240.4Q252 240 252.7 234.6L253.3 229.4Q254 224 259.4 225.1L369.3 247.1Q384 250 369 248.9Z"/>
+  <path class="region-fur" d="M403.1 183.6C417.2 189.9 421 212.2 411.6 233.4C402.1 254.6 383 266.7 368.9 260.4C354.8 254.1 351 231.8 360.4 210.6C369.9 189.4 389 177.3 403.1 183.6Z"/>
+  <path class="region-accent" d="M666.9 261.2Q780.8 252.4 847.6 162Q856 150 841.9 145.6Q733.1 114.7 639.9 181.1Q628 190 627 204Q627.3 228.8 642.5 250.4Q652 262 666.9 261.2Z"/>
+  <path class="region-fur" d="M653.8 226L828.6 150.3Q834 148 830.6 143.2L827.4 138.8Q824 134 818.8 136.7L653.2 224.9Q640 232 653.8 226Z"/>
+  <path class="region-fur" d="M654.5 236.3L806.6 197.4Q812 196 810.6 190.6L809.4 185.4Q808 180 802.7 181.9L654.1 235Q640 240 654.5 236.3Z"/>
+  <path class="region-fur" d="M655 248.9L766.5 240.4Q772 240 771.3 234.6L770.7 229.4Q770 224 764.6 225.1L654.7 247.1Q640 250 655 248.9Z"/>
+  <path class="region-fur" d="M620.9 183.6C635 177.3 654.1 189.4 663.6 210.6C673 231.8 669.2 254.1 655.1 260.4C641 266.7 621.9 254.6 612.4 233.4C603 212.2 606.8 189.9 620.9 183.6Z"/>
 </svg>

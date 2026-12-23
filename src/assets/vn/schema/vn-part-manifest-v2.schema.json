@@ -85,6 +85,7 @@
         "tintRegions": { "type": "array", "items": { "$ref": "#/definitions/tintRegion" } },
         "anchorOverride": { "oneOf": [{ "$ref": "#/definitions/anchor" }, { "type": "null" }] },
         "offset": { "$ref": "#/definitions/offset" },
+        "zOrder": { "type": "integer", "minimum": 0, "maximum": 1000 },
         "category": { "type": "string", "enum": ["base", "head", "eyes", "hair", "clothing", "feature", "accessory"] },
         "headArchetype": { "type": "string" },
         "compatibleHeads": { "type": "array", "items": { "type": "string" } },

@@ -1,15 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-skin{fill:var(--region-skin,#f2c9a8)}.region-accent{fill:var(--region-accent,#7dbca6)}.region-detail{fill:var(--region-detail,#49897a)}</style>
-  <!-- Anime body D: willowy femme-leaning androgynous silhouette — open long cardigan (accent) with cuff bands (detail) over a scoop tank (detail), skin chest peek + hands -->
-  <path class="region-skin" d="M479 457 h66 v64 q-33 18 -66 0 z"/>
-  <path class="region-skin" d="M474 520 Q512 546 550 520 L544 600 Q512 614 480 600 Z"/>
-  <path class="region-detail" d="M472 566 Q512 590 552 566 L558 752 Q512 764 466 752 Z"/>
-  <ellipse class="region-skin" cx="396" cy="756" rx="18" ry="21"/>
-  <ellipse class="region-skin" cx="628" cy="756" rx="18" ry="21"/>
-  <path class="region-accent" d="M438 548 Q466 528 498 524 L490 560 Q482 650 486 756 L446 750 Q438 706 442 662 Q432 620 428 598 Q428 564 438 548 Z"/>
-  <path class="region-accent" d="M586 548 Q558 528 526 524 L534 560 Q542 650 538 756 L578 750 Q586 706 582 662 Q592 620 596 598 Q596 564 586 548 Z"/>
-  <path class="region-accent" d="M436 552 Q404 564 398 604 L390 718 Q388 744 404 748 Q420 744 418 718 L424 612 Q428 572 438 556 Z"/>
-  <path class="region-accent" d="M588 552 Q620 564 626 604 L634 718 Q636 744 620 748 Q604 744 606 718 L600 612 Q596 572 586 556 Z"/>
-  <path class="region-detail" d="M390 714 Q404 722 418 714 L418 730 Q404 738 390 730 Z"/>
-  <path class="region-detail" d="M606 714 Q620 722 634 714 L634 730 Q620 738 606 730 Z"/>
+  <style>.region-skin{fill:var(--region-skin,#fbdcc6)}.region-accent{fill:var(--region-accent,#a2d9c5)}.region-detail{fill:var(--region-detail,#6aa997)}.region-line{fill:none;stroke:var(--region-line,#5a4450);stroke-width:9;stroke-linecap:round;stroke-linejoin:round}</style>
+  <!-- Open cardigan over a long dress -->
+  <path class="region-skin" d="M424 726L430 846Q432 866 466 866L500 866L508 736Z"/>
+  <path class="region-skin" d="M600 726L594 846Q592 866 558 866L524 866L516 736Z"/>
+  <path class="region-detail" d="M424 844Q396 852 392 878Q392 898 424 898L484 898Q504 898 504 876L502 844Z"/>
+  <path class="region-detail" d="M600 844Q628 852 632 878Q632 898 600 898L540 898Q520 898 520 876L522 844Z"/>
+  <circle class="region-skin" cx="364" cy="716" r="25"/>
+  <circle class="region-skin" cx="660" cy="716" r="25"/>
+  <path class="region-skin" d="M476 480L548 480L552 560Q512 584 472 560Z"/>
+  <path class="region-accent" d="M440 552Q396 556 376 612Q352 668 342 704Q344 728 370 730Q392 728 398 706Q414 660 438 632Z"/>
+  <path class="region-accent" d="M584 552Q628 556 648 612Q672 668 682 704Q680 728 654 730Q632 728 626 706Q610 660 586 632Z"/>
+  <path class="region-detail" d="M456 548Q512 596 568 548Q592 640 632 812Q512 846 392 812Q432 640 456 548Z"/>
+  <path class="region-skin" d="M470 545Q512 604 554 545Q530 538 512 538Q494 538 470 545Z"/>
+  <path class="region-accent" d="M450 540Q420 552 412 608Q406 700 396 772Q430 792 466 786Q472 680 482 600Q474 566 466 541Z"/>
+  <path class="region-accent" d="M574 540Q604 552 612 608Q618 700 628 772Q594 792 558 786Q552 680 542 600Q550 566 558 541Z"/>
+  <path class="region-detail" d="M340 696Q366 714 400 702L396 724Q364 736 338 718Z"/>
+  <path class="region-detail" d="M684 696Q658 714 624 702L628 724Q660 736 686 718Z"/>
+  <path class="region-line" d="M432 640Q424 668 424 704"/>
+  <path class="region-line" d="M592 640Q600 668 600 704"/>
 </svg>

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-line{fill:none;stroke:var(--region-line,#4a3526);stroke-width:16;stroke-linecap:round}</style>
-  <!-- Happy brows: raised high with a lively arch -->
-  <path class="region-line" d="M402 240 Q440 216 478 238"/>
-  <path class="region-line" d="M546 238 Q584 216 622 240"/>
+  <style>.region-line{fill:none;stroke:var(--region-line,#54404c);stroke-width:17;stroke-linecap:round;stroke-linejoin:round}</style>
+  <!-- Happy brows -->
+  <path class="region-line" d="M403 226Q434 198 465 216"/>
+  <path class="region-line" d="M621 226Q590 198 559 216"/>
 </svg>

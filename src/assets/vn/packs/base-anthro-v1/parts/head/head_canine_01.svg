@@ -1,6 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-fur{fill:var(--region-fur,#b0b0b0)}</style>
-  <circle class="region-fur" cx="512" cy="330" r="210"/>
-  <path class="region-fur" d="M360 180 l-40 -120 l120 60 z"/>
-  <path class="region-fur" d="M664 180 l40 -120 l-120 60 z"/>
+  <style>.region-fur{fill:var(--region-fur,#e6c08f)}.region-accent{fill:var(--region-accent,#fff1dc)}.region-detail{fill:var(--region-detail,#4a3a44)}</style>
+  <!-- Canine head: big soft leaf ears, a pale muzzle and cheek fluff -->
+  <g class="ear-l"><path class="region-fur" d="M352 250Q276 176 306 78Q318 48 348 66Q432 112 470 178Q410 200 352 250Z"/><path class="region-accent" d="M364 212Q316 158 330 104Q336 90 350 98Q406 132 432 176Q396 188 364 212Z"/></g>
+  <g class="ear-r"><path class="region-fur" d="M672 250Q748 176 718 78Q706 48 676 66Q592 112 554 178Q614 200 672 250Z"/><path class="region-accent" d="M660 212Q708 158 694 104Q688 90 674 98Q618 132 592 176Q628 188 660 212Z"/></g>
+  <path class="region-fur" d="M330 356Q286 362 272 392Q294 396 306 394Q288 416 290 442Q318 440 334 426Q336 452 352 464Q392 440 392 380Z"/>
+  <path class="region-fur" d="M694 356Q738 362 752 392Q730 396 718 394Q736 416 734 442Q706 440 690 426Q688 452 672 464Q632 440 632 380Z"/>
+  <ellipse class="region-fur" cx="512" cy="330" rx="212" ry="200"/>
+  <path class="region-accent" d="M512 128Q480 144 476 176Q490 172 498 182Q500 160 512 152Q524 160 526 182Q534 172 548 176Q544 144 512 128Z"/>
+  <ellipse class="region-accent" cx="512" cy="436" rx="88" ry="58"/>
+  <path class="region-detail" d="M490 396Q512 386 534 396Q536 410 512 420Q488 410 490 396Z"/>
+  <ellipse fill="#f2a0b3" opacity="0.55" cx="378" cy="422" rx="36" ry="20"/>
+  <ellipse fill="#f2a0b3" opacity="0.55" cx="646" cy="422" rx="36" ry="20"/>
 </svg>

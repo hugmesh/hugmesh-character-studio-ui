@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-line{fill:none;stroke:var(--region-line,#4a3526);stroke-width:14;stroke-linecap:round;stroke-linejoin:round}</style>
-  <!-- embarrassed: wavy line -->
-  <path class="region-line" d="M464 440 q12 -12 24 0 q12 12 24 0 q12 -12 24 0 q12 12 24 0"/>
+  <style>.region-line{fill:none;stroke:var(--region-line,#5a4450);stroke-width:14;stroke-linecap:round;stroke-linejoin:round}</style>
+  <!-- Flustered wiggle -->
+  <path class="region-line" d="M466 454Q478 442 490 454Q501 466 512 454Q523 442 534 454Q546 466 558 454"/>
 </svg>

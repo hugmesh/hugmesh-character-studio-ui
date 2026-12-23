@@ -1,15 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-fur{fill:var(--region-fur,#7fae52)}.region-accent{fill:var(--region-accent,#d9e8a8)}.region-detail{fill:var(--region-detail,#3b5226)}</style>
+  <style>.region-fur{fill:var(--region-fur,#96c36f)}.region-accent{fill:var(--region-accent,#dfedb3)}.region-detail{fill:var(--region-detail,#576d44)}</style>
   <!-- Mantis head: inverted-triangle face tapering to the chin, large side-set compound-eye bulges (accent) outboard of the shared eye zone, slim antennae and mandible ticks (detail) -->
-  <path class="region-detail" d="M458 186 Q420 122 382 58 L396 48 Q430 110 474 176 Z"/>
-  <path class="region-detail" d="M566 186 Q604 122 642 58 L628 48 Q594 110 550 176 Z"/>
-  <path class="region-fur" d="M322 208 Q512 126 702 208 Q742 282 666 402 Q588 502 512 530 Q436 502 358 402 Q282 282 322 208 Z"/>
-  <path class="region-detail" d="M420 190 Q512 150 604 190 Q512 166 420 190 Z"/>
+  <g class="ear-l"><path class="region-detail" d="M454.7 180.5Q419.9 121.8 385 63Q382 58 386.8 54.6L391.2 51.4Q396 48 398.7 52.8Q430.2 109.9 470.3 170.4Q474 176 468.6 179.4L463.4 182.6Q458 186 454.7 180.5Z"/></g>
+  <g class="ear-r"><path class="region-detail" d="M569.3 180.5Q604.1 121.8 639 63Q642 58 637.2 54.6L632.8 51.4Q628 48 625.3 52.8Q593.8 109.9 553.7 170.4Q550 176 555.4 179.4L560.6 182.6Q566 186 569.3 180.5Z"/></g>
+  <path class="region-fur" d="M335.8 202.3Q512 131.7 688.2 202.3Q702 208 706.8 218Q737 290 666 402Q593.6 494.8 523 525.6Q512 530 501 525.6Q430.4 494.8 358 402Q287 290 317.2 218Q322 208 335.8 202.3Z"/>
+  <path class="region-detail" d="M433.8 184.5Q512 155.5 590.2 184.5Q604 190 589.5 186.5Q512 169.5 434.5 186.5Q420 190 433.8 184.5Z"/>
   <ellipse class="region-accent" cx="336" cy="272" rx="60" ry="82"/>
   <ellipse class="region-accent" cx="688" cy="272" rx="60" ry="82"/>
   <circle class="region-detail" cx="330" cy="266" r="14"/>
   <circle class="region-detail" cx="694" cy="266" r="14"/>
-  <path class="region-accent" d="M462 408 Q512 392 562 408 L546 470 Q512 496 478 470 Z"/>
-  <path class="region-detail" d="M478 466 L462 492 L490 480 Z"/>
-  <path class="region-detail" d="M546 466 L562 492 L534 480 Z"/>
+  <path class="region-accent" d="M476.3 404.1Q512 395.9 547.7 404.1Q562 408 558.3 422.5L549.7 455.5Q546 470 534.1 477.5Q512 488.5 489.9 477.5Q478 470 474.3 455.5L465.7 422.5Q462 408 476.3 404.1Z"/>
+  <path class="region-detail" d="M474.7 471.3L467.4 483.2Q462 492 471.5 487.9L484.2 482.5Q490 480 485.9 475.2L482.1 470.8Q478 466 474.7 471.3Z"/>
+  <path class="region-detail" d="M549.3 471.3L556.6 483.2Q562 492 552.5 487.9L539.8 482.5Q534 480 538.1 475.2L541.9 470.8Q546 466 549.3 471.3Z"/>
+  <ellipse fill="#f2a0b3" opacity="0.55" cx="406" cy="404" rx="32" ry="18"/>
+  <ellipse fill="#f2a0b3" opacity="0.55" cx="618" cy="404" rx="32" ry="18"/>
 </svg>

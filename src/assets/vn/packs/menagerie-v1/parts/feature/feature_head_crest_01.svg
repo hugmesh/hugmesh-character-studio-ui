@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-fur{fill:var(--region-fur,#e05a4e)}.region-accent{fill:var(--region-accent,#f2b344)}</style>
+  <style>.region-fur{fill:var(--region-fur,#fb7d6f)}.region-accent{fill:var(--region-accent,#ffc767)}</style>
   <!-- Feather head crest: five plumes fanning from the crown with accent tips, cockatoo style. -->
-  <path class="region-fur" d="M462 212 Q380 166 356 112 Q360 96 378 98 Q446 136 478 202 Z"/>
-  <path class="region-fur" d="M562 212 Q644 166 668 112 Q664 96 646 98 Q578 136 546 202 Z"/>
-  <path class="region-fur" d="M486 198 Q428 128 430 60 Q440 46 454 56 Q494 120 504 194 Z"/>
-  <path class="region-fur" d="M538 198 Q596 128 594 60 Q584 46 570 56 Q530 120 520 194 Z"/>
-  <path class="region-fur" d="M512 192 Q484 112 500 42 Q512 28 524 42 Q540 112 512 192 Z"/>
-  <path class="region-accent" d="M414 168 Q382 142 368 116 Q372 106 384 108 Q414 124 436 152 Z"/>
-  <path class="region-accent" d="M610 168 Q642 142 656 116 Q652 106 640 108 Q610 124 588 152 Z"/>
-  <path class="region-accent" d="M448 128 Q432 92 434 66 Q442 56 452 62 Q470 94 470 126 Z"/>
-  <path class="region-accent" d="M576 128 Q592 92 590 66 Q582 56 572 62 Q554 94 554 126 Z"/>
-  <path class="region-accent" d="M508 118 Q496 76 504 48 Q512 40 520 48 Q528 76 516 118 Z"/>
+  <path class="region-fur" d="M455.2 208.1Q385.1 167.3 360 120.3Q356 112 360.3 103.2Q366.1 96.7 378 98Q443.1 134.4 475.2 196.5Q478 202 472.6 205.4L467.4 208.6Q462 212 455.2 208.1Z"/>
+  <path class="region-fur" d="M568.8 208.1Q638.9 167.3 664 120.3Q668 112 663.7 103.2Q657.9 96.7 646 98Q580.9 134.4 548.8 196.5Q546 202 551.4 205.4L556.6 208.6Q562 212 568.8 208.1Z"/>
+  <path class="region-fur" d="M481.5 192.5Q432.2 130.5 430 70Q430 60 437.3 53.3Q444.8 49.4 454 56Q492.3 117.3 503.1 187.8Q504 194 497.9 195.4L492.1 196.6Q486 198 481.5 192.5Z"/>
+  <path class="region-fur" d="M542.5 192.5Q591.8 130.5 594 70Q594 60 586.7 53.3Q579.2 49.4 570 56Q531.7 117.3 520.9 187.8Q520 194 526.1 195.4L531.9 196.6Q538 198 542.5 192.5Z"/>
+  <path class="region-fur" d="M507 176.8Q485.5 105.3 500 42Q512 28 524 42Q538.5 105.3 517 176.8Q512 192 507 176.8Z"/>
+  <path class="region-accent" d="M405.9 161.2Q383.4 141.5 371.3 121.7Q368 116 371.6 110.6Q376.1 106.7 384 108Q410 121.9 430 144.8Q436 152 428.5 157.4L421.5 162.6Q414 168 405.9 161.2Z"/>
+  <path class="region-accent" d="M618.1 161.2Q640.6 141.5 652.7 121.7Q656 116 652.4 110.6Q647.9 106.7 640 108Q614 121.9 594 144.8Q588 152 595.5 157.4L602.5 162.6Q610 168 618.1 161.2Z"/>
+  <path class="region-accent" d="M444.6 119.9Q434 93.4 433.8 72.8Q434 66 439.7 61Q445.4 58 452 62Q468 90.5 469.8 119Q470 126 462.5 126.7L455.5 127.3Q448 128 444.6 119.9Z"/>
+  <path class="region-accent" d="M579.4 119.9Q590 93.4 590.2 72.8Q590 66 584.3 61Q578.6 58 572 62Q556 90.5 554.2 119Q554 126 561.5 126.7L568.5 127.3Q576 128 579.4 119.9Z"/>
+  <path class="region-accent" d="M507.1 114.9Q496.3 75 504 48Q512 40 520 48Q527.7 75 516.9 114.9Q516 118 513.3 118L510.7 118Q508 118 507.1 114.9Z"/>
 </svg>

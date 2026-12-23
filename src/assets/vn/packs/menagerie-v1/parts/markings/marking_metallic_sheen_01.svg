@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
   <style>.region-accent{fill:var(--region-accent,#eef3f8)}</style>
   <!-- Metallic sheen overlay: parallel diagonal highlight slashes and glint ticks across the torso footprint -->
-  <path class="region-accent" d="M404 640 L560 484 L588 512 L432 668 Z"/>
-  <path class="region-accent" d="M452 712 L600 564 L620 584 L472 732 Z"/>
-  <path class="region-accent" d="M400 560 L472 488 L490 506 L418 578 Z"/>
-  <path class="region-accent" d="M540 736 L622 654 L638 670 L556 752 Z"/>
-  <path class="region-accent" d="M416 476 L448 444 L458 454 L426 486 Z"/>
-  <path class="region-accent" d="M598 520 L630 488 L640 498 L608 530 Z"/>
-  <path class="region-accent" d="M480 758 L512 726 L521 735 L489 767 Z"/>
-  <path class="region-accent" d="M390 700 L416 674 L425 683 L399 709 Z"/>
-  <path class="region-accent" d="M560 448 L582 426 L591 435 L569 457 Z"/>
-  <path class="region-accent" d="M614 594 L636 572 L645 581 L623 603 Z"/>
+  <path class="region-accent" d="M403.5 613.3L549.8 492.4Q560 484 569.7 493L578.8 501.5Q588.5 510.4 578.3 518.8L434.3 637.7Q424 646.2 413.5 637.9L403.7 630.1Q393.2 621.8 403.5 613.3Z"/>
+  <path class="region-accent" d="M453.5 678.5L600.2 561.8Q607.9 555.7 615.7 561.6L623 567.2Q630.8 573.1 623.1 579.1L475.5 695.9Q468 701.8 460.5 695.9L453.5 690.4Q446 684.4 453.5 678.5Z"/>
+  <path class="region-accent" d="M396.9 547.2L465.4 493.2Q472 488 478.1 493.9L483.9 499.4Q490 505.2 483.3 510.4L415.1 562.9Q408.6 567.9 402.5 562.5L396.7 557.5Q390.6 552.2 396.9 547.2Z"/>
+  <path class="region-accent" d="M548.8 700.6L627 638.7Q633 634 639 638.7L644.6 643.2Q650.6 647.9 644.6 652.6L566.4 714.5Q560.4 719.2 554.4 714.5L548.8 710.1Q542.8 705.3 548.8 700.6Z"/>
+  <path class="region-accent" d="M419.4 472.6L444.6 447.4Q448 444 451.4 447.4L454.6 450.6Q458 454 454.6 457.4L429.4 482.6Q426 486 422.6 482.6L419.4 479.4Q416 476 419.4 472.6Z"/>
+  <path class="region-accent" d="M602.9 514L626.5 491.3Q630 488 633.4 491.4L636.6 494.6Q640 498 636.5 501.3L614.6 522.6Q611 526.1 607.1 523.1L603.3 520.4Q599.3 517.4 602.9 514Z"/>
+  <path class="region-accent" d="M480.2 721.8L508.6 699.3Q512 696.6 515.4 699.3L518.5 701.8Q521.9 704.5 518.5 707.1L490.1 729.6Q486.7 732.3 483.3 729.6L480.2 727.1Q476.8 724.5 480.2 721.8Z"/>
+  <path class="region-accent" d="M381.2 671.3L403 654Q406.4 651.4 409.8 654L412.9 656.5Q416.3 659.2 412.9 661.9L391.1 679.2Q387.7 681.8 384.3 679.2L381.2 676.7Q377.8 674 381.2 671.3Z"/>
+  <path class="region-accent" d="M563.1 444.9L578.9 429.1Q582 426 585.1 429.1L587.9 431.9Q591 435 587.9 438.1L572.1 453.9Q569 457 565.9 453.9L563.1 451.1Q560 448 563.1 444.9Z"/>
+  <path class="region-accent" d="M627.5 579.1L644.7 565.3Q648.1 562.6 651.4 565.3L654.6 567.8Q658 570.5 654.6 573.2L637.4 586.9Q634.1 589.6 630.7 586.9L627.6 584.4Q624.2 581.8 627.5 579.1Z"/>
 </svg>

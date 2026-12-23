@@ -1,14 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-iris{fill:var(--region-iris,#3a78c2)}.region-detail{fill:var(--region-detail,#33303b)}.region-line{fill:none;stroke:var(--region-line,#4a3526);stroke-width:14;stroke-linecap:round;stroke-linejoin:round}</style>
-  <!-- Smug eyes: half-lowered lids and a sidelong look -->
-  <path class="region-iris" d="M 400 284 L 480 296 Q 476 332 440 334 Q 402 328 400 284 Z"/>
-  <path class="region-iris" d="M 624 284 L 544 296 Q 548 332 584 334 Q 622 328 624 284 Z"/>
-  <ellipse class="region-detail" cx="453" cy="312" rx="13" ry="13"/>
-  <ellipse class="region-detail" cx="597" cy="312" rx="13" ry="13"/>
-  <ellipse fill="#ffffff" cx="442" cy="304" rx="5" ry="5"/>
-  <ellipse fill="#ffffff" cx="586" cy="304" rx="5" ry="5"/>
-  <path class="region-line" d="M 486 296 L 394 280"/>
-  <path class="region-line" d="M 538 296 L 630 280"/>
-  <path class="region-line" d="M 414 344 Q 440 334 466 344"/>
-  <path class="region-line" d="M 610 344 Q 584 334 558 344"/>
+  <style>.region-iris{fill:var(--region-iris,#3f7fd0)}.region-pupil{fill:var(--region-pupil,#2c2440)}.region-line{fill:none;stroke:var(--region-line,#54404c);stroke-width:14;stroke-linecap:round;stroke-linejoin:round}</style>
+  <!-- Smug eyes, set above the muzzle -->
+  <path class="region-iris" d="M391.8 302.4L480.2 302.4Q484.2 350.8 436 358.8Q387.8 350.8 391.8 302.4Z"/>
+  <circle class="region-pupil" cx="442" cy="322.7" r="15.6"/>
+  <circle fill="#ffffff" cx="420.4" cy="315.9" r="9.2"/>
+  <circle fill="#ffffff" cx="450.7" cy="339.6" r="5.1"/>
+  <path class="region-line" d="M385 301.2Q428 296.4 487 302.4"/>
+  <path class="region-line" d="M385 301.2Q377 299.2 368 288.2"/>
+  <path class="region-iris" d="M543.8 302.4L632.2 302.4Q636.2 350.8 588 358.8Q539.8 350.8 543.8 302.4Z"/>
+  <circle class="region-pupil" cx="582" cy="322.7" r="15.6"/>
+  <circle fill="#ffffff" cx="572.4" cy="315.9" r="9.2"/>
+  <circle fill="#ffffff" cx="602.7" cy="339.6" r="5.1"/>
+  <path class="region-line" d="M639 301.2Q596 296.4 537 302.4"/>
+  <path class="region-line" d="M639 301.2Q647 299.2 656 288.2"/>
 </svg>

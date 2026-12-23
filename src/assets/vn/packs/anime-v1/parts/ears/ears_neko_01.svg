@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-fur{fill:var(--region-fur,#4a4553)}.region-accent{fill:var(--region-accent,#f2e0e6)}</style>
+  <style>.region-fur{fill:var(--region-fur,#807b8a)}.region-accent{fill:var(--region-accent,#f5e4ea)}</style>
   <!-- Neko ears: pointed cat ears on the crown with soft inner-ear accent and small fur tufts -->
-  <path class="region-fur" d="M372 232 Q346 128 398 58 Q462 108 496 198 Q446 240 372 232 Z"/>
-  <path class="region-accent" d="M398 206 Q386 138 404 96 Q446 136 466 194 Q432 214 398 206 Z"/>
-  <path class="region-fur" d="M404 214 Q416 186 440 176 Q432 204 418 218 Z"/>
-  <path class="region-fur" d="M652 232 Q678 128 626 58 Q562 108 528 198 Q578 240 652 232 Z"/>
-  <path class="region-accent" d="M626 206 Q638 138 620 96 Q578 136 558 194 Q592 214 626 206 Z"/>
-  <path class="region-fur" d="M620 214 Q608 186 584 176 Q592 204 606 218 Z"/>
+  <path class="region-fur" d="M368.5 216.2Q351.6 130.4 390.4 69Q398 58 408.6 66.7Q459.7 111.1 490 183.1Q496 198 485 206.4Q443.7 235.2 387.6 233.1Q372 232 368.5 216.2Z"/>
+  <path class="region-accent" d="M395.4 188.7Q389.4 141 399.8 107.4Q404 96 414.2 106.3Q443.6 138 460.6 179.7Q466 194 452.3 200.9Q432 209.5 411.7 208.1Q398 206 395.4 188.7Z"/>
+  <path class="region-fur" d="M406.2 209.2Q414.6 192.1 428.1 182.6Q440 176 434.5 191.9Q428.7 205.9 420.8 215Q418 218 413.2 216.6L408.8 215.4Q404 214 406.2 209.2Z"/>
+  <path class="region-fur" d="M655.5 216.2Q672.4 130.4 633.6 69Q626 58 615.4 66.7Q564.3 111.1 534 183.1Q528 198 539 206.4Q580.3 235.2 636.4 233.1Q652 232 655.5 216.2Z"/>
+  <path class="region-accent" d="M628.6 188.7Q634.6 141 624.2 107.4Q620 96 609.8 106.3Q580.4 138 563.4 179.7Q558 194 571.7 200.9Q592 209.5 612.3 208.1Q626 206 628.6 188.7Z"/>
+  <path class="region-fur" d="M617.8 209.2Q609.4 192.1 595.9 182.6Q584 176 589.5 191.9Q595.3 205.9 603.2 215Q606 218 610.8 216.6L615.2 215.4Q620 214 617.8 209.2Z"/>
 </svg>

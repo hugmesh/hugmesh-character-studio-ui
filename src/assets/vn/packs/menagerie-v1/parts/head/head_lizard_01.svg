@@ -1,16 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-fur{fill:var(--region-fur,#6fae5c)}.region-accent{fill:var(--region-accent,#cfe08e)}.region-detail{fill:var(--region-detail,#3f6b34)}.region-line{fill:none;stroke:var(--region-line,#2f4a28);stroke-width:14;stroke-linecap:round}</style>
+  <style>.region-fur{fill:var(--region-fur,#89c478)}.region-accent{fill:var(--region-accent,#d9e99e)}.region-detail{fill:var(--region-detail,#58824e)}.region-line{fill:none;stroke:var(--region-line,#54404c);stroke-width:14;stroke-linecap:round}</style>
   <!-- Lizard head: serrated dorsal crest, wide jowly cheeks, broad permanent grin line -->
-  <path class="region-accent" d="M402 176 L436 84 L462 140 L498 62 L528 138 L566 74 L592 146 L624 96 L640 184 Q520 122 402 176 Z"/>
+  <path class="region-accent" d="M407.2 161.9L430.8 98.1Q436 84 442.3 97.6L455.7 126.4Q462 140 468.3 126.4L491.7 75.6Q498 62 503.5 76L522.5 124Q528 138 535.7 125.1L558.3 86.9Q566 74 571.1 88.1L586.9 131.9Q592 146 600.1 133.4L615.9 108.6Q624 96 626.7 110.8L637.3 169.2Q640 184 626.4 177.3Q520.1 128.2 415.4 170.3Q402 176 407.2 161.9Z"/>
   <circle class="region-fur" cx="512" cy="330" r="200"/>
   <ellipse class="region-fur" cx="512" cy="396" rx="216" ry="126"/>
-  <path class="region-accent" d="M370 402 q142 94 284 0 q-22 96 -142 96 q-120 0 -142 -96 z"/>
+  <path class="region-accent" d="M382.5 409.9Q512 488.1 641.5 409.9Q654 402 650.5 414.7Q623.8 498 512 498Q400.2 498 373.5 414.7Q370 402 382.5 409.9Z"/>
   <circle class="region-accent" cx="472" cy="196" r="9"/>
   <circle class="region-accent" cx="512" cy="184" r="9"/>
   <circle class="region-accent" cx="552" cy="196" r="9"/>
-  <path class="region-detail" d="M396 262 q44 -20 88 -6 l-6 18 q-38 -10 -74 6 z"/>
-  <path class="region-detail" d="M628 262 q-44 -20 -88 -6 l6 18 q38 -10 74 6 z"/>
+  <path class="region-detail" d="M402.2 259.3Q440.1 244.2 478 254.2Q484 256 482 262.1L480 267.9Q478 274 471.8 272.5Q440.3 266 410.1 277.5Q404 280 401.3 273.9L398.7 268.1Q396 262 402.2 259.3Z"/>
+  <path class="region-detail" d="M621.8 259.3Q583.9 244.2 546 254.2Q540 256 542 262.1L544 267.9Q546 274 552.2 272.5Q583.7 266 613.9 277.5Q620 280 622.7 273.9L625.3 268.1Q628 262 621.8 259.3Z"/>
   <circle class="region-detail" cx="474" cy="390" r="9"/>
   <circle class="region-detail" cx="550" cy="390" r="9"/>
-  <path class="region-line" d="M368 400 q10 28 34 40 q110 52 220 0 q24 -12 34 -40"/>
+  <path class="region-line" d="M368 400Q378 428 402 440Q512 492 622 440Q646 428 656 400"/>
+  <ellipse fill="#f2a0b3" opacity="0.55" cx="374" cy="404" rx="32" ry="18"/>
+  <ellipse fill="#f2a0b3" opacity="0.55" cx="650" cy="404" rx="32" ry="18"/>
 </svg>

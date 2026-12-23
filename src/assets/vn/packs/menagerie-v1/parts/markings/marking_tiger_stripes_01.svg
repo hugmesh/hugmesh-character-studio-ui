@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-detail{fill:var(--region-detail,#35302b)}</style>
+  <style>.region-detail{fill:var(--region-detail,#4d4550)}</style>
   <!-- Tiger body stripes: tapered dark wedges over the flanks, shoulders and forearms, aligned to the felid torso -->
-  <path class="region-detail" d="M372 560 Q432 554 468 574 Q416 596 370 592 Z"/>
-  <path class="region-detail" d="M368 618 Q432 614 470 636 Q414 656 366 650 Z"/>
-  <path class="region-detail" d="M372 674 Q430 674 464 694 Q416 712 370 704 Z"/>
-  <path class="region-detail" d="M652 560 Q592 554 556 574 Q608 596 654 592 Z"/>
-  <path class="region-detail" d="M656 618 Q592 614 554 636 Q610 656 658 650 Z"/>
-  <path class="region-detail" d="M652 674 Q594 674 560 694 Q608 712 654 704 Z"/>
-  <path class="region-detail" d="M424 512 Q464 520 476 552 Q432 550 416 526 Z"/>
-  <path class="region-detail" d="M600 512 Q560 520 548 552 Q592 550 608 526 Z"/>
-  <path class="region-detail" d="M352 660 Q380 656 396 668 Q372 682 350 678 Z"/>
-  <path class="region-detail" d="M672 660 Q644 656 628 668 Q652 682 674 678 Z"/>
+  <path class="region-detail" d="M372.5 551.4Q420.6 549 452.5 559.9Q463.7 564.4 448.2 569.2Q404.5 581.6 365.7 580.5Q357 580 358.4 570.6L359.7 561.7Q361 552.2 372.5 551.4Z"/>
+  <path class="region-detail" d="M366.2 602.2Q418.7 601 454.4 613.7Q465.8 618.3 450 622.5Q402.5 633.9 361.5 631.2Q353 630.5 353.7 621L354.3 612.1Q355 602.7 366.2 602.2Z"/>
+  <path class="region-detail" d="M369.6 651.5Q416.3 652.7 447.9 664.1Q459.2 668.8 444.2 672.8Q403.8 682.4 365.4 678.5Q357 677.5 357.7 668.6L358.3 660.3Q359 651.4 369.6 651.5Z"/>
+  <path class="region-detail" d="M651.5 551.4Q603.4 549 571.5 559.9Q560.3 564.4 575.8 569.2Q619.5 581.6 658.3 580.5Q667 580 665.6 570.6L664.3 561.7Q663 552.2 651.5 551.4Z"/>
+  <path class="region-detail" d="M657.8 602.2Q605.3 601 569.6 613.7Q558.2 618.3 574 622.5Q621.5 633.9 662.5 631.2Q671 630.5 670.3 621L669.7 612.1Q669 602.7 657.8 602.2Z"/>
+  <path class="region-detail" d="M654.4 651.5Q607.7 652.7 576.1 664.1Q564.8 668.8 579.8 672.8Q620.2 682.4 658.6 678.5Q667 677.5 666.3 668.6L665.7 660.3Q665 651.4 654.4 651.5Z"/>
+  <path class="region-detail" d="M429.3 511.6Q456 517.7 467.7 534.3Q473.4 545.2 455.2 543.7Q426.8 539.5 415.7 525.6Q413.6 522.6 417 518.5L420.1 514.6Q423.5 510.4 429.3 511.6Z"/>
+  <path class="region-detail" d="M594.7 511.6Q568 517.7 556.3 534.3Q550.6 545.2 568.8 543.7Q597.2 539.5 608.3 525.6Q610.4 522.6 607 518.5L603.9 514.6Q600.5 510.4 594.7 511.6Z"/>
+  <path class="region-detail" d="M345.1 638.6Q360.6 637.5 372.6 641Q384.4 646.2 369.6 652Q355.1 656.5 341.7 655.4Q337 654.9 337.7 649.5L338.3 644.5Q339 639.2 345.1 638.6Z"/>
+  <path class="region-detail" d="M678.9 638.6Q663.4 637.5 651.4 641Q639.6 646.2 654.4 652Q668.9 656.5 682.3 655.4Q687 654.9 686.3 649.5L685.7 644.5Q685 639.2 678.9 638.6Z"/>
 </svg>

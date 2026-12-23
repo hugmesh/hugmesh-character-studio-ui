@@ -1,17 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-fur{fill:var(--region-fur,#c19a6b)}.region-accent{fill:var(--region-accent,#e4d3b4)}.region-detail{fill:var(--region-detail,#33261f)}</style>
+  <style>.region-fur{fill:var(--region-fur,#d3ae83)}.region-accent{fill:var(--region-accent,#edddc1)}.region-detail{fill:var(--region-detail,#483c45)}</style>
   <!-- Hyena head: big rounded ears with dark inner cups, jagged cheek fluff, dark muzzle wearing a wide toothy grin, spiky mohawk mane crest -->
-  <circle class="region-fur" cx="354" cy="184" r="64"/>
-  <circle class="region-detail" cx="356" cy="190" r="36"/>
-  <circle class="region-fur" cx="670" cy="184" r="64"/>
-  <circle class="region-detail" cx="668" cy="190" r="36"/>
+  <g class="ear-l"><circle class="region-fur" cx="354" cy="184" r="64"/><circle class="region-detail" cx="356" cy="190" r="36"/></g>
+  <g class="ear-r"><circle class="region-fur" cx="670" cy="184" r="64"/><circle class="region-detail" cx="668" cy="190" r="36"/></g>
   <circle class="region-fur" cx="512" cy="330" r="200"/>
-  <path class="region-fur" d="M322 356 L276 386 L322 402 L296 442 L344 434 Q328 396 322 356 Z"/>
-  <path class="region-fur" d="M702 356 L748 386 L702 402 L728 442 L680 434 Q696 396 702 356 Z"/>
-  <path class="region-detail" d="M436 172 L456 96 L478 148 L504 76 L528 146 L556 90 L576 146 L592 122 L600 170 Q516 128 436 172 Z"/>
-  <path class="region-detail" d="M442 372 Q512 350 582 372 L594 448 Q562 502 512 508 Q462 502 430 448 Z"/>
-  <path class="region-accent" d="M446 430 Q512 494 578 430 Q564 480 512 492 Q460 480 446 430 Z"/>
-  <path class="region-detail" d="M470 450 L479 470 L488 452 Z"/>
-  <path class="region-detail" d="M503 462 L512 482 L521 462 Z"/>
-  <path class="region-detail" d="M536 452 L545 470 L554 450 Z"/>
+  <path class="region-fur" d="M309.4 364.2L288.6 377.8Q276 386 290.2 390.9L307.8 397.1Q322 402 313.8 414.6L304.2 429.4Q296 442 310.8 439.5L329.2 436.5Q344 434 338.5 420Q329.5 395.7 324.5 370.6Q322 356 309.4 364.2Z"/>
+  <path class="region-fur" d="M714.6 364.2L735.4 377.8Q748 386 733.8 390.9L716.2 397.1Q702 402 710.2 414.6L719.8 429.4Q728 442 713.2 439.5L694.8 436.5Q680 434 685.5 420Q694.5 395.7 699.5 370.6Q702 356 714.6 364.2Z"/>
+  <path class="region-detail" d="M439.8 157.5L452.2 110.5Q456 96 461.8 109.8L472.2 134.2Q478 148 483.1 133.9L498.9 90.1Q504 76 508.9 90.2L523.1 131.8Q528 146 534.7 132.6L549.3 103.4Q556 90 561 104.1L572.7 136.8Q576 146 581.4 137.8L586.6 130.2Q592 122 593.6 131.7L597.5 155.2Q600 170 586.4 163.8Q516.3 134.4 449 165.4Q436 172 439.8 157.5Z"/>
+  <ellipse class="region-accent" cx="512" cy="436" rx="88" ry="62"/>
+  <path class="region-detail" d="M493.7 383.3Q512 378.7 530.3 383.3Q544 388 542.7 398.7Q539.2 408.5 527 416.3Q512 424 497 416.3Q484.8 408.5 481.3 398.7Q480 388 493.7 383.3Z"/>
+  <ellipse fill="#f2a0b3" opacity="0.55" cx="374" cy="404" rx="32" ry="18"/>
+  <ellipse fill="#f2a0b3" opacity="0.55" cx="650" cy="404" rx="32" ry="18"/>
 </svg>

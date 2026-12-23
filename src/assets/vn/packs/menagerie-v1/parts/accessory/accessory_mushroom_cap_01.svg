@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-fur{fill:var(--region-fur,#d95f4c)}.region-accent{fill:var(--region-accent,#f6efe0)}.region-detail{fill:var(--region-detail,#e3d5b8)}</style>
+  <style>.region-fur{fill:var(--region-fur,#f5816e)}.region-accent{fill:var(--region-accent,#f5efe1)}.region-detail{fill:var(--region-detail,#e2d5bb)}</style>
   <!-- Mushroom cap accessory: little toadstool perched on the upper-right side of the head, tilted with the skull slope, cream spots, gill rim and stem stub, plus a tiny companion mushroom -->
-  <path class="region-detail" d="M584 190 L702 206 Q690 226 646 220 Q600 212 584 190 Z"/>
-  <path class="region-detail" d="M614 214 Q612 244 626 252 Q650 260 664 250 Q674 240 668 222 Q640 232 614 214 Z"/>
-  <path class="region-fur" d="M566 168 Q576 104 650 102 Q722 110 720 186 Q720 204 702 206 L584 190 Q564 186 566 168 Z"/>
+  <path class="region-detail" d="M598.9 192L687.1 204Q702 206 695.1 213.6Q680.3 224.7 646 220Q609.3 213.6 591.7 198.4Q584 190 598.9 192Z"/>
+  <path class="region-detail" d="M614.4 231.2Q616.5 246.6 626 252Q650 260 664 250Q670.6 243.4 670.2 233.3Q668 222 657.8 224.7Q642 227.5 626.8 221.1Q614 214 614.4 231.2Z"/>
+  <path class="region-fur" d="M566 168Q576 104 650 102Q722 110 720 186Q720 204 702 206L584 190Q564 186 566 168Z"/>
   <circle class="region-accent" cx="616" cy="136" r="13"/>
   <circle class="region-accent" cx="668" cy="126" r="10"/>
   <circle class="region-accent" cx="696" cy="158" r="9"/>
   <circle class="region-accent" cx="594" cy="160" r="8"/>
-  <rect class="region-detail" x="714" y="220" width="16" height="18" rx="6"/>
-  <path class="region-fur" d="M700 214 Q702 190 724 190 Q744 192 744 214 Q744 222 736 222 L708 222 Q700 222 700 214 Z"/>
+  <path class="region-detail" d="M720 220L724 220C727.3 220 730 222.7 730 226L730 232C730 235.3 727.3 238 724 238L720 238C716.7 238 714 235.3 714 232L714 226C714 222.7 716.7 220 720 220Z"/>
+  <path class="region-fur" d="M700 214Q702 190 724 190Q744 192 744 214Q744 222 736 222L708 222Q700 222 700 214Z"/>
   <circle class="region-accent" cx="722" cy="204" r="5"/>
 </svg>

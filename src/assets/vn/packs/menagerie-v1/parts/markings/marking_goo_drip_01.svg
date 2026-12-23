@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-fur{fill:var(--region-fur,#5fc9a0)}.region-accent{fill:var(--region-accent,#c8f7e3)}.region-detail{fill:var(--region-detail,#eafaf2)}</style>
+  <style>.region-fur{fill:var(--region-fur,#76d5ae)}.region-accent{fill:var(--region-accent,#cdf8e5)}.region-detail{fill:var(--region-detail,#ebfaf2)}</style>
   <!-- Goo drip marking: melted goo mantle poured over the shoulders with drip lobes down the chest, glowing accent core pool, trapped bubbles and a falling droplet -->
-  <path class="region-fur" d="M382 476 Q378 424 434 410 Q512 392 590 410 Q646 424 642 476 Q638 508 596 514 Q604 574 580 610 Q562 636 548 602 Q538 648 512 648 Q486 648 476 602 Q462 636 444 610 Q420 574 428 514 Q386 508 382 476 Z"/>
-  <path class="region-fur" d="M452 616 q-6 52 0 84 q4 17 14 17 q11 0 13 -21 q3 -42 -6 -80 z"/>
-  <path class="region-fur" d="M568 610 q6 44 2 70 q-3 15 -13 15 q-10 0 -12 -18 q-2 -34 5 -67 z"/>
-  <path class="region-accent" d="M452 452 Q512 430 572 452 Q592 486 568 512 Q540 534 512 534 Q484 534 456 512 Q432 486 452 452 Z"/>
-  <path class="region-accent" d="M500 528 q-4 34 0 54 q3 12 12 12 q9 0 10 -15 q2 -26 -4 -51 z"/>
+  <path class="region-fur" d="M382 476Q378 424 434 410Q512 392 590 410Q646 424 642 476Q639.1 500.6 612.2 509Q596.7 512.2 600.8 528.1Q608.9 569.3 586.8 595.7Q571.7 613 559.1 599.8Q551.6 588.7 546.1 604Q534.5 628.8 512 628.8Q489.5 628.8 477.9 604Q472.4 588.7 464.9 599.8Q452.3 613 437.2 595.7Q415.1 569.3 423.2 528.1Q427.3 512.2 411.8 509Q384.9 500.6 382 476Z"/>
+  <path class="region-fur" d="M444.8 610.3Q440.1 649.1 446 674Q450.4 688.8 461.4 688.8Q473.5 688.8 475.7 670.5Q478.6 638 471.1 608.3Q469.1 600.9 461.2 600.9L453.9 600.9Q446 600.9 444.8 610.3Z"/>
+  <path class="region-fur" d="M574.9 603.8Q579.7 636.4 575.8 656.6Q572.5 669.6 561.5 669.6Q550.5 669.6 548.3 654Q546.3 627.8 552.2 602.2Q553.8 595.7 560.5 595.7L566.9 595.7Q573.6 595.7 574.9 603.8Z"/>
+  <path class="region-accent" d="M466.1 447.4Q512 434.6 557.9 447.4Q572 452 578.3 465.5Q587.2 491 568.3 510.4Q541.1 529.6 512 529.6Q482.9 529.6 455.7 510.4Q436.8 491 445.7 465.5Q452 452 466.1 447.4Z"/>
+  <path class="region-accent" d="M498.5 531.9Q495.2 556.2 498.8 571.3Q502.1 581.8 512 581.8Q521.9 581.8 523 568.7Q524.6 549.2 519.9 530.4Q518.2 524.4 511.9 524.4L506 524.4Q499.7 524.4 498.5 531.9Z"/>
   <circle class="region-detail" cx="545" cy="470" r="9"/>
   <circle class="region-detail" cx="478" cy="492" r="6"/>
-  <circle class="region-detail" cx="528" cy="560" r="5"/>
-  <circle class="region-fur" cx="560" cy="720" r="8"/>
-  <ellipse class="region-accent" cx="420" cy="440" rx="16" ry="9" transform="rotate(-20 420 440)"/>
+  <circle class="region-detail" cx="529.4" cy="552.2" r="4.9"/>
+  <circle class="region-fur" cx="564.8" cy="691.4" r="7.9"/>
+  <path class="region-accent" d="M416.9 431.5C425.2 428.5 433.3 429.9 435 434.5C436.7 439.2 431.4 445.4 423.1 448.5C414.8 451.5 406.7 450.1 405 445.5C403.3 440.8 408.6 434.6 416.9 431.5Z"/>
 </svg>

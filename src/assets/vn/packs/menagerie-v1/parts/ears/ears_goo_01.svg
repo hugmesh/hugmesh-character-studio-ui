@@ -1,15 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-fur{fill:var(--region-fur,#5fc9a0)}.region-accent{fill:var(--region-accent,#c8f7e3)}</style>
+  <style>.region-fur{fill:var(--region-fur,#76d5ae)}.region-accent{fill:var(--region-accent,#cdf8e5)}</style>
   <!-- Goo ears overlay: rounded blob ears melting at the crown, inner accent pools, drip fingers sliding down the skull rim, one floating droplet per side -->
-  <path class="region-fur" d="M354 262 Q322 160 390 116 Q452 78 494 140 Q516 176 496 232 Q480 268 428 272 Q380 274 354 262 Z"/>
-  <path class="region-fur" d="M670 262 Q702 160 634 116 Q572 78 530 140 Q508 176 528 232 Q544 268 596 272 Q644 274 670 262 Z"/>
-  <ellipse class="region-accent" cx="420" cy="180" rx="32" ry="54" transform="rotate(-18 420 180)"/>
-  <ellipse class="region-accent" cx="604" cy="180" rx="32" ry="54" transform="rotate(18 604 180)"/>
-  <path class="region-fur" d="M348 252 q-12 52 -4 86 q4 18 17 18 q13 0 15 -22 q3 -44 -8 -78 z"/>
-  <path class="region-fur" d="M676 252 q12 52 4 86 q-4 18 -17 18 q-13 0 -15 -22 q-3 -44 8 -78 z"/>
-  <path class="region-fur" d="M504 240 q-6 26 0 44 q3 11 10 11 q8 0 9 -14 q2 -22 -4 -41 z"/>
-  <ellipse class="region-accent" cx="398" cy="132" rx="20" ry="12" transform="rotate(-30 398 132)"/>
-  <ellipse class="region-accent" cx="626" cy="132" rx="20" ry="12" transform="rotate(30 626 132)"/>
+  <path class="region-fur" d="M349.5 246.1Q327.4 156.5 390 116Q452 78 494 140Q516 176 496 232Q480 268 428 272Q389.4 273.6 365 266.2Q354 262 349.5 246.1Z"/>
+  <path class="region-fur" d="M674.5 246.1Q696.6 156.5 634 116Q572 78 530 140Q508 176 528 232Q544 268 596 272Q634.6 273.6 659 266.2Q670 262 674.5 246.1Z"/>
+  <path class="region-accent" d="M403.3 128.6C420.1 123.2 441.2 141.7 450.4 170.1C459.6 198.5 453.5 225.9 436.7 231.4C419.9 236.8 398.8 218.3 389.6 189.9C380.4 161.5 386.5 134.1 403.3 128.6Z"/>
+  <path class="region-accent" d="M620.7 128.6C637.5 134.1 643.6 161.5 634.4 189.9C625.2 218.3 604.1 236.8 587.3 231.4C570.5 225.9 564.4 198.5 573.6 170.1C582.8 141.7 603.9 123.2 620.7 128.6Z"/>
+  <path class="region-fur" d="M346.2 260.1Q336.6 306.7 344 338Q348 356 361 356Q374 356 376 334Q378.7 293.8 369.8 262Q368 256 361.2 254.6L354.8 253.4Q348 252 346.2 260.1Z"/>
+  <path class="region-fur" d="M677.8 260.1Q687.4 306.7 680 338Q676 356 663 356Q650 356 648 334Q645.3 293.8 654.2 262Q656 256 662.8 254.6L669.2 253.4Q676 252 677.8 260.1Z"/>
+  <path class="region-fur" d="M502.8 245.7Q498.7 268 504 284Q507 295 514 295Q522 295 523 281Q524.8 261.7 520.3 244.7Q519 240 513.9 240L509.1 240Q504 240 502.8 245.7Z"/>
+  <path class="region-accent" d="M392 121.6C401.6 116.1 412 116.3 415.3 122C418.6 127.7 413.6 136.9 404 142.4C394.4 147.9 384 147.7 380.7 142C377.4 136.3 382.4 127.1 392 121.6Z"/>
+  <path class="region-accent" d="M632 121.6C641.6 127.1 646.6 136.3 643.3 142C640 147.7 629.6 147.9 620 142.4C610.4 136.9 605.4 127.7 608.7 122C612 116.3 622.4 116.1 632 121.6Z"/>
   <circle class="region-fur" cx="322" cy="392" r="9"/>
   <circle class="region-accent" cx="700" cy="120" r="8"/>
 </svg>

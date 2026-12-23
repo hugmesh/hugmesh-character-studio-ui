@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-fur{fill:var(--region-fur,#8b8e99)}.region-accent{fill:var(--region-accent,#e8e6df)}</style>
+  <style>.region-fur{fill:var(--region-fur,#a6a9b4)}.region-accent{fill:var(--region-accent,#ebe9e3)}</style>
   <!-- Ookami tail: heavy bushy wolf tail hanging low behind the hip, pale tip patch -->
-  <path class="region-fur" d="M622 658 C716 646 798 692 828 782 Q844 846 812 890 Q780 924 736 908 L744 876 Q712 886 692 856 Q676 830 690 806 Q660 782 652 744 Q646 702 630 716 Z"/>
-  <path class="region-accent" d="M804 882 Q790 914 752 902 Q744 894 748 882 Q772 888 790 860 Q800 866 804 882 Z"/>
+  <path class="region-fur" d="M648.8 636.2C737.9 631.6 812.7 671.4 841 745.3Q857 801 825 839.3Q796.5 865.6 758.5 857.5Q749 855 751.7 845.5L754.3 836.6Q757 827.1 747.7 828.9Q722 831.9 705 809.7Q693.5 793.5 697.5 778.2Q703 766.2 691.2 756.8Q671.3 738.3 665 712.3Q660.5 685.2 649.9 684.9Q641.8 687.9 639.2 673.1L635.6 652.2Q633 637.5 648.8 636.2Z"/>
+  <path class="region-accent" d="M813.2 838.7Q798.3 858.9 765 849.7Q759.7 845.1 759.7 839Q761 832.3 767.4 833.2Q783.7 834.1 797.1 820.2Q803 813.2 809.1 817.8Q811.7 820.4 813.6 823.9Q817 832.3 813.2 838.7Z"/>
 </svg>

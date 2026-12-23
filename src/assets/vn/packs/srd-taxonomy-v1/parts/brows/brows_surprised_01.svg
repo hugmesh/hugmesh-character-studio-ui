@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-line{fill:none;stroke:var(--region-line,#5a4450);stroke-width:22;stroke-linecap:round}</style>
-  <!-- Surprised brows: shot way up in tall startled arcs -->
-  <path class="region-line" d="M400 246Q446 214 492 246"/>
-  <path class="region-line" d="M532 246Q578 214 624 246"/>
+  <style>.region-line{fill:none;stroke:var(--region-line,#5a4450);stroke-width:17;stroke-linecap:round;stroke-linejoin:round}</style>
+  <!-- Surprised brows -->
+  <path class="region-line" d="M409 234Q443 202 477 232"/>
+  <path class="region-line" d="M615 234Q581 202 547 232"/>
 </svg>

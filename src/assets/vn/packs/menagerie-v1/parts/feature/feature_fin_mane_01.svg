@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-accent{fill:var(--region-accent,#a5e3da)}.region-detail{fill:var(--region-detail,#28545e)}</style>
+  <style>.region-accent{fill:var(--region-accent,#b3ece4)}.region-detail{fill:var(--region-detail,#476f78)}</style>
   <!-- Dorsal fin-mane: webbed membrane crest with a crown tuft between the ears, spiked fin fall running down the right side of the neck onto the back, ray spines inside the web -->
-  <path class="region-accent" d="M466 118 Q484 74 512 62 Q540 74 558 118 Q536 146 512 142 Q488 146 466 118 Z"/>
-  <path class="region-detail" d="M496 92 L502 136 L488 134 Z"/>
-  <path class="region-detail" d="M528 92 L522 136 L536 134 Z"/>
-  <path class="region-accent" d="M466 128 Q398 170 380 244 L416 232 Q396 284 404 336 Q438 296 462 300 Q442 212 466 128 Z"/>
-  <path class="region-detail" d="M430 200 L410 258 L398 246 Z"/>
-  <path class="region-accent" d="M560 120 Q664 168 706 262 L666 268 Q724 314 740 400 L696 396 Q744 458 748 546 L706 528 Q736 586 724 646 Q676 604 650 540 Q616 452 622 356 Q610 232 560 120 Z"/>
-  <path class="region-detail" d="M632 236 L690 268 L628 252 Z"/>
-  <path class="region-detail" d="M638 350 L714 402 L634 366 Z"/>
-  <path class="region-detail" d="M648 468 L712 534 L644 484 Z"/>
-  <path class="region-accent" d="M718 640 Q736 676 726 712 Q700 684 702 650 Z"/>
+  <path class="region-accent" d="M473.3 102.3Q485.6 79 501.6 67.8Q512 62 522.4 67.8Q538.4 79 550.7 102.3Q558 118 546.9 130Q530 145 512 142Q494 145 477.1 130Q466 118 473.3 102.3Z"/>
+  <path class="region-detail" d="M498 106.4L501.4 131.2Q502 136 497.2 135.3L492.8 134.7Q488 134 488.9 129.3L493.3 106.3Q496 92 498 106.4Z"/>
+  <path class="region-detail" d="M526 106.4L522.6 131.2Q522 136 526.8 135.3L531.2 134.7Q536 134 535.1 129.3L530.7 106.3Q528 92 526 106.4Z"/>
+  <path class="region-accent" d="M453.4 136.4Q401.5 173.4 383.3 232Q380 244 392.2 239.9L403.8 236.1Q416 232 411.6 244.4Q399.3 283 402.3 321.6Q404 336 416.9 322.1Q436.4 302.9 452.2 300.1Q462 300 458.9 285.2Q445.4 212.3 462.3 142.2Q466 128 453.4 136.4Z"/>
+  <path class="region-detail" d="M425.1 214.2L411.9 252.5Q410 258 405.9 253.9L402.1 250.1Q398 246 401.3 241.3L421.4 212.3Q430 200 425.1 214.2Z"/>
+  <path class="region-accent" d="M574.1 126.8Q660.6 171.2 700.4 250.3Q706 262 692.4 264L679.6 266Q666 268 675.6 276.1Q720.3 316.7 736.7 384.4Q740 400 725.1 398.6L710.9 397.4Q696 396 704.3 407.4Q740.4 460.1 746.9 530.4Q748 546 734.2 540.1L719.8 533.9Q706 528 712.5 541.8Q731.6 586.2 726.3 631.8Q724 646 713.4 636.2Q673.1 596.8 650 540Q616 452 622 356Q610.7 239.5 565.9 133.6Q560 120 574.1 126.8Z"/>
+  <path class="region-detail" d="M636.9 238.7L676.9 260.8Q690 268 675.5 264.3L633.4 253.4Q628 252 629.4 246.6L630.6 241.4Q632 236 636.9 238.7Z"/>
+  <path class="region-detail" d="M642.6 353.2L701.6 393.5Q714 402 700.3 395.8L639.1 368.3Q634 366 635.4 360.6L636.6 355.4Q638 350 642.6 353.2Z"/>
+  <path class="region-detail" d="M651.9 472L701.6 523.2Q712 534 699.9 525.1L648.5 487.3Q644 484 645.4 478.6L646.6 473.4Q648 468 651.9 472Z"/>
+  <path class="region-accent" d="M720.8 646Q732.1 672 728.8 698.1Q726 712 716.4 700.1Q702.2 679.5 701.9 656Q702 650 707.4 646.6L712.6 643.4Q718 640 720.8 646Z"/>
 </svg>

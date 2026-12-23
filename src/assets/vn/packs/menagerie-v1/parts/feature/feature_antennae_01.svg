@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-accent{fill:var(--region-accent,#f0e6d0)}.region-detail{fill:var(--region-detail,#7a6248)}</style>
+  <style>.region-accent{fill:var(--region-accent,#f2e9d5)}.region-detail{fill:var(--region-detail,#8e775f)}</style>
   <!-- Feathered moth antennae: broad soft plumes (accent) rising from the skull crown over curved central stalks with slim barb lines (detail) -->
-  <path class="region-accent" d="M470 204 Q402 150 368 76 Q356 48 366 28 Q402 36 432 74 Q462 118 478 172 Q482 192 474 206 Z"/>
-  <path class="region-accent" d="M554 204 Q622 150 656 76 Q668 48 658 28 Q622 36 592 74 Q562 118 546 172 Q542 192 550 206 Z"/>
-  <path class="region-detail" d="M472 206 Q420 140 380 50 Q386 44 392 48 Q434 130 482 198 Z"/>
-  <path class="region-detail" d="M552 206 Q604 140 644 50 Q638 44 632 48 Q590 130 542 198 Z"/>
-  <path class="region-detail" d="M452 168 Q424 150 400 142 Q424 156 450 176 Z"/>
-  <path class="region-detail" d="M434 132 Q408 112 388 104 Q410 120 432 142 Z"/>
-  <path class="region-detail" d="M414 96 Q394 76 380 66 Q396 84 412 106 Z"/>
-  <path class="region-detail" d="M572 168 Q600 150 624 142 Q600 156 574 176 Z"/>
-  <path class="region-detail" d="M590 132 Q616 112 636 104 Q614 120 592 142 Z"/>
-  <path class="region-detail" d="M610 96 Q630 76 644 66 Q628 84 612 106 Z"/>
+  <path class="region-accent" d="M470 204Q402 150 368 76Q359.4 56 362.1 40Q366 28 378.5 31.7Q407.3 42.7 432 74Q462 118 478 172Q481.8 191.2 474.6 204.8Q474 206 472.6 205.3L470 204Z"/>
+  <path class="region-accent" d="M554 204Q622 150 656 76Q664.6 56 661.9 40Q658 28 645.5 31.7Q616.7 42.7 592 74Q562 118 546 172Q542.2 191.2 549.4 204.8Q550 206 551.4 205.3L554 204Z"/>
+  <path class="region-detail" d="M469.5 202.8Q420.6 139.8 382.3 55.2Q380 50 384.1 47.1Q388 45.4 392 48Q433 128 479.6 194.6Q482 198 478.6 200.7L475.4 203.3Q472 206 469.5 202.8Z"/>
+  <path class="region-detail" d="M554.5 202.8Q603.4 139.8 641.7 55.2Q644 50 639.9 47.1Q636 45.4 632 48Q591 128 544.4 194.6Q542 198 545.4 200.7L548.6 203.3Q552 206 554.5 202.8Z"/>
+  <path class="region-detail" d="M449.3 166.3Q430 154.1 412.6 146.8Q400 142 412 149.3Q429.3 160.2 447.6 174.2Q450 176 450.7 173.3L451.3 170.7Q452 168 449.3 166.3Z"/>
+  <path class="region-detail" d="M430.7 129.5Q413.8 116.8 399.5 109.3Q388 104 399.3 112.6Q414.4 124.6 429.4 139.4Q432 142 432.7 138.6L433.3 135.4Q434 132 430.7 129.5Z"/>
+  <path class="region-detail" d="M411 93Q399.4 81.6 389.9 73.7Q380 66 389.4 76.9Q399.6 89.1 409.8 103Q412 106 412.7 102.6L413.3 99.4Q414 96 411 93Z"/>
+  <path class="region-detail" d="M574.7 166.3Q594 154.1 611.4 146.8Q624 142 612 149.3Q594.7 160.2 576.4 174.2Q574 176 573.3 173.3L572.7 170.7Q572 168 574.7 166.3Z"/>
+  <path class="region-detail" d="M593.3 129.5Q610.2 116.8 624.5 109.3Q636 104 624.7 112.6Q609.6 124.6 594.6 139.4Q592 142 591.3 138.6L590.7 135.4Q590 132 593.3 129.5Z"/>
+  <path class="region-detail" d="M613 93Q624.6 81.6 634.1 73.7Q644 66 634.6 76.9Q624.4 89.1 614.2 103Q612 106 611.3 102.6L610.7 99.4Q610 96 613 93Z"/>
 </svg>

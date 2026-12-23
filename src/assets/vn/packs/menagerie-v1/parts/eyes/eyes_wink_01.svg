@@ -1,10 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-iris{fill:var(--region-iris,#3a78c2)}.region-detail{fill:var(--region-detail,#33303b)}.region-line{fill:none;stroke:var(--region-line,#4a3526);stroke-width:14;stroke-linecap:round;stroke-linejoin:round}</style>
-  <!-- Wink: one eye open, the other a happy arc -->
-  <ellipse class="region-iris" cx="440" cy="300" rx="40" ry="40"/>
-  <ellipse class="region-detail" cx="443" cy="304" rx="17" ry="17"/>
-  <ellipse fill="#ffffff" cx="428" cy="288" rx="9" ry="9"/>
-  <ellipse fill="#ffffff" cx="452" cy="314" rx="4" ry="4"/>
-  <path class="region-line" d="M546 312 Q584 268 622 312"/>
-  <path class="region-line" d="M624 312 q8 8 14 8"/>
+  <style>.region-iris{fill:var(--region-iris,#3f7fd0)}.region-pupil{fill:var(--region-pupil,#2c2440)}.region-line{fill:none;stroke:var(--region-line,#54404c);stroke-width:14;stroke-linecap:round;stroke-linejoin:round}</style>
+  <!-- Wink eyes, set above the muzzle -->
+  <path class="region-iris" d="M442 258A46 60 6 1 1 430 378A46 60 6 1 1 442 258Z"/>
+  <ellipse class="region-pupil" cx="438" cy="322" rx="19.3" ry="23.2"/>
+  <circle fill="#ffffff" cx="422.2" cy="291.6" r="14.3"/>
+  <circle fill="#ffffff" cx="452.6" cy="345.6" r="6"/>
+  <path fill="#fff3a0" d="M422.2 338.8Q422.2 348 431.4 348Q422.2 348 422.2 357.2Q422.2 348 413 348Q422.2 348 422.2 338.8Z"/>
+  <path class="region-line" d="M385 288Q428 232.8 487 267.6"/>
+  <path class="region-line" d="M385 288Q377 286 368 275"/>
+  <path class="region-line" d="M542 322Q588 272 634 322"/>
+  <path class="region-line" d="M634 322Q643 326 651 319"/>
 </svg>

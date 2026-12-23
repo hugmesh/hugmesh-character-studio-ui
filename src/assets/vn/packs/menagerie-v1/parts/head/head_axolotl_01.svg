@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-fur{fill:var(--region-fur,#f2b8c6)}.region-accent{fill:var(--region-accent,#e0708e)}.region-line{fill:none;stroke:var(--region-line,#8a4a5e);stroke-width:13;stroke-linecap:round}</style>
+  <style>.region-fur{fill:var(--region-fur,#f2bcc9)}.region-accent{fill:var(--region-accent,#ff95b0)}.region-line{fill:none;stroke:var(--region-line,#54404c);stroke-width:13;stroke-linecap:round}</style>
   <!-- Axolotl head: wide rounded face, three feathery external gill fronds per side with filament tips, baked-in wide smile and tiny nostrils -->
-  <ellipse class="region-accent" cx="300" cy="178" rx="74" ry="24" transform="rotate(40 300 178)"/>
-  <ellipse class="region-accent" cx="258" cy="252" rx="80" ry="26" transform="rotate(8 258 252)"/>
-  <ellipse class="region-accent" cx="288" cy="330" rx="72" ry="24" transform="rotate(-24 288 330)"/>
-  <ellipse class="region-accent" cx="724" cy="178" rx="74" ry="24" transform="rotate(-40 724 178)"/>
-  <ellipse class="region-accent" cx="766" cy="252" rx="80" ry="26" transform="rotate(-8 766 252)"/>
-  <ellipse class="region-accent" cx="736" cy="330" rx="72" ry="24" transform="rotate(24 736 330)"/>
+  <g class="ear-l"><path class="region-accent" d="M315.4 159.6C346.7 185.9 365.2 215.4 356.7 225.6C348.2 235.7 315.9 222.7 284.6 196.4C253.3 170.1 234.8 140.6 243.3 130.4C251.8 120.3 284.1 133.3 315.4 159.6Z"/></g>
+  <g class="ear-r"><path class="region-accent" d="M708.6 159.6C739.9 133.3 772.2 120.3 780.7 130.4C789.2 140.6 770.7 170.1 739.4 196.4C708.1 222.7 675.8 235.7 667.3 225.6C658.8 215.4 677.3 185.9 708.6 159.6Z"/></g>
+  <path class="region-accent" d="M261.6 226.3C305.4 232.4 339.2 248.9 337.2 263.1C335.2 277.4 298.1 283.9 254.4 277.7C210.6 271.6 176.8 255.1 178.8 240.9C180.8 226.6 217.9 220.1 261.6 226.3Z"/>
+  <path class="region-accent" d="M278.2 308.1C314.6 291.9 348.4 288.6 353.8 300.7C359.2 312.8 334.1 335.8 297.8 351.9C261.4 368.1 227.6 371.4 222.2 359.3C216.8 347.2 241.9 324.2 278.2 308.1Z"/>
+  <path class="region-accent" d="M762.4 226.3C806.1 220.1 843.2 226.6 845.2 240.9C847.2 255.1 813.4 271.6 769.6 277.7C725.9 283.9 688.8 277.4 686.8 263.1C684.8 248.9 718.6 232.4 762.4 226.3Z"/>
+  <path class="region-accent" d="M745.8 308.1C782.1 324.2 807.2 347.2 801.8 359.3C796.4 371.4 762.6 368.1 726.2 351.9C689.9 335.8 664.8 312.8 670.2 300.7C675.6 288.6 709.4 291.9 745.8 308.1Z"/>
   <circle class="region-accent" cx="240" cy="126" r="14"/>
   <circle class="region-accent" cx="174" cy="240" r="14"/>
   <circle class="region-accent" cx="217" cy="362" r="14"/>
@@ -15,7 +15,9 @@
   <circle class="region-accent" cx="807" cy="362" r="14"/>
   <circle class="region-fur" cx="512" cy="330" r="200"/>
   <ellipse class="region-fur" cx="512" cy="398" rx="192" ry="112"/>
-  <path class="region-line" d="M414 430 q98 78 196 0"/>
-  <path class="region-line" d="M490 384 l6 4"/>
-  <path class="region-line" d="M528 388 l6 -4"/>
+  <path class="region-line" d="M414 430Q512 508 610 430"/>
+  <path class="region-line" d="M490 384L496 388"/>
+  <path class="region-line" d="M528 388L534 384"/>
+  <ellipse fill="#f2a0b3" opacity="0.55" cx="374" cy="404" rx="32" ry="18"/>
+  <ellipse fill="#f2a0b3" opacity="0.55" cx="650" cy="404" rx="32" ry="18"/>
 </svg>

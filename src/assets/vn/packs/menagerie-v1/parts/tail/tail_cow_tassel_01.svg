@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-fur{fill:var(--region-fur,#ece5d8)}.region-accent{fill:var(--region-accent,#d9cfbe)}.region-detail{fill:var(--region-detail,#3a332e)}</style>
+  <style>.region-fur{fill:var(--region-fur,#ebe5d9)}.region-accent{fill:var(--region-accent,#e4dbcb)}.region-detail{fill:var(--region-detail,#524953)}</style>
   <!-- Cow tassel tail: thin rope tail swinging out from the hip, banded near the end and finishing in a dark brushy tassel -->
-  <path class="region-fur" d="M636 664 Q700 690 716 770 Q726 838 712 886 L688 882 Q700 830 690 776 Q678 712 628 694 Z"/>
-  <path class="region-accent" d="M682 866 L720 870 L718 892 L682 888 Z"/>
-  <path class="region-detail" d="M676 884 Q700 870 726 884 Q740 924 714 966 Q700 980 688 966 Q664 924 676 884 Z"/>
-  <path class="region-detail" d="M690 962 L696 990 L704 964 L712 988 L718 960 Z"/>
+  <path class="region-fur" d="M656.8 645.9Q714.1 670 729 734.9Q738.2 789.4 727.1 829.1Q725 835.8 716.8 834.6L709.2 833.5Q701 832.3 702.9 824.5Q712.1 783 703 740.1Q692 689.2 648 671.7Q639.6 668.8 642.6 659.9L645.4 651.6Q648.4 642.7 656.8 645.9Z"/>
+  <path class="region-accent" d="M701.5 819L726.5 821.3Q733 821.9 732.3 828.4L731.7 834.5Q731 841 724.5 840.4L701.5 838.2Q695 837.6 695 831.1L695 824.9Q695 818.4 701.5 819Z"/>
+  <path class="region-detail" d="M702.1 829.3Q713.4 826.7 725.1 829.3Q739 834.1 742.8 846.8Q748.3 875.5 727 905.4Q713 917.6 701 905.4Q681.5 875.7 685.8 847.1Q689 834.1 702.1 829.3Z"/>
+  <path class="region-detail" d="M705 910.2L707 918.4Q709 926.3 711.7 918.6L714.5 910.8Q717 903.7 719.7 910.8L722.3 917.5Q725 924.6 726.8 917.2L729 908.5Q731 900.2 722.5 900.7L711.5 901.4Q703 901.9 705 910.2Z"/>
 </svg>

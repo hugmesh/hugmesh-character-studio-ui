@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-iris{fill:var(--region-iris,#3a78c2)}.region-detail{fill:var(--region-detail,#33303b)}.region-line{fill:none;stroke:var(--region-line,#5a4450);stroke-width:14;stroke-linecap:round}</style>
-  <!-- Angry eyes: hard upper lids slant down toward the nose (tsuri-me), irises cut by the lid -->
-  <path class="region-iris" d="M402 306L492 336Q498 392 444 398Q396 386 402 306Z"/>
-  <path class="region-iris" d="M622 306L532 336Q526 392 580 398Q628 386 622 306Z"/>
-  <circle class="region-detail" cx="452" cy="358" r="16"/>
-  <circle class="region-detail" cx="572" cy="358" r="16"/>
-  <circle fill="#ffffff" cx="436" cy="346" r="11"/>
-  <circle fill="#ffffff" cx="588" cy="346" r="11"/>
-  <circle fill="#ffffff" cx="464" cy="378" r="5"/>
-  <circle fill="#ffffff" cx="560" cy="378" r="5"/>
-  <path class="region-line" d="M392 296Q448 306 500 334"/>
-  <path class="region-line" d="M632 296Q576 306 524 334"/>
+  <style>.region-iris{fill:var(--region-iris,#3a78c2)}.region-pupil{fill:var(--region-pupil,#33303b)}.region-line{fill:none;stroke:var(--region-line,#5a4450);stroke-width:14;stroke-linecap:round;stroke-linejoin:round}</style>
+  <!-- Angry eyes -->
+  <path class="region-iris" d="M397 310.4L493 340.8Q493 393.6 445 398.8Q391 387 397 310.4Z"/>
+  <circle class="region-pupil" cx="449" cy="360.6" r="16.5"/>
+  <circle fill="#ffffff" cx="429" cy="351.3" r="10"/>
+  <circle fill="#ffffff" cx="459" cy="381.7" r="5.5"/>
+  <path class="region-line" d="M390 302.5Q437 317 500 342.1"/>
+  <path class="region-iris" d="M627 310.4L531 340.8Q531 393.6 579 398.8Q633 387 627 310.4Z"/>
+  <circle class="region-pupil" cx="575" cy="360.6" r="16.5"/>
+  <circle fill="#ffffff" cx="563" cy="351.3" r="10"/>
+  <circle fill="#ffffff" cx="593" cy="381.7" r="5.5"/>
+  <path class="region-line" d="M634 302.5Q587 317 524 342.1"/>
 </svg>

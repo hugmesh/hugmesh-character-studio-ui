@@ -1,20 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-accent{fill:var(--region-accent,#c9b8f0)}.region-detail{fill:none;stroke:var(--region-detail,#4b3f78);stroke-width:8;stroke-linecap:round;stroke-linejoin:round}</style>
+  <style>.region-accent{fill:var(--region-accent,#dacaff)}.region-detail{fill:none;stroke:var(--region-detail,#665c92);stroke-width:8;stroke-linecap:round;stroke-linejoin:round}</style>
   <!-- Crystal shard wings: fans of elongated faceted shards radiating from each shoulder, edge lines down each shard -->
-  <path class="region-accent" d="M402 462 L150 176 L104 232 L368 486 Z"/>
-  <path class="region-accent" d="M394 478 L96 344 L84 412 L376 508 Z"/>
-  <path class="region-accent" d="M392 502 L136 528 L150 596 L392 546 Z"/>
-  <path class="region-accent" d="M404 524 L232 668 L272 712 L420 560 Z"/>
-  <path class="region-accent" d="M622 462 L874 176 L920 232 L656 486 Z"/>
-  <path class="region-accent" d="M630 478 L928 344 L940 412 L648 508 Z"/>
-  <path class="region-accent" d="M632 502 L888 528 L874 596 L632 546 Z"/>
-  <path class="region-accent" d="M620 524 L792 668 L752 712 L604 560 Z"/>
-  <path class="region-detail" d="M382 470 L138 212"/>
-  <path class="region-detail" d="M380 492 L106 380"/>
-  <path class="region-detail" d="M384 522 L148 560"/>
-  <path class="region-detail" d="M406 540 L258 686"/>
-  <path class="region-detail" d="M642 470 L886 212"/>
-  <path class="region-detail" d="M644 492 L918 380"/>
-  <path class="region-detail" d="M640 522 L876 560"/>
-  <path class="region-detail" d="M618 540 L766 686"/>
+  <path class="region-accent" d="M392.6 451.4L159.9 187.3Q150 176 140.5 187.6L113.5 220.4Q104 232 114.8 242.4L357.8 476.2Q368 486 379.6 477.8L390.4 470.2Q402 462 392.6 451.4Z"/>
+  <path class="region-accent" d="M383.4 473.2L109.7 350.2Q96 344 93.4 358.8L86.6 397.2Q84 412 98.3 416.6L364.5 503.4Q375.6 507 381.9 497.1L387.8 487.8Q394 478 383.4 473.2Z"/>
+  <path class="region-accent" d="M378.8 502.9L147.3 523.1Q132.3 524.4 133.5 539.3L135.8 568.6Q137 583.5 151.8 580.9L371.6 542.3Q384.7 540 387.1 527L389.5 514.8Q392 501.7 378.8 502.9Z"/>
+  <path class="region-accent" d="M392.4 527.2L231.4 637.7Q219 646.2 229.8 656.5L248.2 674.1Q259 684.4 270.4 674.6L403.7 559.5Q412.2 552.2 408.6 541.6L405.3 531.5Q401.7 520.9 392.4 527.2Z"/>
+  <path class="region-accent" d="M631.4 451.4L864.1 187.3Q874 176 883.5 187.6L910.5 220.4Q920 232 909.2 242.4L666.2 476.2Q656 486 644.4 477.8L633.6 470.2Q622 462 631.4 451.4Z"/>
+  <path class="region-accent" d="M640.6 473.2L914.3 350.2Q928 344 930.6 358.8L937.4 397.2Q940 412 925.7 416.6L659.5 503.4Q648.4 507 642.1 497.1L636.2 487.8Q630 478 640.6 473.2Z"/>
+  <path class="region-accent" d="M645.2 502.9L876.7 523.1Q891.7 524.4 890.5 539.3L888.2 568.6Q887 583.5 872.2 580.9L652.4 542.3Q639.3 540 636.9 527L634.5 514.8Q632 501.7 645.2 502.9Z"/>
+  <path class="region-accent" d="M631.6 527.2L792.6 637.7Q805 646.2 794.2 656.5L775.8 674.1Q765 684.4 753.6 674.6L620.3 559.5Q611.8 552.2 615.4 541.6L618.7 531.5Q622.3 520.9 631.6 527.2Z"/>
+  <path class="region-detail" d="M382 470L138 212"/>
+  <path class="region-detail" d="M380 492L106 380"/>
+  <path class="region-detail" d="M381.6 519.1L137 552.2"/>
+  <path class="region-detail" d="M400.7 534.8L245 661.8"/>
+  <path class="region-detail" d="M642 470L886 212"/>
+  <path class="region-detail" d="M644 492L918 380"/>
+  <path class="region-detail" d="M642.4 519.1L887 552.2"/>
+  <path class="region-detail" d="M623.3 534.8L779 661.8"/>
 </svg>

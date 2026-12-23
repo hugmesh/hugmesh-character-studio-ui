@@ -1,12 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-iris{fill:var(--region-iris,#3a78c2)}.region-detail{fill:var(--region-detail,#33303b)}</style>
-  <!-- Round toony eyes: big friendly iris, dark pupil, bright double glint -->
-  <circle class="region-iris" cx="440" cy="300" r="40"/>
-  <circle class="region-iris" cx="584" cy="300" r="40"/>
-  <circle class="region-detail" cx="443" cy="304" r="17"/>
-  <circle class="region-detail" cx="581" cy="304" r="17"/>
-  <circle fill="#ffffff" cx="428" cy="288" r="9"/>
-  <circle fill="#ffffff" cx="572" cy="288" r="9"/>
-  <circle fill="#ffffff" cx="452" cy="314" r="4"/>
-  <circle fill="#ffffff" cx="596" cy="314" r="4"/>
+  <style>.region-iris{fill:var(--region-iris,#3f7fd0)}.region-pupil{fill:var(--region-pupil,#2c2440)}.region-line{fill:none;stroke:var(--region-line,#54404c);stroke-width:14;stroke-linecap:round;stroke-linejoin:round}</style>
+  <!-- Round eyes, set above the muzzle -->
+  <path class="region-iris" d="M442 258A46 60 6 1 1 430 378A46 60 6 1 1 442 258Z"/>
+  <ellipse class="region-pupil" cx="438" cy="322" rx="19.3" ry="23.2"/>
+  <circle fill="#ffffff" cx="422.2" cy="291.6" r="14.3"/>
+  <circle fill="#ffffff" cx="452.6" cy="345.6" r="6"/>
+  <path fill="#fff3a0" d="M422.2 338.8Q422.2 348 431.4 348Q422.2 348 422.2 357.2Q422.2 348 413 348Q422.2 348 422.2 338.8Z"/>
+  <path class="region-line" d="M385 288Q428 232.8 487 267.6"/>
+  <path class="region-line" d="M385 288Q377 286 368 275"/>
+  <path class="region-iris" d="M582 258A46 60 -6 1 1 594 378A46 60 -6 1 1 582 258Z"/>
+  <ellipse class="region-pupil" cx="586" cy="322" rx="19.3" ry="23.2"/>
+  <circle fill="#ffffff" cx="574.2" cy="291.6" r="14.3"/>
+  <circle fill="#ffffff" cx="604.6" cy="345.6" r="6"/>
+  <path fill="#fff3a0" d="M574.2 338.8Q574.2 348 583.4 348Q574.2 348 574.2 357.2Q574.2 348 565 348Q574.2 348 574.2 338.8Z"/>
+  <path class="region-line" d="M639 288Q596 232.8 537 267.6"/>
+  <path class="region-line" d="M639 288Q647 286 656 275"/>
 </svg>

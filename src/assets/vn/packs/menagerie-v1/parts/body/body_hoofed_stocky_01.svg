@@ -1,15 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-fur{fill:var(--region-fur,#ece5d8)}.region-accent{fill:var(--region-accent,#d9cfbe)}.region-detail{fill:var(--region-detail,#3a332e)}</style>
+  <style>.region-fur{fill:var(--region-fur,#ebe5d9)}.region-accent{fill:var(--region-accent,#e4dbcb)}.region-detail{fill:var(--region-detail,#524953)}</style>
   <!-- Stocky hoofed body (bovine build): wide chest and barrel belly, sturdy arms with rounded hand-hooves, thick legs on dark cloven hooves -->
-  <path class="region-fur" d="M466 458 Q512 490 558 458 L572 550 Q512 572 452 550 Z"/>
-  <path class="region-fur" d="M452 544 Q360 592 364 700 Q368 792 438 812 L586 812 Q656 792 660 700 Q664 592 572 544 Q512 570 452 544 Z"/>
-  <ellipse class="region-accent" cx="512" cy="678" rx="96" ry="112"/>
-  <path class="region-fur" d="M416 586 Q384 654 390 728 L424 734 Q428 662 448 610 Z"/>
-  <path class="region-fur" d="M608 586 Q640 654 634 728 L600 734 Q596 662 576 610 Z"/>
-  <ellipse class="region-detail" cx="408" cy="744" rx="19" ry="16"/>
-  <ellipse class="region-detail" cx="616" cy="744" rx="19" ry="16"/>
-  <path class="region-fur" d="M462 792 Q448 856 456 908 L506 908 Q510 852 504 798 Z"/>
-  <path class="region-fur" d="M562 792 Q576 856 568 908 L518 908 Q514 852 520 798 Z"/>
-  <path class="region-detail" d="M450 906 L508 906 L502 958 L482 958 L480 928 L476 958 L456 958 Z"/>
-  <path class="region-detail" d="M574 906 L516 906 L522 958 L542 958 L544 928 L548 958 L568 958 Z"/>
+  <path class="region-fur" d="M478.3 465.4Q512 482.6 545.7 465.4Q558 458 561.1 472.7L573 528.8Q576.1 543.5 561.7 547.3Q512 558.8 462.3 547.3Q447.9 543.5 451 528.8L462.9 472.7Q466 458 478.3 465.4Z"/>
+  <path class="region-fur" d="M434.2 544.7Q347.3 587 351 674Q355 754 430.6 771.4L593.4 771.4Q669 754 673 674Q676.7 587 589.8 544.7Q575.4 538.3 561.3 542.8Q512 556.4 462.7 542.8Q448.6 538.3 434.2 544.7Z"/>
+  <ellipse class="region-accent" cx="512" cy="654.9" rx="105.6" ry="97.4"/>
+  <path class="region-fur" d="M399.5 587.2Q374.9 634.9 376.9 686Q377.8 698.4 390.5 700.1L402.5 701.8Q415.2 703.6 416.4 689.6Q421.3 643.3 436.5 607.1Q441.6 595.7 429.6 588.6L418.4 581.9Q406.4 574.8 399.5 587.2Z"/>
+  <path class="region-fur" d="M624.5 587.2Q649.1 634.9 647.1 686Q646.2 698.4 633.5 700.1L621.5 701.8Q608.8 703.6 607.6 689.6Q602.7 643.3 587.5 607.1Q582.4 595.7 594.4 588.6L605.6 581.9Q617.6 574.8 624.5 587.2Z"/>
+  <ellipse class="region-detail" cx="397.6" cy="712.3" rx="20.9" ry="13.9"/>
+  <ellipse class="region-detail" cx="626.4" cy="712.3" rx="20.9" ry="13.9"/>
+  <path class="region-fur" d="M453.1 769.9Q444.6 808.4 448.4 841.7Q450.4 855 465.4 855L490.4 855Q505.4 855 506.5 839.8Q508.4 806.5 505 773.9Q503.2 759.3 488.3 757.6L471.9 755.7Q457 754 453.1 769.9Z"/>
+  <path class="region-fur" d="M570.9 769.9Q579.4 808.4 575.6 841.7Q573.6 855 558.6 855L533.6 855Q518.6 855 517.5 839.8Q515.6 806.5 519 773.9Q520.8 759.3 535.7 757.6L552.1 755.7Q567 754 570.9 769.9Z"/>
+  <path class="region-detail" d="M458.8 853.2L492.6 853.2Q507.6 853.2 505.4 868.1L502.1 891.1Q501 898.5 493.5 898.5L486.5 898.5Q479 898.5 478.4 891L477.5 881.2Q476.8 872.4 475.3 881.1L473.6 891.1Q472.4 898.5 464.9 898.5L457.9 898.5Q450.4 898.5 449.3 891.1L446 868.1Q443.8 853.2 458.8 853.2Z"/>
+  <path class="region-detail" d="M565.2 853.2L531.4 853.2Q516.4 853.2 518.6 868.1L521.9 891.1Q523 898.5 530.5 898.5L537.5 898.5Q545 898.5 545.6 891L546.5 881.2Q547.2 872.4 548.7 881.1L550.4 891.1Q551.6 898.5 559.1 898.5L566.1 898.5Q573.6 898.5 574.7 891.1L578 868.1Q580.2 853.2 565.2 853.2Z"/>
 </svg>

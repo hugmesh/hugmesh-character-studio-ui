@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-fur{fill:var(--region-fur,#e8913a)}.region-accent{fill:var(--region-accent,#f7efe2)}</style>
+  <style>.region-fur{fill:var(--region-fur,#f6a459)}.region-accent{fill:var(--region-accent,#f6efe3)}</style>
   <!-- Kitsune tail: single big fluffy fox tail swept up behind, wavy cream tip -->
-  <path class="region-fur" d="M634 728 Q764 744 836 656 Q896 578 878 472 Q862 382 788 362 Q722 346 692 412 Q670 462 684 522 Q658 574 644 646 Q636 690 634 728 Z"/>
-  <path class="region-accent" d="M788 362 Q722 346 692 412 Q680 440 682 470 L714 448 L734 476 L760 450 L786 478 L812 452 L838 474 Q862 470 866 452 Q846 380 788 362 Z"/>
+  <path class="region-fur" d="M662.5 699.8Q781.6 707.4 849 635.7Q909 567.9 878 472Q862 382 788 362Q722 346 692 412Q672.9 455.4 682.8 504.2Q686.4 519.1 682.3 531.6Q668.9 572.8 657 627Q650.2 657.4 647.4 684.4Q646.2 698.4 662.5 699.8Z"/>
+  <path class="region-accent" d="M788 362Q722 346 692 412Q682.6 433.9 681.8 457Q682 470 692.9 462.5L704.4 454.6Q714 448 720.8 457.5L727.2 466.5Q734 476 742.3 467.7L751.2 458.8Q760 450 768.5 459.2L777.5 468.8Q786 478 794.8 469.2L803.8 460.2Q812 452 820.8 459.5L829.2 466.5Q838 474 849.5 470.8Q863.1 465.1 866 452Q846 380 788 362Z"/>
 </svg>

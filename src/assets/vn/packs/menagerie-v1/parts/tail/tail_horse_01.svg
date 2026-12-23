@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-fur{fill:var(--region-fur,#9c6a3f)}.region-accent{fill:var(--region-accent,#58402a)}.region-detail{fill:none;stroke:var(--region-detail,#33261c);stroke-width:10;stroke-linecap:round}</style>
+  <style>.region-fur{fill:var(--region-fur,#c09068)}.region-accent{fill:var(--region-accent,#6c595a)}.region-detail{fill:none;stroke:var(--region-detail,#483c43);stroke-width:10;stroke-linecap:round}</style>
   <!-- Horse tail: furred dock at the hip with a long flowing fall of hair sweeping down behind, ending in pointed strands. -->
-  <path class="region-accent" d="M636 672 Q724 696 746 796 Q760 878 730 958 L706 886 L692 962 L668 878 L654 946 L642 848 Q620 768 628 698 Q628 678 636 672 Z"/>
-  <ellipse class="region-fur" cx="652" cy="700" rx="32" ry="42"/>
-  <path class="region-detail" d="M690 750 Q712 820 704 900"/>
-  <path class="region-detail" d="M662 730 Q676 800 668 880"/>
+  <path class="region-accent" d="M657.4 652Q738.1 675 759 757.5Q771.6 821.7 748.6 884.4Q743 898.5 737.6 884.5L724.4 849.8Q719 835.8 715.9 850.5L708.1 887.3Q705 901.9 700.3 887.7L685.7 843.1Q681 828.9 677.5 843.5L670.5 873.4Q667 888 664.9 873.2L655 802.8Q630.8 733.2 639.6 672.3Q639.6 660.8 643.4 654.6Q648.4 649.6 657.4 652Z"/>
+  <ellipse class="region-fur" cx="665" cy="674" rx="33.1" ry="36.5"/>
+  <path class="region-detail" d="M703 717.5Q725 778.4 717 848"/>
+  <path class="region-detail" d="M675 700.1Q689 761 681 830.6"/>
 </svg>

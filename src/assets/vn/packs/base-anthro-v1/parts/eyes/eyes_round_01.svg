@@ -1,5 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-iris{fill:var(--region-iris,#3a78c2)}</style>
-  <circle class="region-iris" cx="440" cy="300" r="38"/>
-  <circle class="region-iris" cx="584" cy="300" r="38"/>
+  <style>.region-iris{fill:var(--region-iris,#4f7fd0)}.region-pupil{fill:var(--region-pupil,#2c2440)}.region-line{fill:none;stroke:var(--region-line,#5a4450);stroke-width:14;stroke-linecap:round;stroke-linejoin:round}</style>
+  <!-- Round eyes -->
+  <path class="region-iris" d="M450.6 282A50 66 6 1 1 437.4 414A50 66 6 1 1 450.6 282Z"/>
+  <ellipse class="region-pupil" cx="446" cy="352" rx="21" ry="25.5"/>
+  <circle fill="#ffffff" cx="429" cy="319" r="15.5"/>
+  <circle fill="#ffffff" cx="462" cy="378.4" r="6.5"/>
+  <path fill="#fff3a0" d="M429 371Q429 381 439 381Q429 381 429 391Q429 381 419 381Q429 381 429 371Z"/>
+  <path class="region-line" d="M389 315Q436 254.3 499 292.6"/>
+  <path class="region-line" d="M389 315Q381 313 372 302"/>
+  <path class="region-iris" d="M573.4 282A50 66 -6 1 1 586.6 414A50 66 -6 1 1 573.4 282Z"/>
+  <ellipse class="region-pupil" cx="578" cy="352" rx="21" ry="25.5"/>
+  <circle fill="#ffffff" cx="565" cy="319" r="15.5"/>
+  <circle fill="#ffffff" cx="598" cy="378.4" r="6.5"/>
+  <path fill="#fff3a0" d="M565 371Q565 381 575 381Q565 381 565 391Q565 381 555 381Q565 381 565 371Z"/>
+  <path class="region-line" d="M635 315Q588 254.3 525 292.6"/>
+  <path class="region-line" d="M635 315Q643 313 652 302"/>
 </svg>

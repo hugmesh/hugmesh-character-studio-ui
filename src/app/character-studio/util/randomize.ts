@@ -1,4 +1,5 @@
 import { PartManifest, SlotDef } from '../models/vn-manifest';
+import { DEFAULT_LIFE, PROP_IDS } from '../rig/life';
 import { VnCharacter } from '../models/vn-character';
 
 /**
@@ -45,6 +46,8 @@ const EXPRESSIVE = /_(happy|sad|angry|surprised|embarrassed|thinking|wink|sleepy
 
 /** Chance an OPTIONAL slot gets a part at all (else it stays empty). */
 const OPTIONAL_PART_PROBABILITY = 0.6;
+/** Chance of each extra: hops, hearts, sparkles, something in its paws. */
+const EXTRA_PROBABILITY = 0.3;
 
 /** Uniform pick from a non-empty list (clamped so an rng returning 1 stays in range). */
 function pickFrom<T>(items: readonly T[], rng: () => number): T {
@@ -139,5 +142,12 @@ export function randomizeCharacter(pack: PartManifest, rng: () => number): VnCha
     palette,
     transform: { scale: 1, offsetX: 0, offsetY: 0 },
     defaultExpression: 'neutral',
+    life: {
+      ...DEFAULT_LIFE,
+      hop: rng() < EXTRA_PROBABILITY,
+      hearts: rng() < EXTRA_PROBABILITY,
+      sparkles: rng() < EXTRA_PROBABILITY,
+      holding: rng() < EXTRA_PROBABILITY ? pickFrom(PROP_IDS, rng) : null,
+    },
   };
 }

@@ -1,16 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-fur{fill:var(--region-fur,#f0ebf7)}.region-accent{fill:var(--region-accent,#b48fd9)}.region-detail{fill:var(--region-detail,#a292b8)}</style>
+  <style>.region-fur{fill:var(--region-fur,#f0ebf6)}.region-accent{fill:var(--region-accent,#d1aff5)}.region-detail{fill:var(--region-detail,#aa9bbf)}</style>
   <!-- Unicorn head: refined slender equine face with delicate curved ears, ethereal wavy mane locks flowing behind the cheeks and a soft forelock; brow left clear for the horn feature. -->
-  <path class="region-fur" d="M408 192 L382 64 Q438 96 470 160 Q436 172 408 192 Z"/>
-  <path class="region-fur" d="M616 192 L642 64 Q586 96 554 160 Q588 172 616 192 Z"/>
-  <path class="region-detail" d="M418 174 L402 96 Q436 122 452 162 Z"/>
-  <path class="region-detail" d="M606 174 L622 96 Q588 122 572 162 Z"/>
-  <path class="region-accent" d="M414 166 Q344 232 362 330 Q374 398 336 472 Q318 518 348 568 Q280 512 292 424 Q302 356 284 294 Q270 214 352 148 Z"/>
-  <path class="region-accent" d="M610 166 Q680 232 662 330 Q650 398 688 472 Q706 518 676 568 Q744 512 732 424 Q722 356 740 294 Q754 214 672 148 Z"/>
+  <g class="ear-l"><path class="region-fur" d="M405 177.3L385 78.7Q382 64 394.1 71.4Q435.6 99.1 462.7 146.3Q470 160 455.8 165.5Q437 173.3 420.2 183.8Q408 192 405 177.3Z"/><path class="region-detail" d="M415.5 162L405 110.7Q402 96 413.3 105.5Q434.4 124.9 447.1 150.9Q452 162 440.4 166.1L429.6 169.9Q418 174 415.5 162Z"/></g>
+  <g class="ear-r"><path class="region-fur" d="M619 177.3L639 78.7Q642 64 629.9 71.4Q588.4 99.1 561.3 146.3Q554 160 568.2 165.5Q587 173.3 603.8 183.8Q616 192 619 177.3Z"/><path class="region-detail" d="M608.5 162L619 110.7Q622 96 610.7 105.5Q589.6 124.9 576.9 150.9Q572 162 583.6 166.1L594.4 169.9Q606 174 608.5 162Z"/></g>
+  <path class="region-accent" d="M403.8 176.3Q345.4 239.5 362 330Q374 398 336 472Q320.5 511.6 340.6 554.2Q348 568 337 558.3Q281 504.5 292 424Q302 356 284 294Q271.1 220.4 339.4 158.7Q352 148 366.4 152.2L399.6 161.8Q414 166 403.8 176.3Z"/>
+  <path class="region-accent" d="M620.2 176.3Q678.6 239.5 662 330Q650 398 688 472Q703.5 511.6 683.4 554.2Q676 568 687 558.3Q743 504.5 732 424Q722 356 740 294Q752.9 220.4 684.6 158.7Q672 148 657.6 152.2L624.4 161.8Q610 166 620.2 176.3Z"/>
   <ellipse class="region-fur" cx="512" cy="316" rx="176" ry="182"/>
-  <path class="region-accent" d="M446 136 Q512 98 578 136 Q562 196 512 210 Q462 196 446 136 Z"/>
-  <path class="region-fur" d="M450 352 Q512 322 574 352 L582 462 Q578 516 512 522 Q446 516 442 462 Z"/>
-  <ellipse class="region-detail" cx="474" cy="474" rx="11" ry="15"/>
-  <ellipse class="region-detail" cx="550" cy="474" rx="11" ry="15"/>
-  <path class="region-detail" d="M488 508 Q512 520 536 508 Q532 522 512 526 Q492 522 488 508 Z"/>
+  <path class="region-accent" d="M459 129.3Q512 104.7 565 129.3Q578 136 573.2 151Q555.4 197.8 512 210Q468.6 197.8 450.8 151Q446 136 459 129.3Z"/>
+  <path class="region-fur" d="M463.5 346.2Q512 327.8 560.5 346.2Q574 352 575.1 367L582 462Q578 516 512 522Q446 516 442 462L448.9 367Q450 352 463.5 346.2Z"/>
+  <circle class="region-detail" cx="474" cy="474" r="13"/>
+  <circle class="region-detail" cx="550" cy="474" r="13"/>
+  <path class="region-detail" d="M498.6 512.1Q512 515.9 525.4 512.1Q536 508 531.4 516.4Q525.2 523.4 512 526Q498.8 523.4 492.6 516.4Q488 508 498.6 512.1Z"/>
+  <ellipse fill="#f2a0b3" opacity="0.55" cx="374" cy="404" rx="32" ry="18"/>
+  <ellipse fill="#f2a0b3" opacity="0.55" cx="650" cy="404" rx="32" ry="18"/>
 </svg>

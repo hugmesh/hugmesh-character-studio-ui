@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-fur{fill:var(--region-fur,#6b7f92)}.region-accent{fill:var(--region-accent,#e8eef2)}.region-detail{fill:var(--region-detail,#2f3a45)}</style>
+  <style>.region-fur{fill:var(--region-fur,#8ea2b4)}.region-accent{fill:var(--region-accent,#e9eef2)}.region-detail{fill:var(--region-detail,#4d4f63)}</style>
   <!-- Cetacean tail: smooth muscular stem sweeping back from the hip into a symmetric horizontal fluke with swept crescent lobes and a deep center notch, pale underside panels -->
-  <path class="region-fur" d="M626 650 Q730 638 806 652 Q846 662 856 678 Q846 702 800 712 Q712 726 620 706 Z"/>
-  <path class="region-fur" d="M848 662 Q900 608 972 586 Q982 636 942 674 Q920 686 896 686 Q922 694 946 714 Q980 752 968 794 Q896 766 846 700 Q838 680 848 662 Z"/>
-  <path class="region-accent" d="M874 700 Q916 742 944 768 Q950 736 926 710 Q904 692 880 690 Z"/>
-  <path class="region-accent" d="M876 664 Q912 630 950 614 Q952 646 924 668 Q902 680 882 678 Z"/>
-  <path class="region-accent" d="M648 700 Q724 716 788 706 Q736 728 662 716 Z"/>
-  <path class="region-detail" d="M812 650 l20 -16 l8 16 Z"/>
-  <path class="region-detail" d="M786 646 l16 -12 l6 12 Z"/>
-  <circle class="region-detail" cx="742" cy="686" r="7"/>
-  <circle class="region-detail" cx="700" cy="694" r="7"/>
+  <path class="region-fur" d="M654.5 628.9Q749.2 621.1 819 632.2Q848.7 638.7 861.8 648Q869 654.9 863.1 663.3Q849.1 677.6 813 684.4Q732.1 695.6 646.1 681.9Q630.8 679.2 632.8 664.4L635.4 645.4Q637.4 630.5 654.5 628.9Z"/>
+  <path class="region-fur" d="M861 640.9Q907.6 598.8 970.3 579.1Q985 574.8 986.9 588.1Q988.8 623.5 955 651.4Q939.8 658.6 923.7 660.8Q909 661.8 922.7 666.2Q941.4 673.4 959 686.2Q987.1 713.5 983.8 743.1Q981 755.8 967 750.7Q904.1 725.8 859 674Q851 656.6 861 640.9Z"/>
+  <path class="region-accent" d="M890.3 676.8Q923.3 705.5 947.5 725.4Q957 733.2 958.1 719.9Q957.1 699.8 939 682.7Q918.5 668.1 896.4 665.6Q893 665.3 891 668.3L889 671Q887 674 890.3 676.8Z"/>
+  <path class="region-accent" d="M892.8 639.6Q920.8 617.3 950 604.4Q963 599.2 962.2 612.2Q958.2 631.7 937 646.2Q917.3 655.5 899.2 655.1Q895 654.9 893 650.7L891 646.8Q889 642.7 892.8 639.6Z"/>
+  <path class="region-accent" d="M668.2 675.3Q732.1 686.1 787.3 680.8Q801 679.2 788.7 683.2Q743.3 696.3 682.6 688.9Q675 687.9 670.2 683.2L665.8 678.7Q661 674 668.2 675.3Z"/>
+  <path class="region-detail" d="M831.8 625.8L840.5 619.7Q845 616.6 847.7 621.3L850.3 625.8Q853 630.5 847.5 630.5L833.3 630.5Q825 630.5 831.8 625.8Z"/>
+  <path class="region-detail" d="M804.4 623.5L811.6 618.8Q815 616.6 817 620.1L819 623.5Q821 627 816.9 627L805.5 627Q799 627 804.4 623.5Z"/>
+  <circle class="region-detail" cx="755" cy="661.8" r="6.5"/>
+  <circle class="region-detail" cx="713" cy="668.8" r="6.5"/>
 </svg>

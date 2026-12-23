@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-fur{fill:var(--region-fur,#c99a56)}.region-accent{fill:var(--region-accent,#8a5a2e)}</style>
+  <style>.region-fur{fill:var(--region-fur,#daae70)}.region-accent{fill:var(--region-accent,#bf8f67)}</style>
   <!-- Lion tail: thin rope tail curving up behind the hip, ending in a spiky dark tuft with loose wisps -->
-  <path class="region-fur" d="M634 738 C 726 756 794 728 814 656 C 828 610 828 552 820 498 L 792 504 C 800 556 798 616 786 652 C 770 702 706 718 628 704 Z"/>
-  <path class="region-fur" d="M640 700 L604 740 L656 748 Z"/>
-  <polygon class="region-accent" points="873,478 842,492 846,526 818,506 790,526 794,492 763,478 794,464 790,430 818,450 846,430 842,464"/>
-  <path class="region-accent" d="M818 448 L800 396 L848 414 Z"/>
-  <path class="region-accent" d="M844 510 L892 528 L852 548 Z"/>
+  <path class="region-fur" d="M658.4 708.9C744.9 720.5 807.9 695.6 827 635.7C840.1 598.4 837.8 552 823.3 507.6Q820 498 810.5 499.9L801.6 501.6Q792.1 503.5 795.7 513.3C810.2 556.1 810.1 603.2 799 632.2C783.9 673.4 725.7 688.1 652.2 679.2Q639.6 677.5 641.8 687.5L644 697Q646.2 707.1 658.4 708.9Z"/>
+  <path class="region-fur" d="M641.5 683.9L624.5 698.9Q613.2 708.8 628.1 710.7L654.1 713.9Q669 715.8 663.6 701.8L658.2 688Q652.8 674 641.5 683.9Z"/>
+  <path class="region-accent" d="M862.5 482.8L851.7 487.6Q842 492 844.5 502.4L846.8 512.2Q849.2 522.6 839.9 517.4L827.2 510.3Q818.2 505.2 809.7 511.1L801.7 516.7Q793.2 522.6 793.5 512.3L793.7 502.4Q794 492 784.5 487.7L773.5 482.8Q763 478 773.5 473.2L783.5 468.8Q794 464 792.6 452.5L791.4 441.6Q790 430 799.5 436.8L808.5 443.2Q818 450 827.5 443.2L836.5 436.8Q846 430 844.6 441.6L843.4 452.5Q842 464 852.5 468.8L862.5 473.2Q873 478 862.5 482.8Z"/>
+  <path class="region-accent" d="M813.1 433.8L804.9 410.2Q800 396 814 401.3L834 408.7Q848 414 838.1 425.2L827.9 436.8Q818 448 813.1 433.8Z"/>
+  <path class="region-accent" d="M856.5 512.4L882.9 520.4Q895.7 524.4 883.7 530.3L871.6 536.2Q860.4 541.8 855 530.5L850 519.9Q844.6 508.7 856.5 512.4Z"/>
 </svg>

@@ -1,16 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-iris{fill:var(--region-iris,#7b68c9)}.region-detail{fill:var(--region-detail,#2b2438)}.region-line{fill:none;stroke:var(--region-line,#3b3441);stroke-width:18;stroke-linecap:round;stroke-linejoin:round}</style>
-  <!-- Sleepy anime eyes: heavy flat lids over the lower half of the iris, a crease above -->
-  <path fill="#ffffff" d="M 394 316 L 486 316 Q 482 358 440 360 Q 398 358 394 316 Z"/>
-  <path fill="#ffffff" d="M 630 316 L 538 316 Q 542 358 584 360 Q 626 358 630 316 Z"/>
-  <path class="region-iris" d="M 408 316 L 472 316 Q 470 356 440 357 Q 410 356 408 316 Z"/>
-  <path class="region-iris" d="M 616 316 L 552 316 Q 554 356 584 357 Q 614 356 616 316 Z"/>
-  <ellipse class="region-detail" cx="440" cy="330" rx="12" ry="14"/>
-  <ellipse class="region-detail" cx="584" cy="330" rx="12" ry="14"/>
-  <ellipse fill="#ffffff" cx="427" cy="328" rx="6" ry="6"/>
-  <ellipse fill="#ffffff" cx="571" cy="328" rx="6" ry="6"/>
-  <path class="region-line" d="M 488 312 Q 440 306 392 316 L 384 326"/>
-  <path class="region-line" d="M 536 312 Q 584 306 632 316 L 640 326"/>
-  <path class="region-line" d="M 466 278 Q 440 270 412 280"/>
-  <path class="region-line" d="M 558 278 Q 584 270 612 280"/>
+  <style>.region-iris{fill:var(--region-iris,#8d78dd)}.region-pupil{fill:var(--region-pupil,#2c2440)}.region-line{fill:none;stroke:var(--region-line,#5a4450);stroke-width:15;stroke-linecap:round;stroke-linejoin:round}</style>
+  <!-- Sleepy eyes, low on the face -->
+  <path fill="#ffffff" d="M389.8 346L494.2 346Q494.2 404 442 408Q389.8 404 389.8 346Z"/>
+  <path class="region-iris" d="M399.8 346L484.2 346Q488.2 392 442 400Q395.8 392 399.8 346Z"/>
+  <circle class="region-pupil" cx="442" cy="365.4" r="15"/>
+  <circle fill="#ffffff" cx="427" cy="359" r="8.8"/>
+  <circle fill="#ffffff" cx="456.1" cy="381.6" r="4.8"/>
+  <path class="region-line" d="M393 346Q434 338.8 491 346"/>
+  <path class="region-line" d="M406 320.8Q442 312.4 478 320.8"/>
+  <path fill="#ffffff" d="M529.8 346L634.2 346Q634.2 404 582 408Q529.8 404 529.8 346Z"/>
+  <path class="region-iris" d="M539.8 346L624.2 346Q628.2 392 582 400Q535.8 392 539.8 346Z"/>
+  <circle class="region-pupil" cx="582" cy="365.4" r="15"/>
+  <circle fill="#ffffff" cx="567" cy="359" r="8.8"/>
+  <circle fill="#ffffff" cx="596.1" cy="381.6" r="4.8"/>
+  <path class="region-line" d="M631 346Q590 338.8 533 346"/>
+  <path class="region-line" d="M546 320.8Q582 312.4 618 320.8"/>
 </svg>

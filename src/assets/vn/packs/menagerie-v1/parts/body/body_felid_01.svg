@@ -1,13 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-fur{fill:var(--region-fur,#b99a6b)}.region-accent{fill:var(--region-accent,#e9e0cf)}.region-detail{fill:var(--region-detail,#7a6252)}</style>
+  <style>.region-fur{fill:var(--region-fur,#ccaf84)}.region-accent{fill:var(--region-accent,#eee5d6)}.region-detail{fill:var(--region-detail,#8e7768)}</style>
   <!-- Felid body: sleek tapered torso with pale chest patch and collar fluff, slim arms ending in darker paws, elbow tufts -->
-  <path class="region-fur" d="M462 468 h100 l8 66 q66 14 80 88 l6 102 q2 36 -34 36 h-220 q-36 0 -34 -36 l6 -102 q14 -74 80 -88 z"/>
-  <path class="region-accent" d="M512 556 q-56 4 -64 72 l-8 82 q36 28 72 28 t72 -28 l-8 -82 q-8 -68 -64 -72 z"/>
-  <path class="region-fur" d="M468 560 q44 30 88 0 l-10 36 q-34 22 -68 0 z"/>
-  <path class="region-fur" d="M404 556 Q358 574 352 632 L344 714 Q342 746 372 748 Q402 750 406 718 L418 600 Z"/>
-  <path class="region-fur" d="M620 556 Q666 574 672 632 L680 714 Q682 746 652 748 Q622 750 618 718 L606 600 Z"/>
-  <path class="region-fur" d="M352 640 l-24 18 l26 12 Z"/>
-  <path class="region-fur" d="M672 640 l24 18 l-26 12 Z"/>
-  <ellipse class="region-detail" cx="368" cy="734" rx="28" ry="20"/>
-  <ellipse class="region-detail" cx="656" cy="734" rx="28" ry="20"/>
+  <path class="region-fur" d="M398.6 689Q380 741.8 380 790.6Q373.4 834.1 428.4 835.8Q494.4 837.6 496.6 801L498.5 689Q498.8 674 483.8 674L419.2 674Q404.2 674 398.6 689Z"/>
+  <path class="region-fur" d="M625.4 689Q644 741.8 644 790.6Q650.6 834.1 595.6 835.8Q529.6 837.6 527.4 801L525.5 689Q525.2 674 540.2 674L604.8 674Q619.8 674 625.4 689Z"/>
+  <path class="region-fur" d="M477 468L547 468Q562 468 564.5 482.8L569.8 514.8Q572.3 529.6 587 532.8Q646.1 548.7 663 606.1L669 694.9Q671 726.2 633 726.2L391 726.2Q353 726.2 355 694.9L361 606.1Q377.9 548.7 437 532.8Q451.7 529.6 454.2 514.8L459.5 482.8Q462 468 477 468Z"/>
+  <path class="region-accent" d="M512 548.7Q451.3 552.2 441.6 611.4L434.6 667.8Q432.8 682.7 446.6 690.4Q479.3 707.1 512 707.1Q544.7 707.1 577.4 690.4Q591.2 682.7 589.4 667.8L582.4 611.4Q572.7 552.2 512 548.7Z"/>
+  <path class="region-fur" d="M474.1 557Q512 573.5 549.9 557Q559.7 552.2 556.2 562.8L552.9 572.9Q549.4 583.5 539.4 587.9Q512 598.2 484.6 587.9Q474.6 583.5 471.1 572.9L467.8 562.8Q464.3 552.2 474.1 557Z"/>
+  <path class="region-fur" d="M382.9 553.5Q344.4 571.1 339 614.8L331 686.2Q329 714 359 715.8Q391 717.5 395.4 689.7L408.6 587L400 561.7Q395.5 548.7 382.9 553.5Z"/>
+  <path class="region-fur" d="M641.1 553.5Q679.6 571.1 685 614.8L693 686.2Q695 714 665 715.8Q633 717.5 628.6 689.7L615.4 587L624 561.7Q628.5 548.7 641.1 553.5Z"/>
+  <path class="region-fur" d="M331.5 626.7L323 632.3Q315 637.5 323.8 641L332.7 644.6Q341 647.9 340.3 639L339.7 630.7Q339 621.8 331.5 626.7Z"/>
+  <path class="region-fur" d="M692.5 626.7L701 632.3Q709 637.5 700.2 641L691.3 644.6Q683 647.9 683.7 639L684.3 630.7Q685 621.8 692.5 626.7Z"/>
+  <ellipse class="region-detail" cx="355" cy="703.6" rx="28.7" ry="17.4"/>
+  <ellipse class="region-detail" cx="669" cy="703.6" rx="28.7" ry="17.4"/>
+  <ellipse class="region-detail" cx="435" cy="825.4" rx="50.6" ry="13.9"/>
+  <ellipse class="region-detail" cx="589" cy="825.4" rx="50.6" ry="13.9"/>
 </svg>

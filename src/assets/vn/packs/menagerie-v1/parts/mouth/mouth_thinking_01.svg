@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-line{fill:none;stroke:var(--region-line,#4a3526);stroke-width:14;stroke-linecap:round;stroke-linejoin:round}</style>
-  <!-- Thinking mouth: small and pushed to one side -->
-  <path class="region-line" d="M508 442 Q524 432 542 441"/>
+  <style>.region-line{fill:none;stroke:var(--region-line,#54404c);stroke-width:13;stroke-linecap:round;stroke-linejoin:round}</style>
+  <!-- Small mouth pushed to one side -->
+  <path class="region-line" d="M508 444Q525 431 543 442"/>
 </svg>

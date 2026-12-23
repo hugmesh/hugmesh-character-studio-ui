@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-fur{fill:var(--region-fur,#6fae5c)}.region-accent{fill:var(--region-accent,#cfe08e)}.region-detail{fill:var(--region-detail,#3f6b34)}</style>
+  <style>.region-fur{fill:var(--region-fur,#89c478)}.region-accent{fill:var(--region-accent,#d9e99e)}.region-detail{fill:var(--region-detail,#58824e)}</style>
   <!-- Thick lizard tail: heavy tapering sweep with pale crescent bands and low dorsal spikes -->
-  <path class="region-fur" d="M620 662 Q764 646 862 704 Q952 760 972 848 Q976 872 952 866 Q908 800 834 760 Q744 712 624 740 Z"/>
-  <path class="region-accent" d="M700 668 Q720 704 714 744 L746 738 Q750 700 732 662 Z"/>
-  <path class="region-accent" d="M804 700 Q820 730 818 760 L846 752 Q846 724 832 694 Z"/>
-  <path class="region-accent" d="M894 754 Q904 778 904 802 L926 794 Q924 770 914 746 Z"/>
-  <path class="region-detail" d="M694 668 l16 -30 l16 32 z"/>
-  <path class="region-detail" d="M772 674 l16 -28 l16 32 z"/>
-  <path class="region-detail" d="M846 702 l14 -26 l16 30 z"/>
-  <path class="region-detail" d="M906 748 l12 -24 l16 28 z"/>
+  <path class="region-fur" d="M647.7 639.5Q782.7 630 875 677.5Q965 726.2 985 802.8Q987.7 816.8 977.7 819Q965 818.4 956.2 807.5Q913.8 757.6 847 726.2Q763 687.2 651.4 705.8Q635.2 708.8 634.2 693.8L631.8 655.9Q630.8 640.9 647.7 639.5Z"/>
+  <path class="region-accent" d="M718.5 655.8Q729.6 677.9 728.2 701.8Q727 712.3 737.9 710.5L748.1 708.8Q759 707.1 759.7 696.8Q760.1 674 750.1 651.2Q745 640.9 734.1 642.7L723.9 644.4Q713 646.2 718.5 655.8Z"/>
+  <path class="region-accent" d="M821.9 682.9Q830.4 700 831.2 717.2Q831 726.2 840.5 723.8L849.5 721.6Q859 719.2 858.5 710.3Q856.9 694.6 849.6 678.1Q845 668.8 835.5 670.6L826.5 672.2Q817 674 821.9 682.9Z"/>
+  <path class="region-accent" d="M910 727.8Q915.5 741.6 916.7 755.3Q917 762.7 924.5 760.4L931.5 758.1Q939 755.8 938 748.4Q935.8 734.6 930.1 720.8Q927 714 920.2 716.4L913.8 718.6Q907 721 910 727.8Z"/>
+  <path class="region-detail" d="M712.4 637.3L717.6 628.9Q723 620.1 728.2 629.1L733.6 638.5Q739 647.9 728.1 647.3L717.4 646.7Q707 646.2 712.4 637.3Z"/>
+  <path class="region-detail" d="M790.4 643.1L795.6 635.3Q801 627 805.9 635.6L811.6 645.4Q817 654.9 806.1 653.7L794.9 652.5Q785 651.4 790.4 643.1Z"/>
+  <path class="region-detail" d="M863.8 668L868.2 660.8Q873 653.1 877.7 660.8L883.6 670.5Q889 679.2 878.8 678L868 676.8Q859 675.7 863.8 668Z"/>
+  <path class="region-detail" d="M923.1 708.7L926.9 702Q931 694.9 935.5 701.7L941.7 711.2Q947 719.2 937.5 718.1L927.1 716.8Q919 715.8 923.1 708.7Z"/>
 </svg>
