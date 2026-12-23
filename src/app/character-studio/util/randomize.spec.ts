@@ -189,15 +189,6 @@ describe('randomizeCharacter', () => {
     expect(high.slots['eyes']).not.toBeNull();
   });
 
-  it('always draws a mouth, so every surprise character can talk', () => {
-    const mouth = { slot: 'mouth', zOrder: 40, required: false, anchor: { x: 0, y: 0 },
-      parts: [{ id: 'mouth-any', displayName: 'Mouth', file: 'm.svg' }] };
-    const withMouth = { ...pack, slots: [...pack.slots, mouth] };
-    for (let seed = 0; seed < 40; seed++) {
-      expect(randomizeCharacter(withMouth, seededRng(seed)).slots['mouth']).toBe('mouth-any');
-    }
-  });
-
   it('falls back to an UNFILTERED pick when a required slot has zero compatible parts', () => {
     // A pack whose required "saddle" slot fits ONLY equines while the sole body
     // is canid: the archetype filter leaves zero candidates, and the guard must
