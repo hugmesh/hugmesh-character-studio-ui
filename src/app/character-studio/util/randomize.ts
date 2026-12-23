@@ -63,7 +63,8 @@ function establishesArchetype(slot: SlotDef): boolean {
  * Build a random-but-valid character from a pack ("Surprise me", B0 §3.2):
  *
  * - every REQUIRED slot gets a part; OPTIONAL slots get one with
- *   {@link OPTIONAL_PART_PROBABILITY}, else stay empty (null);
+ *   {@link OPTIONAL_PART_PROBABILITY}, else stay empty (null), except the mouth:
+ *   without one the character cannot talk in a call;
  * - head-archetype compatibility is respected exactly like
  *   {@link PartPickerComponent.partsFor}: the body/head slots (those whose parts
  *   declare `headArchetype`) are chosen FIRST — in manifest order, mirroring the
@@ -118,7 +119,7 @@ export function randomizeCharacter(pack: PartManifest, rng: () => number): VnCha
       candidates = resting;
     }
 
-    const include = slot.required || rng() < OPTIONAL_PART_PROBABILITY;
+    const include = slot.required || rng() < OPTIONAL_PART_PROBABILITY || slot.slot === 'mouth';
     const part = include && candidates.length > 0 ? pickFrom(candidates, rng) : null;
     slots[slot.slot] = part ? part.id : null;
     if (!part) {
