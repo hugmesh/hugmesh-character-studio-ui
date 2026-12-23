@@ -148,8 +148,6 @@ function draw(image: ImageBitmap, style: StickerStyle, box: Bounds): Drawing {
   for (let i = 0; i < OUTLINE_STEPS; i++) {
     const angle = (i / OUTLINE_STEPS) * Math.PI * 2;
     ctx.drawImage(figure, Math.cos(angle) * edge, Math.sin(angle) * edge);
-    // And halfway in, or a dot smaller than the edge gets a ring round nothing.
-    ctx.drawImage(figure, Math.cos(angle) * edge / 2, Math.sin(angle) * edge / 2);
   }
   ctx.globalCompositeOperation = 'source-in';
   ctx.fillStyle = '#ffffff';
