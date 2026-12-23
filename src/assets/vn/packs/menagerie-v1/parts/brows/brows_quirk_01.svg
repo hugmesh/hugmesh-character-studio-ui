@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <style>.region-line{fill:none;stroke:var(--region-line,#4a3526);stroke-width:16;stroke-linecap:round;stroke-linejoin:round}</style>
+  <!-- One brow level, the other raised in doubt -->
+  <path class="region-line" d="M404 244 Q442 234 480 246"/>
+  <path class="region-line" d="M620 224 Q584 200 544 230"/>
+</svg>

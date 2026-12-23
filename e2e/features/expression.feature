@@ -32,13 +32,19 @@ Feature: Expression preview swaps face layers non-destructively
     And the canvas returns to the noted state
 
     Examples:
-      | id    |
-      | happy |
-      | sad   |
-      | angry |
+      | id          |
+      | happy       |
+      | sad         |
+      | angry       |
+      | surprised   |
+      | embarrassed |
+      | thinking    |
+      | wink        |
+      | sleepy      |
+      | smug        |
 
-  # The expression matrix also holds on the NEW packs (menagerie/anime ship the
-  # same four presets over their own eyes/brows/mouth parts).
+  # Every pack ships all ten expressions; menagerie stands in for the rest here,
+  # and tools/validate-assets.mjs checks each pack's list.
   Scenario Outline: menagerie previews <id> and restores
     Given the character studio is loaded
     When I switch to the "menagerie-v1" pack expecting 12 slots
@@ -50,7 +56,26 @@ Feature: Expression preview swaps face layers non-destructively
     Then the canvas returns to the noted state
 
     Examples:
-      | id    |
-      | happy |
-      | sad   |
-      | angry |
+      | id          |
+      | happy       |
+      | sad         |
+      | angry       |
+      | surprised   |
+      | embarrassed |
+      | thinking    |
+      | wink        |
+      | sleepy      |
+      | smug        |
+
+  Scenario: an expression I make is kept in this browser and can be deleted
+    Given the character studio is loaded
+    When I note the current canvas
+    And I make an expression called "Mischief" from "happy" with "eyes_wink_01" for "eyes"
+    Then my expression "Mischief" is on show
+    And the canvas layer changes
+    When I preview the "neutral" expression
+    Then the canvas returns to the noted state
+    When I reload the studio
+    Then my expression "Mischief" is listed
+    When I delete my expression "Mischief"
+    Then I have no expressions of my own

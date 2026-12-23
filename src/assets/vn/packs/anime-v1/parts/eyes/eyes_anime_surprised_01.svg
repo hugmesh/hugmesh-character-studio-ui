@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <style>.region-iris{fill:var(--region-iris,#7b68c9)}.region-detail{fill:var(--region-detail,#2b2438)}.region-line{fill:none;stroke:var(--region-line,#3b3441);stroke-width:18;stroke-linecap:round;stroke-linejoin:round}</style>
+  <!-- Surprised anime eyes: wide white, small floating iris, lashes thrown up -->
+  <ellipse fill="#ffffff" cx="440" cy="306" rx="48" ry="60"/>
+  <ellipse fill="#ffffff" cx="584" cy="306" rx="48" ry="60"/>
+  <ellipse class="region-iris" cx="440" cy="308" rx="23" ry="31"/>
+  <ellipse class="region-iris" cx="584" cy="308" rx="23" ry="31"/>
+  <ellipse class="region-detail" cx="440" cy="310" rx="9" ry="14"/>
+  <ellipse class="region-detail" cx="584" cy="310" rx="9" ry="14"/>
+  <ellipse fill="#ffffff" cx="432" cy="296" rx="6" ry="6"/>
+  <ellipse fill="#ffffff" cx="576" cy="296" rx="6" ry="6"/>
+  <path class="region-line" d="M 484 250 Q 436 222 396 262 L 386 274"/>
+  <path class="region-line" d="M 540 250 Q 588 222 628 262 L 638 274"/>
+  <path class="region-line" d="M 412 368 Q 440 378 464 368"/>
+  <path class="region-line" d="M 612 368 Q 584 378 560 368"/>
+</svg>

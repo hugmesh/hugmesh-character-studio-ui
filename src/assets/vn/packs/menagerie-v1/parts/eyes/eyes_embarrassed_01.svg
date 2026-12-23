@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <style>.region-iris{fill:var(--region-iris,#3a78c2)}.region-detail{fill:var(--region-detail,#33303b)}.region-line{fill:none;stroke:var(--region-line,#4a3526);stroke-width:14;stroke-linecap:round;stroke-linejoin:round}</style>
+  <!-- Embarrassed eyes: both look aside over a blush, wobbly lower lid -->
+  <ellipse fill="#f08c9c" cx="396" cy="386" rx="28" ry="13" opacity="0.55"/>
+  <ellipse fill="#f08c9c" cx="628" cy="386" rx="28" ry="13" opacity="0.55"/>
+  <ellipse class="region-iris" cx="440" cy="310" rx="40" ry="32"/>
+  <ellipse class="region-iris" cx="584" cy="310" rx="40" ry="32"/>
+  <ellipse class="region-detail" cx="455" cy="312" rx="15" ry="15"/>
+  <ellipse class="region-detail" cx="599" cy="312" rx="15" ry="15"/>
+  <ellipse fill="#ffffff" cx="444" cy="300" rx="8" ry="8"/>
+  <ellipse fill="#ffffff" cx="588" cy="300" rx="8" ry="8"/>
+  <ellipse fill="#ffffff" cx="464" cy="322" rx="4" ry="4"/>
+  <ellipse fill="#ffffff" cx="608" cy="322" rx="4" ry="4"/>
+  <path class="region-line" d="M 482 290 Q 440 272 398 294"/>
+  <path class="region-line" d="M 542 290 Q 584 272 626 294"/>
+  <path class="region-line" d="M 412 350 Q 426 340 440 349 Q 454 358 468 348"/>
+  <path class="region-line" d="M 612 350 Q 598 340 584 349 Q 570 358 556 348"/>
+</svg>

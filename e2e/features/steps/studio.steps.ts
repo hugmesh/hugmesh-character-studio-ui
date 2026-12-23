@@ -29,6 +29,7 @@ import {
   canvasSrc,
   expectCanvasChanged,
   expectCanvasRestored,
+  openTab,
   pickPart,
   pickNone,
   setColor,
@@ -94,6 +95,7 @@ When('I download the character PNG', async ({ page }) => {
 // ─── When — expression preview ──────────────────────────────────────
 
 When('I preview the {string} expression', async ({ page }, id: string) => {
+  await openTab(page, 'expressions');
   await page.locator(expression(id)).click();
 });
 
@@ -104,6 +106,7 @@ When('I set the character as my avatar', async ({ page }) => {
 });
 
 When('I describe my character as {string}', async ({ page }, text: string) => {
+  await openTab(page, 'more');
   await page.locator(TESTIDS.aiPrompt).fill(text);
 });
 

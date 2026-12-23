@@ -23,21 +23,35 @@ export class PaletteComponent {
   private readonly state = inject(CharacterStateService);
   readonly character = this.state.character;
 
-  /** Distinct tint regions across all parts in the pack. */
-  readonly regions = computed<string[]>(() => {
-    const set = new Set<string>();
+  /**
+   * The regions of the parts on show, with each one's default colour: a colour
+   * no part uses would change nothing.
+   */
+  private readonly drawn = computed(() => {
+    const c = this.character();
+    const swapped = this.state.activeExpressionSlots();
+    const found = new Map<string, string>();
     for (const slot of this.pack().slots) {
-      for (const part of slot.parts) {
-        for (const tr of part.tintRegions ?? []) {
-          set.add(tr.region);
+      const id = swapped[slot.slot] ?? c?.slots[slot.slot];
+      const blend = c?.slotBlend?.[slot.slot]?.toId;
+      const regions = c?.userParts?.[slot.slot]?.tintRegions
+        ?? slot.parts.filter(p => p.id === id || p.id === blend).flatMap(p => p.tintRegions ?? []);
+      for (const tr of regions) {
+        if (!found.has(tr.region)) {
+          found.set(tr.region, tr.defaultPalette);
         }
       }
     }
-    return [...set];
+    return found;
   });
+  readonly regions = computed<string[]>(() => [...this.drawn().keys()]);
+
+  labelOf(region: string): string {
+    return region === 'clothtrim' ? 'cloth trim' : region;
+  }
 
   colorOf(region: string): string {
-    return this.character()?.palette[region] ?? '#000000';
+    return this.character()?.palette[region] ?? this.drawn().get(region) ?? '#000000';
   }
 
   onColor(region: string, ev: Event): void {

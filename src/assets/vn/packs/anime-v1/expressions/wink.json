@@ -1,0 +1,10 @@
+{
+  "$schema": "../../../schema/vn-expression-v1.schema.json",
+  "id": "wink",
+  "displayName": "Wink",
+  "slots": {
+    "eyes": "eyes_wink_01",
+    "brows": "brows_anime_happy_01",
+    "mouth": "mouth_anime_smile_01"
+  }
+}

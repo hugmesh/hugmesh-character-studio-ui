@@ -1,8 +1,9 @@
 # hugmesh-character-studio-ui
 
 A browser-based, layered-2D avatar creator for the HugMesh platform. Pick a
-species and class, recolor each region, add an expression, draw extra flair
-by hand, and export a finished avatar. Think Picrew or a Gaia Online dress-up
+species and class, move and shape the eyes, brows and mouth, recolor each
+region, make your own expressions and a sheet of stickers, draw extra flair by
+hand, and export a finished avatar. Think Picrew or a Gaia Online dress-up
 doll, but self-hosted. The composition runs entirely client-side (SVG-DOM), so
 previewing a look needs no server round trip.
 
@@ -65,7 +66,11 @@ flowchart TB
     Preview["live preview img, data: URL"]
     PartPicker["PartPickerComponent"]
     Palette["PaletteComponent"]
-    ExprPreview["ExpressionPreviewComponent"]
+    ExprMaker["ExpressionMakerComponent<br/>ExpressionLibraryService, this browser"]
+    Stickers["StickerMakerComponent"]
+    Shot["CharacterShotService<br/>framing + face note in the PNG"]
+    StickerRoute["POST /bff/user/character/stickers"]
+    LocalCopy["LocalCopyService<br/>this browser, per account"]
     LipSync["LipSyncPanelComponent<br/>mic or hand-picked frame -> viseme"]
     RigPanel["RigPanelComponent<br/>per-layer offset, scale, tilt"]
     Draw["DrawComponent<br/>perfect-freehand + sanitizeSvgClient"]
@@ -88,7 +93,8 @@ flowchart TB
 
     PartPicker --> State
     Palette --> State
-    ExprPreview --> State
+    ExprMaker --> State
+    State --> LocalCopy
     RigPanel --> State
     LipSync --> Canvas
     Draw --> State
@@ -98,7 +104,10 @@ flowchart TB
     CharacterAi -.unavailable, falls back to.-> LocalHeuristic
     CharacterAi --> State
 
-    ExportPanel --> SvgRig
+    ExportPanel --> Shot
+    Stickers --> Shot
+    Shot --> SvgRig
+    Stickers --> StickerRoute
     ExportPanel --> CharacterBff
     CharacterBff -->|POST /bff/user/profile/avatar| Moderation
     Moderation -->|422 if blocked, else avatarUrl| CharacterBff
@@ -109,19 +118,30 @@ flowchart TB
 The flow: the asset library loads a pack (`AssetManifestService`).
 `CharacterStateService` holds the live character and drives a **live SVG-DOM
 preview** (`StudioCanvasComponent` + `SvgRigService`). Each region recolors
-on its own through CSS custom properties; PixiJS is not involved. Around the
-preview sit:
+on its own through CSS custom properties; PixiJS is not involved. The preview
+stays in view next to six tabs:
 
-- a part picker, a palette, and a freehand draw tool;
-- an expression preview, with one toggle per expression preset the active pack ships;
-- a "Talk" panel, where the microphone or a hand-picked frame drives the mouth;
-- a "Rig" panel (offset, size and tilt per layer, plus "Fit the face");
-- an optional "describe your character" AI-assist panel, which calls a
-  suggestion endpoint and falls back to a local keyword heuristic when that
-  endpoint is unavailable;
-- an export panel, which renders the character to PNG and uploads it through
-  the BFF's moderated avatar endpoint (a validation and moderation gate before
-  storage; a blocked image comes back as HTTP 422).
+- **Face**: a picture of every head, eye, brow, mouth, hair and ear part, with
+  sliders under each feature for its size, openness, spacing, slant and position;
+- **Body & outfit**: the other parts, and the body type blend;
+- **Colours**: one swatch per region of the parts on show;
+- **Expressions**: the pack's ten presets, a maker for your own, and "Talk",
+  where the microphone or a hand-picked frame drives the mouth;
+- **Stickers**: one transparent picture per expression, your own included, as
+  face, head and shoulders, or whole body, with optional captions; download
+  them (one by one or as a zip) or save them to your account;
+- **More**: "describe your character" (a suggestion endpoint, with a local
+  keyword heuristic when that is unavailable), the freehand draw tool, and
+  offset, size and tilt for every layer.
+
+Under the preview, the export buttons render the character to PNG and upload it
+through the BFF's moderated avatar endpoint (a validation and moderation gate
+before storage; a blocked image comes back as HTTP 422).
+
+Every picture carries a **face note**: a `hug-face` text chunk in the PNG that
+says where the mouth and eyes are (`util/face-map.ts`). The Matrix UI and the
+games read it to move the mouth of a flat picture while its owner speaks. The
+file has twins in those repos; change them together.
 
 `PixiRigService` (`src/app/character-studio/services/pixi-rig.service.ts`)
 stays in the codebase but is off the render path. It is reserved for a future
@@ -134,10 +154,13 @@ all four as enabled, and the counts below match the part files on disk:
 
 | Pack | Slots | Part SVGs | Notes |
 |---|---|---|---|
-| `base-anthro-v1` | 5 | 14 | Original generic-anthro content, not SRD-derived. |
-| `srd-taxonomy-v1` | 11 | 180 | "SRD Chibi — All Species": full D&D SRD 5.1 (CC-BY-4.0) catalog coverage in original chibi/kemono art (92 species heads, 10 expression presets, 5-step viseme mouths, 12 class outfit sets, token backdrops) — see [`docs/CATALOG-DND-SRD.md`](docs/CATALOG-DND-SRD.md), [`docs/ART-STYLE-CHIBI.md`](docs/ART-STYLE-CHIBI.md) and [`ATTRIBUTION.txt`](ATTRIBUTION.txt). The art is original; only the naming/category taxonomy is SRD-sourced. (`manifest.json` still labels it "Taxonomy + SRD Placeholders v1"; `pack.json` says "SRD Chibi — All Species".) |
-| `menagerie-v1` | 12 | 189 | An "all creatures" pack: 54 heads including dragons, kobolds, dinosaurs, insects, amphibians, slimes, and robots, plus universal hybrid overlays (goo/metallic/stone/crystal). |
-| `anime-v1` | 12 | 51 | A kemonomimi/anime pack (catgirl-style ears/tails, nine-tailed kitsune, etc). |
+| `base-anthro-v1` | 5 | 26 | Original generic-anthro content, not SRD-derived. |
+| `srd-taxonomy-v1` | 11 | 180 | "SRD Chibi — All Species": full D&D SRD 5.1 (CC-BY-4.0) catalog coverage in original chibi/kemono art (92 species heads, 10 expression presets, 5-step viseme mouths, 12 class outfit sets, token backdrops) — see [`docs/CATALOG-DND-SRD.md`](docs/CATALOG-DND-SRD.md), [`docs/ART-STYLE-CHIBI.md`](docs/ART-STYLE-CHIBI.md) and [`ATTRIBUTION.txt`](ATTRIBUTION.txt). The art is original; only the naming/category taxonomy is SRD-sourced. |
+| `menagerie-v1` | 12 | 202 | An "all creatures" pack: 54 heads including dragons, kobolds, dinosaurs, insects, amphibians, slimes, and robots, plus universal hybrid overlays (goo/metallic/stone/crystal). |
+| `anime-v1` | 12 | 64 | A kemonomimi/anime pack (catgirl-style ears/tails, nine-tailed kitsune, etc). |
+
+All four ship the ten expressions the platform files stickers under. A pack may
+name a `starter`, the character a new user begins with.
 
 All four share one geometry canon. Only `srd-taxonomy-v1` has the full chibi
 art pass (style guide: [`docs/ART-STYLE-CHIBI.md`](docs/ART-STYLE-CHIBI.md)). It
@@ -151,17 +174,17 @@ packs are earlier flat vector art, and candidates for the same treatment.
 - `npm run build:character-studio` — production federation build.
 - `npm start` — standalone dev server on `:4209`.
 - `npm test` — Karma/Jasmine unit tests (`ng test character-studio --watch=false
-  --browsers=ChromeHeadlessCI`); 114 specs in 18 spec files, covering the
-  services, panels (pack picker, part picker, export, lip-sync, rig), the
+  --browsers=ChromeHeadlessCI`); 150 specs in 22 spec files, covering the
+  services, panels (pack picker, part picker, export, lip-sync, rig, stickers), the
   compositor and the randomizer.
 - `npm run validate:assets` / `npm run compose:sweep` — asset-library CI
   gates (see below).
 - `e2e/` — a separate Playwright + playwright-bdd (Gherkin) package
   (`cd e2e && npm ci && npm run bdd:gen && npm test`). The pure-UI scenarios
-  (part picker, palette, draw/undo/clear, export→download, expression preview,
-  canvas render, responsive layout, credits/attribution, combination
+  (part picker, face sliders, palette, draw/undo/clear, export→download,
+  expressions, stickers, the copy kept in the browser, canvas render, responsive layout, credits/attribution, combination
   coverage) run fully offline against `ng serve character-studio`, with no
-  backend and no mocks. Sixteen `.feature` files ship. Five touch the
+  backend and no mocks. Eighteen `.feature` files ship. Five touch the
   off-stack `character-bff`/`character-ai` ("set as avatar" and its cross-user
   isolation, the edge-AI suggest seam and its fallback). Their `@cluster`
   scenarios are skipped unless `E2E_LIVE=1`.
@@ -172,7 +195,8 @@ packs are earlier flat vector art, and candidates for the same treatment.
   part SVG a manifest names exists, and that each `tintRegion.svgClass` appears
   in its part SVG (so recolor will bind). It also enforces the asset caps: part
   SVG ≤ 8192 bytes, ≤ 100 parts/slot, ≤ 24 slots/pack, part id ≤ 64 chars,
-  displayName ≤ 48 chars, ≤ 6 tintRegions/part, ≤ 16 expressions/pack.
+  displayName ≤ 48 chars, ≤ 6 tintRegions/part, ≤ 16 expressions/pack. A pack with expressions must ship all ten, and its
+  `starter` must name real parts.
 - `npm run compose:sweep` (run right after `validate:assets`) re-composes, in
   node and for every enabled pack: every part in every slot; a seeded
   300-character random sweep (half hybrid cross-archetype); every expression
@@ -251,15 +275,22 @@ merge to `main`, then push an annotated tag on that commit
   (client-sanitized via DOMPurify); a seedable "surprise me" randomizer; a pack
   picker; and a hybrid-mode toggle in the part picker (bypasses
   `compatibleHeads`).
-- Expression preview, a preview-only slot-override swap. See the
-  `expressionSlots` parameter of `SvgRigService.compose`. `srd-taxonomy-v1`
-  ships 10 presets; the other three packs ship 4 (neutral, happy, sad, angry).
+- Pictures of every part in the picker, and face sliders
+  (`face/face-sliders.component.ts`) for the eyes, brows and mouth. A part turns
+  and grows about the middle of its own art, and a pair of eyes or brows can
+  move apart or tilt as mirror images.
+- Expressions (`expressions/`). "Neutral" is the face the user chose; the others
+  swap the eyes, brows and mouth without changing the character. All four packs
+  ship 10 presets. Users can make up to 24 of their own per pack; they are kept in the
+  browser (`ExpressionLibraryService`).
+- A sticker maker (`stickers/`), with upload to
+  `POST /bff/user/character/stickers`.
 - A "Talk" panel: the mouth cycles closed / half / open, driven by the
   microphone (only on an explicit user action) or a hand-picked frame
   (`lipsync/`, `MicOpennessService`). No shipped pack declares its own talking
   frames (no part in a `pack.json` sets the `viseme` / `visemeOf` fields), so a transform opens
   the chosen mouth about its measured bounds.
-- A "Rig" panel: per-layer offset, size and tilt (`VnCharacter.slotTransforms`,
+- A "Fine-tune every layer" panel: per-layer offset, size and tilt (`VnCharacter.slotTransforms`,
   clamped), and a "Fit the face" button that centres each feature on the head.
 - A "Body type blend" control in the part picker: a crossfade between two
   parts of the body slot (`VnCharacter.slotBlend`). It blends opacity; it does
@@ -284,16 +315,17 @@ merge to `main`, then push an annotated tag on that commit
   the pack default, not stuck on "Loading character assets…". Edits made while
   a slow restore is in flight win over it. Each edit autosaves after a debounce
   (`CharacterBffService.saveDefinition`); a pending save flushes on navigation
-  away. An aria-live indicator (`cs-autosave`) reports "Saved." or an honest
-  local-only failure. The studio saves exactly ONE character, so browsing
+  away. An aria-live indicator (`cs-autosave`) reports "Saved.", "Saved in this browser only." when the
+  server does not take it (`LocalCopyService` keeps one copy per account and
+  restores it on the next visit), or a failure when neither works. The studio saves exactly ONE character, so browsing
   another pack (the only way to *look* at another art set) must not destroy
   it. While the open pack is not the one holding the save, autosave is
   suspended and a header notice says so. Switching back restores the character
   you left. Moving the save to the browsed pack takes an explicit "Keep this
   one instead".
-- A Playwright-bdd e2e harness (16 `.feature` files, offline-first, with
+- A Playwright-bdd e2e harness (18 `.feature` files, offline-first, with
   `@cluster`-tagged scenarios for cases that need a live backend), a
-  Karma/Jasmine unit suite (114 specs, `npm test`), and two
+  Karma/Jasmine unit suite (150 specs, `npm test`), and two
   asset-integrity CLI gates (`validate:assets`, `compose:sweep`).
 
 ### Known limitations
@@ -302,8 +334,8 @@ merge to `main`, then push an annotated tag on that commit
   and `POST /bff/user/vn-character/suggest`. On `main`, the
   character and avatar routes of `hugmesh-user-bff-api` are
   `/bff/user/character/{avatar,parts,stickers}` and `/bff/user/profile/avatar`. Until a service maps those routes, a
-  saved character is never restored, and autosave reports "Autosave failed —
-  your latest edits are only on this device."
+  character lives in the browser it was made in, and the studio says "Saved in
+  this browser only."
 - **`PixiRigService.setExpression`/`.setViseme` are stubs** (see the docblocks
   in `pixi-rig.service.ts`). The GPU rig is off the render path until a future
   milestone, so this is expected, not a regression.
