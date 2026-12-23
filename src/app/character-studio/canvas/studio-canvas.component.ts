@@ -1,6 +1,5 @@
 import { Component, computed, effect, inject, signal, input } from '@angular/core';
 import { DomSanitizer, SafeUrl } from '@angular/platform-browser';
-import { AliveService } from '../services/alive.service';
 import { SvgRigService } from '../services/svg-rig.service';
 import { PartManifest } from '../models/vn-manifest';
 import { VnCharacter } from '../models/vn-character';
@@ -14,8 +13,8 @@ import { Box } from '../rig/rig-fit';
  * source used for SVG→PNG avatar export. `role="img"` + aria-label so the
  * decorative preview is announced without blocking the text UI.
  *
- * It breathes and blinks by itself: the movement is CSS inside the picture
- * (rig/life.ts), so nothing here runs per frame.
+ * The PixiJS rig (PixiRigService) is retained for the B2/B3 GPU live-render /
+ * VTuber stages behind the same compose contract; the creator uses SVG-DOM.
  */
 @Component({
   selector: 'hug-studio-canvas',
@@ -41,7 +40,6 @@ export class StudioCanvasComponent {
   readonly mouthBox = input<Box | null>(null);
 
   private readonly rig = inject(SvgRigService);
-  private readonly alive = inject(AliveService);
   private readonly sanitizer = inject(DomSanitizer);
   private readonly url = signal<string>('');
 
@@ -54,7 +52,7 @@ export class StudioCanvasComponent {
       const def = this.character();
       const pack = this.pack();
       const expr = this.expressionSlots();
-      const opts = { viseme: this.viseme(), mouthBox: this.mouthBox(), clock: this.alive.clock() };
+      const opts = { viseme: this.viseme(), mouthBox: this.mouthBox() };
       // A drawing that has to fetch a part can finish after the one that replaced it.
       const run = ++latest;
       void this.rig.composeDataUrl(def, pack, expr, opts).then(u => run === latest && this.url.set(u));

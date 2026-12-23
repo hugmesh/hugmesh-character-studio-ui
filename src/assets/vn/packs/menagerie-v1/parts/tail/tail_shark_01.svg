@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-fur{fill:var(--region-fur,#8ea2b4)}.region-accent{fill:var(--region-accent,#e9eef2)}.region-detail{fill:var(--region-detail,#4d4f63)}</style>
+  <style>.region-fur{fill:var(--region-fur,#6b7f92)}.region-accent{fill:var(--region-accent,#e8eef2)}.region-detail{fill:var(--region-detail,#2f3a45)}</style>
   <!-- Shark tail: thick stem sweeping right from the hip into a vertical heterocercal caudal fin, larger upper lobe, pale inner panels -->
-  <path class="region-fur" d="M655.9 634.2Q765.7 622.3 829.9 557.4Q849.5 525 858.4 498.2Q862 486 869.1 498.7Q888.9 539.9 869 583.5Q809 661.8 705 698.4Q661.9 708.4 640.9 692.4Q633 684.4 635 669.6L637.6 650.6Q639.6 635.7 655.9 634.2Z"/>
-  <path class="region-fur" d="M847.3 539.7Q865.7 451 936.3 389.7Q948 380 949.3 394.4Q954.8 475.1 919.3 553.9Q897.8 578.2 872.4 584.9Q861 587 855.5 575.2L850.4 564Q845 552.2 847.3 539.7Z"/>
-  <path class="region-fur" d="M866.6 587.1Q914 603.8 935.3 645.4Q941 658.3 925.1 657.3Q876.7 652.1 846.4 622.7Q839 614.8 844.4 604.2L849.6 594.2Q855 583.5 866.6 587.1Z"/>
-  <path class="region-accent" d="M874.4 530.2Q894.4 474 923.7 434.5Q932 424 931.2 440.2Q927.2 496.1 906.7 539.7Q902.2 548.7 891.4 546.4L881.2 544.1Q870.4 541.8 874.4 530.2Z"/>
-  <path class="region-accent" d="M875.3 600.2Q900.7 612.2 913 631.1Q919 642.7 903 639.5Q880.1 633.3 866.5 618.9Q863 614.8 865 608.9L867 603.4Q869 597.4 875.3 600.2Z"/>
-  <path class="region-accent" d="M719.8 671Q787.7 640.3 833.3 596.7Q843 587 837.4 598.2Q806.3 654.1 726.2 690Q719 693.1 717 686.6L715 680.5Q713 674 719.8 671Z"/>
-  <circle class="region-detail" cx="755" cy="640.9" r="7.5"/>
-  <circle class="region-detail" cx="797" cy="604.4" r="7.5"/>
+  <path class="region-fur" d="M628 656 Q748 646 818 566 Q852 520 862 486 Q886 538 856 596 Q796 686 692 728 Q640 742 622 712 Z"/>
+  <path class="region-fur" d="M834 560 Q862 448 948 380 Q958 468 908 562 Q880 596 848 600 Z"/>
+  <path class="region-fur" d="M842 596 Q906 616 928 682 Q862 680 826 632 Z"/>
+  <path class="region-accent" d="M862 548 Q894 470 932 424 Q930 496 892 556 Z"/>
+  <path class="region-accent" d="M856 612 Q894 630 906 664 Q868 658 850 632 Z"/>
+  <path class="region-accent" d="M700 700 Q780 660 830 600 Q800 676 706 722 Z"/>
+  <circle class="region-detail" cx="742" cy="662" r="8"/>
+  <circle class="region-detail" cx="784" cy="620" r="8"/>
 </svg>

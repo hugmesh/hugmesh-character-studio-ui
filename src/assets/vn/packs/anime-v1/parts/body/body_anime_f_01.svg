@@ -1,21 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-skin{fill:var(--region-skin,#fbdcc6)}.region-accent{fill:var(--region-accent,#a9cdee)}.region-detail{fill:var(--region-detail,#efa0b3)}.region-line{fill:none;stroke:var(--region-line,#5a4450);stroke-width:9;stroke-linecap:round;stroke-linejoin:round}</style>
-  <!-- Overalls over a tee, for a small and young build -->
-  <path class="region-accent" d="M420 726L426 846Q428 866 466 866L500 866L508 736Z"/>
-  <path class="region-accent" d="M604 726L598 846Q596 866 558 866L524 866L516 736Z"/>
-  <path class="region-detail" d="M424 844Q396 852 392 878Q392 898 424 898L484 898Q504 898 504 876L502 844Z"/>
-  <path class="region-detail" d="M600 844Q628 852 632 878Q632 898 600 898L540 898Q520 898 520 876L522 844Z"/>
-  <path class="region-skin" d="M440 556Q404 560 388 612Q366 668 352 706Q348 736 372 740Q392 738 400 712Q414 664 436 632Z"/>
-  <path class="region-skin" d="M584 556Q620 560 636 612Q658 668 672 706Q676 736 652 740Q632 738 624 712Q610 664 588 632Z"/>
-  <path class="region-skin" d="M476 480L548 480L552 560Q512 584 472 560Z"/>
-  <path class="region-detail" d="M452 540Q512 566 572 540Q606 552 610 610Q612 690 624 706Q512 742 400 706Q412 690 414 610Q418 552 452 540Z"/>
-  <path class="region-detail" d="M446 546Q402 552 384 600L370 640Q394 660 426 656L440 610Z"/>
-  <path class="region-detail" d="M578 546Q622 552 640 600L654 640Q630 660 598 656L584 610Z"/>
-  <path class="region-accent" d="M446 612Q512 630 578 612L582 668Q612 680 620 760Q512 800 404 760Q412 680 442 668Z"/>
-  <path class="region-accent" d="M448 545L472 548L478 622L450 618Z"/>
-  <path class="region-accent" d="M576 545L552 548L546 622L574 618Z"/>
-  <circle fill="#ffffff" cx="464" cy="628" r="8"/>
-  <circle fill="#ffffff" cx="560" cy="628" r="8"/>
-  <path class="region-line" d="M480 664Q512 676 544 664L542 698Q512 712 482 698Z"/>
-  <path class="region-line" d="M512 772L512 800"/>
+  <style>.region-skin{fill:var(--region-skin,#f2c9a8)}.region-accent{fill:var(--region-accent,#96bede)}.region-detail{fill:var(--region-detail,#d9849b)}</style>
+  <!-- Anime body F: sprout/young silhouette — smaller round torso, stubby bare arms (skin), overalls with shoulder straps (accent) over a tee, strap buttons + bib pocket (detail) -->
+  <path class="region-skin" d="M484 466 h56 v54 q-28 16 -56 0 z"/>
+  <path class="region-skin" d="M442 556 Q414 566 408 596 L402 664 Q400 688 415 690 Q430 688 429 666 L432 602 Q434 576 444 562 Z"/>
+  <path class="region-skin" d="M582 556 Q610 566 616 596 L622 664 Q624 688 609 690 Q594 688 595 666 L592 602 Q590 576 580 562 Z"/>
+  <path class="region-detail" d="M448 544 Q512 570 576 544 Q604 554 610 584 Q614 606 600 612 L584 604 L584 648 L440 648 L440 604 L424 612 Q410 606 414 584 Q420 554 448 544 Z"/>
+  <path class="region-accent" d="M462 584 Q512 600 562 584 L566 618 Q590 622 596 650 L602 714 Q592 742 512 746 Q432 742 422 714 L428 650 Q434 622 458 618 Z"/>
+  <path class="region-accent" d="M460 548 L478 588 L462 596 L446 558 Z"/>
+  <path class="region-accent" d="M564 548 L546 588 L562 596 L578 558 Z"/>
+  <circle class="region-detail" cx="468" cy="590" r="7"/>
+  <circle class="region-detail" cx="556" cy="590" r="7"/>
+  <rect class="region-detail" x="488" y="626" width="48" height="34" rx="8"/>
 </svg>

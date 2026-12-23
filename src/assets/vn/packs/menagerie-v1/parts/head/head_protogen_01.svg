@@ -1,18 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-fur{fill:var(--region-fur,#56546a)}.region-iris{fill:var(--region-iris,#4de3e1)}.region-detail{fill:var(--region-detail,#39374a)}</style>
+  <style>.region-fur{fill:var(--region-fur,#3a3f4b)}.region-iris{fill:var(--region-iris,#4de3e1)}.region-detail{fill:var(--region-detail,#1f232c)}</style>
   <!-- Protogen head: angular chassis with antenna ear-nubs, recolorable full-face visor (iris), forehead vent + brow seams + chin plate (detail), LED slivers on the ears -->
-  <path class="region-fur" d="M373.4 200.5L328.6 109.5Q322 96 335.7 102.2L432.3 145.8Q446 152 435.1 162.3L390.9 203.7Q380 214 373.4 200.5Z"/>
-  <path class="region-fur" d="M650.6 200.5L695.4 109.5Q702 96 688.3 102.2L591.7 145.8Q578 152 588.9 162.3L633.1 203.7Q644 214 650.6 200.5Z"/>
-  <path class="region-fur" d="M525.9 127.7L654.1 180.3Q668 186 672.6 200.3L707.4 307.7Q712 322 705.9 335.7L656.1 446.3Q650 460 637.1 467.7L556 516L468 516L386.9 467.7Q374 460 367.9 446.3L318.1 335.7Q312 322 316.6 307.7L351.4 200.3Q356 186 369.9 180.3L498.1 127.7Q512 122 525.9 127.7Z"/>
-  <path class="region-iris" d="M381.4 178.5L360.6 135.5Q354 122 367.3 128.9L406.7 149.1Q420 156 410 167.2L398 180.8Q388 192 381.4 178.5Z"/>
-  <path class="region-iris" d="M642.6 178.5L663.4 135.5Q670 122 656.7 128.9L617.3 149.1Q604 156 614 167.2L626 180.8Q636 192 642.6 178.5Z"/>
-  <path class="region-iris" d="M396 252L628 252Q672 260 682 322L640 448Q600 492 544 500L480 500Q424 492 384 448L342 322Q352 260 396 252Z"/>
-  <path class="region-detail" d="M505 148L519 148Q534 148 531.3 162.7L527.7 182.6Q526 192 516.5 192L507.5 192Q498 192 496.3 182.6L492.7 162.7Q490 148 505 148Z"/>
-  <path class="region-detail" d="M375 228.7L395 219.3Q402 216 400 223.5L398 230.5Q396 238 389 241.3L369 250.7Q362 254 364 246.5L366 239.5Q368 232 375 228.7Z"/>
-  <path class="region-detail" d="M649 228.7L629 219.3Q622 216 624 223.5L626 230.5Q628 238 635 241.3L655 250.7Q662 254 660 246.5L658 239.5Q656 232 649 228.7Z"/>
-  <path class="region-detail" d="M459.8 467.6L469.8 464.5Q478 462 475.3 470.2L472.6 478.2Q470 486 463.9 480.6L458.1 475.4Q452 470 459.8 467.6Z"/>
-  <path class="region-detail" d="M564.2 467.6L554.2 464.5Q546 462 548.7 470.2L551.4 478.2Q554 486 560.1 480.6L565.9 475.4Q572 470 564.2 467.6Z"/>
-  <path class="region-detail" d="M482.1 504L541.9 504Q548 504 545.3 509.4L542.7 514.6Q540 520 533.9 520L490.1 520Q484 520 481.3 514.6L478.7 509.4Q476 504 482.1 504Z"/>
-  <ellipse fill="#f2a0b3" opacity="0.55" cx="394" cy="404" rx="32" ry="18"/>
-  <ellipse fill="#f2a0b3" opacity="0.55" cx="630" cy="404" rx="32" ry="18"/>
+  <polygon class="region-fur" points="380,214 322,96 446,152"/>
+  <polygon class="region-fur" points="644,214 702,96 578,152"/>
+  <path class="region-fur" d="M512 122 L668 186 L712 322 L650 460 L556 516 L468 516 L374 460 L312 322 L356 186 Z"/>
+  <polygon class="region-iris" points="388,192 354,122 420,156"/>
+  <polygon class="region-iris" points="636,192 670,122 604,156"/>
+  <path class="region-iris" d="M396 252 L628 252 Q672 260 682 322 L640 448 Q600 492 544 500 L480 500 Q424 492 384 448 L342 322 Q352 260 396 252 Z"/>
+  <polygon class="region-detail" points="490,148 534,148 526,192 498,192"/>
+  <path class="region-detail" d="M368 232 L402 216 L396 238 L362 254 Z"/>
+  <path class="region-detail" d="M656 232 L622 216 L628 238 L662 254 Z"/>
+  <polygon class="region-detail" points="452,470 478,462 470,486"/>
+  <polygon class="region-detail" points="572,470 546,462 554,486"/>
+  <polygon class="region-detail" points="476,504 548,504 540,520 484,520"/>
 </svg>

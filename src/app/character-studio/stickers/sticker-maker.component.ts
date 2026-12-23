@@ -1,23 +1,21 @@
 import { Component, DestroyRef, computed, inject, input, signal } from '@angular/core';
-import { FaceLook, VnCharacter } from '../models/vn-character';
+import { FaceLook } from '../models/vn-character';
 import { PartManifest } from '../models/vn-manifest';
-import { CharacterShotService, FRAME_MS, Framing } from '../services/character-shot.service';
+import { CharacterShotService, Framing } from '../services/character-shot.service';
 import { CharacterStateService, withLook } from '../services/character-state.service';
 import { ExpressionLibraryService } from '../services/expression-library.service';
 import { StickerPackService } from '../services/sticker-pack.service';
-import { MAX_CAPTION, renderMovingSticker, renderSticker } from '../util/sticker-canvas';
-import { saveBlob } from '../util/save-blob';
-import { canvasToPng } from '../util/svg-export.util';
+import { MAX_CAPTION, renderSticker } from '../util/sticker-canvas';
 import { safeFileName, zip } from '../util/zip';
 
-/** One sticker on the sheet. `raw` is the plain picture (every frame of it, if it moves), `blob` the finished one. */
+/** One sticker on the sheet. `raw` is the plain picture, `blob` the finished one. */
 export interface StickerTile {
   id: string;
   title: string;
   /** The named expression the mesh files it under. */
   filedUnder: string;
   caption: string;
-  raw: readonly Blob[];
+  raw: Blob;
   blob: Blob;
   url: string;
   note: string;
@@ -33,10 +31,6 @@ interface Subject {
 }
 
 const RENDER_SIZE = 512;
-/** A moving sticker holds many pictures and must stay under the same limit. */
-const MOVING_SIZE = 320;
-/** Redrawing every frame takes a moment, so wait for a pause in the typing. */
-const TYPING_PAUSE_MS = 350;
 
 /**
  * Makes a sticker of the character for every expression: the pack's named ones
@@ -65,7 +59,6 @@ export class StickerMakerComponent {
   readonly maxCaption = MAX_CAPTION;
   readonly framing = signal<Framing>('bust');
   readonly outline = signal(true);
-  readonly moving = signal(false);
   readonly tiles = signal<readonly StickerTile[]>([]);
   readonly busy = signal(false);
   readonly status = signal('');
@@ -89,10 +82,6 @@ export class StickerMakerComponent {
     this.framing.set(id);
   }
 
-  onMoving(ev: Event): void {
-    this.moving.set((ev.target as HTMLInputElement).checked);
-  }
-
   async makeAll(): Promise<void> {
     const def = this.state.character();
     if (this.busy() || !def) {
@@ -105,13 +94,13 @@ export class StickerMakerComponent {
     this.tiles.set([]);
     const subjects = this.subjects();
     const framing = this.framing();
-    const moving = this.moving();
     const fingerprint = this.fingerprint();
     let failed = 0;
     for (const [index, subject] of subjects.entries()) {
       this.status.set(`Making sticker ${index + 1} of ${subjects.length}…`);
       try {
-        const raw = await this.pictures(withLook(def, subject.look), subject.look.slots, framing, moving);
+        const raw = await this.shots.shot(
+          withLook(def, subject.look), pack, subject.look.slots, framing, RENDER_SIZE);
         const caption = captions.get(subject.id) ?? '';
         const blob = await this.finish(raw, caption);
         if (this.destroyed) {
@@ -144,12 +133,6 @@ export class StickerMakerComponent {
   async onCaption(id: string, ev: Event): Promise<void> {
     const caption = (ev.target as HTMLInputElement).value;
     this.patch(id, { caption });
-    if (this.moving()) {
-      await new Promise(resolve => setTimeout(resolve, TYPING_PAUSE_MS));
-      if (this.tiles().find(t => t.id === id)?.caption !== caption) {
-        return; // more was typed; that keystroke redraws it
-      }
-    }
     await this.redraw(id);
   }
 
@@ -210,24 +193,8 @@ export class StickerMakerComponent {
     ];
   }
 
-  private async pictures(
-    def: VnCharacter, slots: Record<string, string>, framing: Framing, moving: boolean,
-  ): Promise<Blob[]> {
-    if (!moving) {
-      return [await this.shots.shot(def, this.pack(), slots, framing, RENDER_SIZE)];
-    }
-    const frames: Blob[] = [];
-    for await (const frame of this.shots.frames(def, this.pack(), slots, framing, MOVING_SIZE)) {
-      frames.push(await canvasToPng(frame));
-    }
-    return frames;
-  }
-
-  private finish(raw: readonly Blob[], caption: string): Promise<Blob> {
-    const style = { outline: this.outline(), caption };
-    return raw.length > 1
-      ? renderMovingSticker(raw, { ...style, size: MOVING_SIZE }, FRAME_MS)
-      : renderSticker(raw[0], { ...style, size: RENDER_SIZE });
+  private finish(raw: Blob, caption: string): Promise<Blob> {
+    return renderSticker(raw, { size: RENDER_SIZE, outline: this.outline(), caption });
   }
 
   private async redraw(id: string): Promise<void> {
@@ -252,7 +219,7 @@ export class StickerMakerComponent {
 
   private fingerprint(): string {
     return JSON.stringify([
-      { ...this.state.character(), defaultExpression: '' }, this.framing(), this.moving(), this.library.custom(),
+      { ...this.state.character(), defaultExpression: '' }, this.framing(), this.library.custom(),
     ]);
   }
 
@@ -265,4 +232,14 @@ export class StickerMakerComponent {
       URL.revokeObjectURL(tile.url);
     }
   }
+}
+
+function saveBlob(blob: Blob, name: string): void {
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = name;
+  a.click();
+  // The click only starts the download; releasing at once can cancel it.
+  setTimeout(() => URL.revokeObjectURL(url), 30_000);
 }

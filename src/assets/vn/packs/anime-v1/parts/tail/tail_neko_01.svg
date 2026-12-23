@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-fur{fill:var(--region-fur,#807b8a)}.region-accent{fill:var(--region-accent,#f5e4ea)}</style>
+  <style>.region-fur{fill:var(--region-fur,#4a4553)}.region-accent{fill:var(--region-accent,#f2e0e6)}</style>
   <!-- Neko tail: slim sinuous cat tail curling up from the hip, pale accent tip -->
-  <path class="region-fur" d="M652.6 648.7C741.9 642.7 809.4 614.1 816.2 548.7Q804.1 518.8 786.3 504.6Q776 498 789.5 502.3Q849.5 525 863 595.7C864.9 670 800.2 717.7 684.2 711.9Q665 710.5 658.4 697.1L641.8 663.1Q635.2 649.6 652.6 648.7Z"/>
-  <path class="region-accent" d="M816.2 548.7Q804.1 518.8 786.3 504.6Q776 498 789.8 502.8Q822 516.1 842.2 544.9Q849.9 557.4 839.3 561.8Q827.7 563 816.2 548.7Z"/>
+  <path class="region-fur" d="M624 672 C720 668 796 636 806 556 Q800 512 776 498 Q846 520 850 610 C852 700 780 756 652 742 Z"/>
+  <path class="region-accent" d="M806 556 Q800 512 776 498 Q824 514 838 566 Q820 580 806 556 Z"/>
 </svg>

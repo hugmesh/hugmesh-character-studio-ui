@@ -1,14 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-iris{fill:var(--region-iris,#4f7fd0)}.region-pupil{fill:var(--region-pupil,#2c2440)}.region-line{fill:none;stroke:var(--region-line,#5a4450);stroke-width:14;stroke-linecap:round;stroke-linejoin:round}</style>
-  <!-- Angry eyes -->
-  <path class="region-iris" d="M396 308.4L492 338.8Q492 391.6 444 396.8Q390 385 396 308.4Z"/>
-  <circle class="region-pupil" cx="448" cy="358.6" r="16.5"/>
-  <circle fill="#ffffff" cx="428" cy="349.3" r="10"/>
-  <circle fill="#ffffff" cx="458" cy="379.7" r="5.5"/>
-  <path class="region-line" d="M389 300.5Q436 315 499 340.1"/>
-  <path class="region-iris" d="M628 308.4L532 338.8Q532 391.6 580 396.8Q634 385 628 308.4Z"/>
-  <circle class="region-pupil" cx="576" cy="358.6" r="16.5"/>
-  <circle fill="#ffffff" cx="564" cy="349.3" r="10"/>
-  <circle fill="#ffffff" cx="594" cy="379.7" r="5.5"/>
-  <path class="region-line" d="M635 300.5Q588 315 525 340.1"/>
+  <style>.region-iris{fill:var(--region-iris,#3a78c2)}</style>
+  <!-- angry: narrowed round eyes (placeholder) -->
+  <circle class="region-iris" cx="440" cy="306" r="30"/>
+  <circle class="region-iris" cx="584" cy="306" r="30"/>
 </svg>

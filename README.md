@@ -81,7 +81,7 @@ flowchart TB
     ExportPanel["ExportPanelComponent"]
     CharacterBff["CharacterBffService"]
     Moderation["Avatar gate<br/>validate (5 MB cap, raster sniff) -> moderate -> store"]
-    PixiRig["PixiRigService: the same layers as GPU sprites, for live views; the preview does not mount it"]
+    PixiRig["PixiRigService, retained for a future GPU rig, not wired into this flow"]
 
     Host -->|mounts at /character-studio| Routes
     Routes --> Studio
@@ -112,14 +112,14 @@ flowchart TB
     CharacterBff -->|POST /bff/user/profile/avatar| Moderation
     Moderation -->|422 if blocked, else avatarUrl| CharacterBff
 
-    PixiRig -.draws each layer with.-> SvgRig
+    Canvas -.retained, not wired.-> PixiRig
 ```
 
 The flow: the asset library loads a pack (`AssetManifestService`).
 `CharacterStateService` holds the live character and drives a **live SVG-DOM
 preview** (`StudioCanvasComponent` + `SvgRigService`). Each region recolors
 on its own through CSS custom properties; PixiJS is not involved. The preview
-stays in view next to seven tabs:
+stays in view next to six tabs:
 
 - **Face**: a picture of every head, eye, brow, mouth, hair and ear part, with
   sliders under each feature for its size, openness, spacing, slant and position;
@@ -127,11 +127,8 @@ stays in view next to seven tabs:
 - **Colours**: one swatch per region of the parts on show;
 - **Expressions**: the pack's ten presets, a maker for your own, and "Talk",
   where the microphone or a hand-picked frame drives the mouth;
-- **Moves**: hops, hearts, sparkles, the outline and shading, and something to
-  hold (the mesh orb, or a job's prop that moves the way the job does);
 - **Stickers**: one transparent picture per expression, your own included, as
-  face, head and shoulders, or whole body, still or moving, with optional
-  captions; download
+  face, head and shoulders, or whole body, with optional captions; download
   them (one by one or as a zip) or save them to your account;
 - **More**: "describe your character" (a suggestion endpoint, with a local
   keyword heuristic when that is unavailable), the freehand draw tool, and
@@ -141,24 +138,14 @@ Under the preview, the export buttons render the character to PNG and upload it
 through the BFF's moderated avatar endpoint (a validation and moderation gate
 before storage; a blocked image comes back as HTTP 422).
 
-Every character is **alive**: it breathes, blinks, and moves its ears, wings and
-tail, whichever pack it comes from and also when parts were drawn by hand.
-`rig/life.ts` writes the movement as CSS inside the composed SVG, so nothing
-runs per frame, and the picture keeps moving wherever the file goes. "Download
-moving SVG" saves that file; "Download moving PNG" and moving stickers record
-one 3.2 s loop as an animated PNG (`util/apng.ts`). Someone whose device asks
-for less motion gets a still preview until they switch it on.
-
-Every still picture carries a **face note**: a `hug-face` text chunk in the PNG that
+Every picture carries a **face note**: a `hug-face` text chunk in the PNG that
 says where the mouth and eyes are (`util/face-map.ts`). The Matrix UI and the
 games read it to move the mouth of a flat picture while its owner speaks. The
 file has twins in those repos; change them together.
 
 `PixiRigService` (`src/app/character-studio/services/pixi-rig.service.ts`)
-shows the same character as PixiJS sprites, one per slot. A new expression
-(`setExpression`) or mouth frame (`setViseme`) swaps only the textures it
-touches, which suits a live view that changes many times a second. The studio's
-own preview uses the SVG.
+stays in the codebase but is off the render path. It is reserved for a future
+GPU live-render milestone. Lip-sync already runs on the SVG path.
 
 ## Asset packs
 
@@ -175,10 +162,11 @@ all four as enabled, and the counts below match the part files on disk:
 All four ship the ten expressions the platform files stickers under. A pack may
 name a `starter`, the character a new user begins with.
 
-All four share one geometry canon and one chibi style (guide:
-[`docs/ART-STYLE-CHIBI.md`](docs/ART-STYLE-CHIBI.md)), with the same numeric
-face proportions as the platform's companion 3D avatar project, so a character's
-2D token and its 3D model match.
+All four share one geometry canon. Only `srd-taxonomy-v1` has the full chibi
+art pass (style guide: [`docs/ART-STYLE-CHIBI.md`](docs/ART-STYLE-CHIBI.md)). It
+uses the same numeric face proportions as the platform's companion 3D avatar
+project, so a character's 2D token and its 3D model match. The other three
+packs are earlier flat vector art, and candidates for the same treatment.
 
 ## Build & test
 
@@ -335,9 +323,9 @@ merge to `main`, then push an annotated tag on that commit
   suspended and a header notice says so. Switching back restores the character
   you left. Moving the save to the browsed pack takes an explicit "Keep this
   one instead".
-- A Playwright-bdd e2e harness (19 `.feature` files, offline-first, with
+- A Playwright-bdd e2e harness (18 `.feature` files, offline-first, with
   `@cluster`-tagged scenarios for cases that need a live backend), a
-  Karma/Jasmine unit suite (176 specs, `npm test`), and two
+  Karma/Jasmine unit suite (150 specs, `npm test`), and two
   asset-integrity CLI gates (`validate:assets`, `compose:sweep`).
 
 ### Known limitations
@@ -348,13 +336,17 @@ merge to `main`, then push an annotated tag on that commit
   `/bff/user/character/{avatar,parts,stickers}` and `/bff/user/profile/avatar`. Until a service maps those routes, a
   character lives in the browser it was made in, and the studio says "Saved in
   this browser only."
-- **A moving sticker has no face note**, because its mouth is somewhere else in
-  every frame. In a scene its owner's speech does not move the mouth; save a
-  still sticker for that.
+- **`PixiRigService.setExpression`/`.setViseme` are stubs** (see the docblocks
+  in `pixi-rig.service.ts`). The GPU rig is off the render path until a future
+  milestone, so this is expected, not a regression.
 - The studio shows a "Credits & attribution" section whenever the active
   pack carries an `attribution` string (`character-studio.component.html`,
   `data-testid` `cs-credits`). That covers all three required attribution
   surfaces: `pack.json`, `ATTRIBUTION.txt`, and the app.
+- **Art quality varies by pack.** `srd-taxonomy-v1` has the full chibi pass (see
+  `docs/ART-STYLE-CHIBI.md`). `base-anthro-v1`, `menagerie-v1` and `anime-v1`
+  are earlier flat vector art. Bringing them to the chibi guide is content
+  work, not a code gap.
 - User-drawn parts (the freehand tool) are client-sanitized and live only in
   the session. The studio does not call the BFF's `/bff/user/character/parts`
   route, so a drawn part is not saved. `svg-sanitize.client.ts` is documented

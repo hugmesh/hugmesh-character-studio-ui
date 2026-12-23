@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-fur{fill:var(--region-fur,#d3ae83)}.region-detail{fill:var(--region-detail,#483c45)}</style>
+  <style>.region-fur{fill:var(--region-fur,#c19a6b)}.region-detail{fill:var(--region-detail,#33261f)}</style>
   <!-- Hyena dorsal mane: tall spiky crest over the crown with dark tips, ragged tufts trailing down the sides of the neck to the shoulders -->
-  <path class="region-fur" d="M369.8 201.5L390.2 124.5Q394 110 404.1 121.1L421.9 140.9Q432 152 438 138.3L462 83.7Q468 70 475.6 82.9L494.4 115.1Q502 128 509.7 115.1L532.3 76.9Q540 64 546.9 77.3L569.1 120.7Q576 134 585.2 122.2L602.8 99.8Q612 88 618.7 101.4L644 152L659.4 199.7Q664 214 651.1 206.6Q514.1 131.5 378.7 208.4Q366 216 369.8 201.5Z"/>
-  <path class="region-detail" d="M410.9 177.8L427.1 130.2Q432 116 441.1 127.9L454.9 146.1Q464 158 471.7 145.1L494.3 106.9Q502 94 509.6 106.9L528.4 139.1Q536 152 544.1 139.4L559.9 114.6Q568 102 574.7 115.4L598 162L615.2 185.8Q624 198 610.2 191.9Q514.1 151.8 419.6 186.6Q406 192 410.9 177.8Z"/>
-  <path class="region-fur" d="M355.6 432.4L324.4 453.6Q312 462 325.2 469.1L346.8 480.9Q360 488 351.6 500.4L330.4 531.6Q322 544 336.9 545.4L369.1 548.6Q384 550 381.3 534.9Q372.8 486.2 369.1 438.6Q368 424 355.6 432.4Z"/>
-  <path class="region-fur" d="M668.4 432.4L699.6 453.6Q712 462 698.8 469.1L677.2 480.9Q664 488 672.4 500.4L693.6 531.6Q702 544 687.1 545.4L654.9 548.6Q640 550 642.7 534.9Q651.2 486.2 654.9 438.6Q656 424 668.4 432.4Z"/>
-  <path class="region-detail" d="M336.2 505.8L327.8 526.2Q322 540 336.9 538.2L357.1 535.8Q372 534 363.3 521.8L350.7 504.2Q342 492 336.2 505.8Z"/>
-  <path class="region-detail" d="M687.8 505.8L696.2 526.2Q702 540 687.1 538.2L666.9 535.8Q652 534 660.7 521.8L673.3 504.2Q682 492 687.8 505.8Z"/>
-  <path class="region-fur" d="M391.3 566.2L380.7 597.8Q376 612 390.2 607.1L413.8 598.9Q428 594 418.9 582.1L405.1 563.9Q396 552 391.3 566.2Z"/>
-  <path class="region-fur" d="M632.7 566.2L643.3 597.8Q648 612 633.8 607.1L610.2 598.9Q596 594 605.1 582.1L618.9 563.9Q628 552 632.7 566.2Z"/>
+  <path class="region-fur" d="M366 216 L394 110 L432 152 L468 70 L502 128 L540 64 L576 134 L612 88 L644 152 L664 214 Q514 124 366 216 Z"/>
+  <path class="region-detail" d="M406 192 L432 116 L464 158 L502 94 L536 152 L568 102 L598 162 L624 198 Q514 146 406 192 Z"/>
+  <path class="region-fur" d="M368 424 L312 462 L360 488 L322 544 L384 550 Q372 486 368 424 Z"/>
+  <path class="region-fur" d="M656 424 L712 462 L664 488 L702 544 L640 550 Q652 486 656 424 Z"/>
+  <path class="region-detail" d="M342 492 L322 540 L372 534 Z"/>
+  <path class="region-detail" d="M682 492 L702 540 L652 534 Z"/>
+  <path class="region-fur" d="M396 552 L376 612 L428 594 Z"/>
+  <path class="region-fur" d="M628 552 L648 612 L596 594 Z"/>
 </svg>

@@ -1,15 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-accent{fill:var(--region-accent,#f6bd7c)}.region-detail{fill:var(--region-detail,#9e7048)}</style>
+  <style>.region-accent{fill:var(--region-accent,#e0a45c)}.region-detail{fill:var(--region-detail,#8a5a2e)}</style>
   <!-- Frilled-lizard neck frill: scalloped membrane ring around the skull with rib spokes; face cutout so the head shows through -->
-  <path class="region-accent" fill-rule="evenodd" d="M521.6 23.2Q588.3 96.7 684.7 76.5Q699 73 700.2 87.7Q711.2 185.5 800.4 226.3Q814 232 806.3 244.6Q757.7 330 806.3 415.4Q814 428 800.4 433.7Q711.2 474.5 700.2 572.3Q699 587 684.7 583.5Q588.3 563.3 521.6 636.8Q512 648 502.4 636.8Q435.7 563.3 339.3 583.5Q325 587 323.8 572.3Q312.8 474.5 223.6 433.7Q210 428 217.7 415.4Q266.3 330 217.7 244.6Q210 232 223.6 226.3Q312.8 185.5 323.8 87.7Q325 73 339.3 76.5Q435.7 96.7 502.4 23.2Q512 12 521.6 23.2ZM512 140C407.1 140 322 225.1 322.1 330C322.1 434.9 407.1 520 512 520C617 520 702 434.9 702 330C702.1 225.1 617 140 512.1 140Q512.1 140 512.1 140L512 140Q512 140 512 140Z"/>
-  <path class="region-detail" d="M500.9 125.9L510.4 38.9Q512 24 513.6 38.9L523.1 125.9Q524 134 515.8 134L508.2 134Q500 134 500.9 125.9Z"/>
-  <path class="region-detail" d="M622.6 158.8L681.9 93.1Q692 82 684.6 95L641.1 171.8Q637 179 630.2 174.2L623.8 169.8Q617 165 622.6 158.8Z"/>
-  <path class="region-detail" d="M702.1 256.3L788.3 238.1Q803 235 789.3 241.2L709.5 277.6Q702 281 699.3 273.2L696.7 265.8Q694 258 702.1 256.3Z"/>
-  <path class="region-detail" d="M709.5 382.4L789.3 418.8Q803 425 788.3 421.9L702.1 403.7Q694 402 696.7 394.2L699.3 386.8Q702 379 709.5 382.4Z"/>
-  <path class="region-detail" d="M641.1 488.2L684.6 565Q692 578 681.9 566.9L622.6 501.2Q617 495 623.8 490.2L630.2 485.8Q637 481 641.1 488.2Z"/>
-  <path class="region-detail" d="M523.1 534.1L513.6 621.1Q512 636 510.4 621.1L500.9 534.1Q500 526 508.2 526L515.8 526Q524 526 523.1 534.1Z"/>
-  <path class="region-detail" d="M401.4 501.2L342.1 566.9Q332 578 339.4 565L382.9 488.2Q387 481 393.8 485.8L400.2 490.2Q407 495 401.4 501.2Z"/>
-  <path class="region-detail" d="M321.9 403.7L235.7 421.9Q221 425 234.7 418.8L314.5 382.4Q322 379 324.7 386.8L327.3 394.2Q330 402 321.9 403.7Z"/>
-  <path class="region-detail" d="M314.5 277.6L234.7 241.2Q221 235 235.7 238.1L321.9 256.3Q330 258 327.3 265.8L324.7 273.2Q322 281 314.5 277.6Z"/>
-  <path class="region-detail" d="M382.9 171.8L339.4 95Q332 82 342.1 93.1L401.4 158.8Q407 165 400.2 169.8L393.8 174.2Q387 179 382.9 171.8Z"/>
+  <path class="region-accent" fill-rule="evenodd" d="M512 12 Q586 104 699 73 Q705 190 814 232 Q750 330 814 428 Q705 470 699 587 Q586 556 512 648 Q438 556 325 587 Q319 470 210 428 Q274 330 210 232 Q319 190 325 73 Q438 104 512 12 Z M512 140 a190 190 0 1 0 0.1 0 Z"/>
+  <path class="region-detail" d="M500 134 L512 24 L524 134 Z"/>
+  <path class="region-detail" d="M617 165 L692 82 L637 179 Z"/>
+  <path class="region-detail" d="M694 258 L803 235 L702 281 Z"/>
+  <path class="region-detail" d="M702 379 L803 425 L694 402 Z"/>
+  <path class="region-detail" d="M637 481 L692 578 L617 495 Z"/>
+  <path class="region-detail" d="M524 526 L512 636 L500 526 Z"/>
+  <path class="region-detail" d="M407 495 L332 578 L387 481 Z"/>
+  <path class="region-detail" d="M330 402 L221 425 L322 379 Z"/>
+  <path class="region-detail" d="M322 281 L221 235 L330 258 Z"/>
+  <path class="region-detail" d="M387 179 L332 82 L407 165 Z"/>
 </svg>

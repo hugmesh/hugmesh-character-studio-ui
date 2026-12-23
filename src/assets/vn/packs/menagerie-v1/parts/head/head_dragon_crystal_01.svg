@@ -1,23 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-fur{fill:var(--region-fur,#9d94d0)}.region-accent{fill:var(--region-accent,#dacaff)}.region-detail{fill:none;stroke:var(--region-detail,#665c92);stroke-width:8;stroke-linecap:round;stroke-linejoin:round}</style>
+  <style>.region-fur{fill:var(--region-fur,#7a6fae)}.region-accent{fill:var(--region-accent,#c9b8f0)}.region-detail{fill:none;stroke:var(--region-detail,#4b3f78);stroke-width:8;stroke-linecap:round;stroke-linejoin:round}</style>
   <!-- Crystal dragon head: crown of faceted gem spikes with edge lines, cheek gem studs; palette swap yields ruby/sapphire/emerald -->
-  <path class="region-accent" d="M475.8 193.5L508.2 70.5Q512 56 515.8 70.5L548.2 193.5Q552 208 537 208L487 208Q472 208 475.8 193.5Z"/>
-  <path class="region-accent" d="M399.6 217L396.4 111Q396 96 403.9 108.7L460.1 199.3Q468 212 453.6 216.2L414.4 227.8Q400 232 399.6 217Z"/>
-  <path class="region-accent" d="M624.4 217L627.6 111Q628 96 620.1 108.7L563.9 199.3Q556 212 570.4 216.2L609.6 227.8Q624 232 624.4 217Z"/>
-  <path class="region-accent" d="M342.9 265.9L313.1 184.1Q308 170 319.6 179.5L392.4 238.5Q404 248 391 255.4L361 272.6Q348 280 342.9 265.9Z"/>
-  <path class="region-accent" d="M681.1 265.9L710.9 184.1Q716 170 704.4 179.5L631.6 238.5Q620 248 633 255.4L663 272.6Q676 280 681.1 265.9Z"/>
+  <path class="region-accent" d="M472 208 L512 56 L552 208 Z"/>
+  <path class="region-accent" d="M400 232 L396 96 L468 212 Z"/>
+  <path class="region-accent" d="M624 232 L628 96 L556 212 Z"/>
+  <path class="region-accent" d="M348 280 L308 170 L404 248 Z"/>
+  <path class="region-accent" d="M676 280 L716 170 L620 248 Z"/>
   <circle class="region-fur" cx="512" cy="330" r="200"/>
-  <path class="region-fur" d="M431.6 387.9Q414.8 435.4 432 468Q446 494 476 502L548 502Q578 494 592 468Q609.2 435.4 592.4 387.9Q586 372 572.1 366.9Q512 347.1 451.9 366.9Q438 372 431.6 387.9Z"/>
-  <path class="region-accent" d="M343 343.6L351.8 335.5Q360 328 364.7 338L369.9 349.1Q374 358 365.8 363.4L357.9 368.8Q350 374 345.2 365.8L340.8 358.2Q336 350 343 343.6Z"/>
-  <path class="region-accent" d="M681 343.6L672.2 335.5Q664 328 659.3 338L654.1 349.1Q650 358 658.2 363.4L666.1 368.8Q674 374 678.8 365.8L683.2 358.2Q688 350 681 343.6Z"/>
-  <path class="region-detail" d="M512 78L512 198"/>
-  <path class="region-detail" d="M492 152L512 128L532 152"/>
-  <path class="region-detail" d="M404 116L442 204"/>
-  <path class="region-detail" d="M620 116L582 204"/>
-  <path class="region-detail" d="M330 192L384 250"/>
-  <path class="region-detail" d="M694 192L640 250"/>
-  <path class="region-detail" d="M478 414Q474 428 480 440"/>
-  <path class="region-detail" d="M546 414Q550 428 544 440"/>
-  <ellipse fill="#f2a0b3" opacity="0.55" cx="374" cy="404" rx="32" ry="18"/>
-  <ellipse fill="#f2a0b3" opacity="0.55" cx="650" cy="404" rx="32" ry="18"/>
+  <path class="region-fur" d="M438 372 q-26 58 -6 96 q14 26 44 34 h72 q30 -8 44 -34 q20 -38 -6 -96 q-74 -30 -148 0 z"/>
+  <path class="region-accent" d="M336 350 L360 328 L374 358 L350 374 Z"/>
+  <path class="region-accent" d="M688 350 L664 328 L650 358 L674 374 Z"/>
+  <path class="region-detail" d="M512 78 L512 198"/>
+  <path class="region-detail" d="M492 152 L512 128 L532 152"/>
+  <path class="region-detail" d="M404 116 L442 204"/>
+  <path class="region-detail" d="M620 116 L582 204"/>
+  <path class="region-detail" d="M330 192 L384 250"/>
+  <path class="region-detail" d="M694 192 L640 250"/>
+  <path class="region-detail" d="M478 414 q-4 14 2 26"/>
+  <path class="region-detail" d="M546 414 q4 14 -2 26"/>
 </svg>

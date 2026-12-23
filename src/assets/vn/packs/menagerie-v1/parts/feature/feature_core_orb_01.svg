@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-accent{fill:var(--region-accent,#cdf8e5)}.region-detail{fill:var(--region-detail,#4b9b7c)}</style>
+  <style>.region-accent{fill:var(--region-accent,#c8f7e3)}.region-detail{fill:var(--region-detail,#2e8b6a)}</style>
   <!-- Slime core orb: nucleus orb floating at the center of the chest inside an accent glow ring, with sparkle diamonds and tiny orbiting droplets -->
-  <path class="region-accent" fill-rule="evenodd" d="M512 452C474.4 452 444 482.4 444 520C444 557.6 474.4 588 512 588C549.6 588 580 557.6 580 520C580 482.4 549.6 452 512 452ZM512 472C538.5 472 560 493.5 560 520C560 546.5 538.5 568 512 568C485.5 568 464 546.5 464 520C464 493.5 485.5 472 512 472Z"/>
+  <path class="region-accent" fill-rule="evenodd" d="M512 452 a68 68 0 1 0 0 136 a68 68 0 1 0 0 -136 z M512 472 a48 48 0 1 1 0 96 a48 48 0 1 1 0 -96 z"/>
   <circle class="region-accent" cx="512" cy="520" r="42"/>
   <circle class="region-detail" cx="512" cy="520" r="30"/>
   <circle class="region-accent" cx="501" cy="509" r="9"/>
-  <path class="region-accent" d="M602.7 474.1L605.3 477.9Q608 482 605.3 486.1L602.7 489.9Q600 494 597.3 489.9L594.7 486.1Q592 482 594.7 477.9L597.3 474.1Q600 470 602.7 474.1Z"/>
-  <path class="region-accent" d="M426.4 555.7L428.6 559.3Q431 563 428.6 566.7L426.4 570.3Q424 574 421.6 570.3L419.4 566.7Q417 563 419.4 559.3L421.6 555.7Q424 552 426.4 555.7Z"/>
+  <polygon class="region-accent" points="600,470 608,482 600,494 592,482"/>
+  <polygon class="region-accent" points="424,552 431,563 424,574 417,563"/>
   <circle class="region-detail" cx="512" cy="432" r="5"/>
   <circle class="region-detail" cx="582" cy="556" r="4"/>
   <circle class="region-detail" cx="446" cy="566" r="4"/>

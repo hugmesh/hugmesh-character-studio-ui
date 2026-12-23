@@ -1,17 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-fur{fill:var(--region-fur,#edbe5b)}.region-accent{fill:var(--region-accent,#f9eabf)}.region-detail{fill:var(--region-detail,#57484b)}</style>
+  <style>.region-fur{fill:var(--region-fur,#e8b544)}.region-accent{fill:var(--region-accent,#f7e7b8)}.region-detail{fill:var(--region-detail,#42311f)}</style>
   <!-- Bee head: big cheerful round fuzzy skull, pale zigzag fuzz ruff around cheeks and chin, two ball-tipped antennae (detail), tiny round nose -->
-  <g class="ear-l"><path class="region-detail" d="M448.9 199.6Q425.4 152.2 395.7 111.1Q392 106 397.4 102.6L402.6 99.4Q408 96 411.1 100.8Q436.2 140.4 466 189.4Q470 196 463.9 199.4L458.1 202.6Q452 206 448.9 199.6Z"/><circle class="region-detail" cx="398" cy="86" r="30"/></g>
-  <g class="ear-r"><path class="region-detail" d="M575.1 199.6Q598.6 152.2 628.3 111.1Q632 106 626.6 102.6L621.4 99.4Q616 96 612.9 100.8Q587.8 140.4 558 189.4Q554 196 560.1 199.4L565.9 202.6Q572 206 575.1 199.6Z"/><circle class="region-detail" cx="626" cy="86" r="30"/></g>
+  <path class="region-detail" d="M452 206 Q426 152 392 106 L408 96 Q436 140 470 196 Z"/>
+  <circle class="region-detail" cx="398" cy="86" r="30"/>
+  <path class="region-detail" d="M572 206 Q598 152 632 106 L616 96 Q588 140 554 196 Z"/>
+  <circle class="region-detail" cx="626" cy="86" r="30"/>
   <circle class="region-fur" cx="512" cy="330" r="206"/>
-  <path class="region-fur" d="M463 130.5Q480.6 114.9 499.8 115.8Q512 118 524.2 115.8Q543.4 114.9 561 130.5Q572 142 558.4 136.4Q512 119.6 465.6 136.4Q452 142 463 130.5Z"/>
-  <path class="region-fur" d="M314.2 266.8Q291.2 253.5 276.2 235.3Q268 224 282 229.3Q305.4 239 326.8 252.6Q332 256 327.9 260.8L324.1 265.2Q320 270 314.2 266.8Z"/>
-  <path class="region-fur" d="M709.8 266.8Q732.8 253.5 747.8 235.3Q756 224 742 229.3Q718.6 239 697.2 252.6Q692 256 696.1 260.8L699.9 265.2Q704 270 709.8 266.8Z"/>
-  <path class="region-fur" d="M311.2 386.8Q287.5 380.3 268.9 365.7Q258 356 272.6 359Q296.5 364.5 319.5 374.1Q324 376 321.3 380.1L318.7 383.9Q316 388 311.2 386.8Z"/>
-  <path class="region-fur" d="M712.8 386.8Q736.5 380.3 755.1 365.7Q766 356 751.4 359Q727.5 364.5 704.5 374.1Q700 376 702.7 380.1L705.3 383.9Q708 388 712.8 386.8Z"/>
-  <path class="region-accent" d="M330.1 399.8L323.9 414.2Q318 428 332 433.3L346 438.7Q360 444 351.3 456.2L338.7 473.8Q330 486 344.6 489.5L365.4 494.5Q380 498 375.1 512.2L368.9 529.8Q364 544 379 543.4L403 542.6Q418 542 417.3 557L416.7 573Q416 588 430.1 582.9L452 575Q466 570 470.1 584.3L474 598Q478 612 489.6 603.2L500.4 594.8Q512 586 523.6 594.8L534.4 603.2Q546 612 550 598L553.9 584.3Q558 570 572 575L593.9 582.9Q608 588 607.3 573L606.7 557Q606 542 621 542.6L645 543.4Q660 544 655.1 529.8L648.9 512.2Q644 498 658.6 494.5L679.4 489.5Q694 486 685.3 473.8L672.7 456.2Q664 444 678 438.7L692 433.3Q706 428 700.1 414.2L693.9 399.8Q688 386 678.4 397.3Q612.5 470.7 512 480Q411.5 470.7 345.6 397.3Q336 386 330.1 399.8Z"/>
-  <path class="region-accent" d="M472.2 377.9Q512 368.1 551.8 377.9Q566 382 567.9 396.9L572.1 431.1Q574 446 564.2 458.7Q541.4 484.7 512 488Q482.6 484.7 459.8 458.7Q450 446 451.9 431.1L456.1 396.9Q458 382 472.2 377.9Z"/>
+  <path class="region-fur" d="M452 142 Q480 108 512 118 Q544 108 572 142 Q512 114 452 142 Z"/>
+  <path class="region-fur" d="M320 270 Q286 252 268 224 Q302 236 332 256 Z"/>
+  <path class="region-fur" d="M704 270 Q738 252 756 224 Q722 236 692 256 Z"/>
+  <path class="region-fur" d="M316 388 Q282 380 258 356 Q292 362 324 376 Z"/>
+  <path class="region-fur" d="M708 388 Q742 380 766 356 Q732 362 700 376 Z"/>
+  <path class="region-accent" d="M336 386 L318 428 L360 444 L330 486 L380 498 L364 544 L418 542 L416 588 L466 570 L478 612 L512 586 L546 612 L558 570 L608 588 L606 542 L660 544 L644 498 L694 486 L664 444 L706 428 L688 386 Q620 470 512 480 Q404 470 336 386 Z"/>
+  <path class="region-accent" d="M458 382 Q512 364 566 382 L574 446 Q548 484 512 488 Q476 484 450 446 Z"/>
   <ellipse class="region-detail" cx="512" cy="398" rx="22" ry="15"/>
-  <ellipse fill="#f2a0b3" opacity="0.55" cx="374" cy="404" rx="32" ry="18"/>
-  <ellipse fill="#f2a0b3" opacity="0.55" cx="650" cy="404" rx="32" ry="18"/>
 </svg>

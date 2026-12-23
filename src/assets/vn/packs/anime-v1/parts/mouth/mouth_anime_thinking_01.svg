@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-line{fill:none;stroke:var(--region-line,#5a4450);stroke-width:12;stroke-linecap:round;stroke-linejoin:round}</style>
-  <!-- Small mouth pushed to one side -->
-  <path class="region-line" d="M508 460Q524 448 540 458"/>
+  <style>.region-line{fill:none;stroke:var(--region-line,#3b3441);stroke-width:14;stroke-linecap:round;stroke-linejoin:round}</style>
+  <!-- Thinking anime mouth: small and pushed to one side -->
+  <path class="region-line" d="M510 442 Q524 432 540 440"/>
 </svg>

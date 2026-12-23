@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-fur{fill:var(--region-fur,#cea16f)}.region-accent{fill:var(--region-accent,#f1d8b4)}.region-detail{fill:var(--region-detail,#855d44)}</style>
+  <style>.region-fur{fill:var(--region-fur,#b5854f)}.region-accent{fill:var(--region-accent,#e6cba4)}.region-detail{fill:var(--region-detail,#6b4226)}</style>
   <!-- Kangaroo head: tall oval ears with dark inner ear, round skull with small cheek fluff, long tapered muzzle with cream underside and broad dark nose -->
-  <g class="ear-l"><path class="region-fur" d="M371.8 244.5Q334.5 159.4 349.3 66.7Q352 52 363.4 49.2Q402.8 43.5 436 96Q459.7 170.9 445.1 247.4Q442 262 428.6 255.9Q410 249.3 391.4 253.5Q378 258 371.8 244.5Z"/><path class="region-detail" d="M387.6 224Q365.6 159.6 373.7 98Q376 84 386.1 88.7Q405.6 100.8 420 136Q432.4 183.8 426 228.5Q424 240 413.1 235Q408 233.6 402.9 233.8Q392 236 387.6 224Z"/></g>
-  <g class="ear-r"><path class="region-fur" d="M652.2 244.5Q689.5 159.4 674.7 66.7Q672 52 660.6 49.2Q621.2 43.5 588 96Q564.3 170.9 578.9 247.4Q582 262 595.4 255.9Q614 249.3 632.6 253.5Q646 258 652.2 244.5Z"/><path class="region-detail" d="M636.4 224Q658.4 159.6 650.3 98Q648 84 637.9 88.7Q618.4 100.8 604 136Q591.6 183.8 598 228.5Q600 240 610.9 235Q616 233.6 621.1 233.8Q632 236 636.4 224Z"/></g>
+  <path class="region-fur" d="M378 258 Q330 160 352 52 Q398 36 436 96 Q462 178 442 262 Q410 244 378 258 Z"/>
+  <path class="region-fur" d="M646 258 Q694 160 672 52 Q626 36 588 96 Q562 178 582 262 Q614 244 646 258 Z"/>
+  <path class="region-detail" d="M392 236 Q362 158 376 84 Q402 92 420 136 Q434 190 424 240 Q408 230 392 236 Z"/>
+  <path class="region-detail" d="M632 236 Q662 158 648 84 Q622 92 604 136 Q590 190 600 240 Q616 230 632 236 Z"/>
   <circle class="region-fur" cx="512" cy="330" r="198"/>
-  <path class="region-fur" d="M326.7 394.7Q318.2 420.8 325.1 444.9Q330 458 343.4 451.3L368.6 438.7Q382 432 371.2 421.3Q358.8 406.4 356.5 388.3Q356 380 347.2 382L338.8 384Q330 386 326.7 394.7Z"/>
-  <path class="region-fur" d="M697.3 394.7Q705.8 420.8 698.9 444.9Q694 458 680.6 451.3L655.4 438.7Q642 432 652.8 421.3Q665.2 406.4 667.5 388.3Q668 380 676.8 382L685.2 384Q694 386 697.3 394.7Z"/>
-  <path class="region-fur" d="M441.8 342.6Q512 317.4 582.2 342.6Q596 348 597.5 363.3Q601.9 429.9 566 482Q540 506 512 508Q484 506 458 482Q422.1 429.9 426.5 363.3Q428 348 441.8 342.6Z"/>
-  <path class="region-accent" d="M465.9 391.1Q512 376.9 558.1 391.1Q572 396 570.7 412.1Q565.3 456.7 538 484Q512 496 486 484Q458.7 456.7 453.3 412.1Q452 396 465.9 391.1Z"/>
-  <path class="region-detail" d="M479.5 360.5Q512 349.5 544.5 360.5Q558 366 555.8 378Q547.7 402.3 512 412Q476.3 402.3 468.2 378Q466 366 479.5 360.5Z"/>
-  <ellipse fill="#f2a0b3" opacity="0.55" cx="374" cy="404" rx="32" ry="18"/>
-  <ellipse fill="#f2a0b3" opacity="0.55" cx="650" cy="404" rx="32" ry="18"/>
+  <path class="region-fur" d="M330 386 Q314 424 330 458 L382 432 Q356 410 356 380 Z"/>
+  <path class="region-fur" d="M694 386 Q710 424 694 458 L642 432 Q668 410 668 380 Z"/>
+  <path class="region-fur" d="M428 348 Q512 312 596 348 Q606 424 566 482 Q540 506 512 508 Q484 506 458 482 Q418 424 428 348 Z"/>
+  <path class="region-accent" d="M452 396 Q512 372 572 396 Q570 452 538 484 Q512 496 486 484 Q454 452 452 396 Z"/>
+  <path class="region-detail" d="M466 366 Q512 344 558 366 Q556 400 512 412 Q468 400 466 366 Z"/>
 </svg>

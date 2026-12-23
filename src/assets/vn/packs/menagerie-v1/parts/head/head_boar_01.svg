@@ -1,17 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-fur{fill:var(--region-fur,#b28e79)}.region-accent{fill:var(--region-accent,#f0dfc3)}.region-detail{fill:var(--region-detail,#846458)}</style>
+  <style>.region-fur{fill:var(--region-fur,#8a6550)}.region-accent{fill:var(--region-accent,#e8d6b8)}.region-detail{fill:var(--region-detail,#6b4a3e)}</style>
   <!-- Boar head: jowly cheeks, folded triangular ears, bristly crown crest, broad snout disc with nostrils and ivory tusks curving up past the jaw -->
-  <g class="ear-l"><path class="region-fur" d="M349.8 218.3L306.2 121.7Q300 108 314 113.5L438 162.5Q452 168 438.4 174.4Q399.3 193.8 367 222Q356 232 349.8 218.3Z"/><path class="region-detail" d="M361.6 196.5L336.4 143.5Q330 130 343.8 135.9L414.2 166.1Q428 172 415.3 180L380.7 202Q368 210 361.6 196.5Z"/></g>
-  <g class="ear-r"><path class="region-fur" d="M674.2 218.3L717.8 121.7Q724 108 710 113.5L586 162.5Q572 168 585.6 174.4Q624.7 193.8 657 222Q668 232 674.2 218.3Z"/><path class="region-detail" d="M662.4 196.5L687.6 143.5Q694 130 680.2 135.9L609.8 166.1Q596 172 608.7 180L643.3 202Q656 210 662.4 196.5Z"/></g>
+  <path class="region-fur" d="M356 232 L300 108 L452 168 Q398 192 356 232 Z"/>
+  <path class="region-detail" d="M368 210 L330 130 L428 172 Z"/>
+  <path class="region-fur" d="M668 232 L724 108 L572 168 Q626 192 668 232 Z"/>
+  <path class="region-detail" d="M656 210 L694 130 L596 172 Z"/>
   <circle class="region-fur" cx="512" cy="330" r="200"/>
-  <path class="region-detail" d="M451.4 138L460.6 113.9Q466 100 472.1 113.6L477.9 126.4Q484 140 490.2 126.4L499.8 105.6Q506 92 512.5 105.5L521.5 124.5Q528 138 535.2 124.9L542.8 111.1Q550 98 556.2 111.6L565.8 132.4Q572 146 558.4 141.4Q509.8 127.3 460 146.1Q446 152 451.4 138Z"/>
+  <path class="region-detail" d="M446 152 L466 100 L484 140 L506 92 L528 138 L550 98 L572 146 Q510 122 446 152 Z"/>
   <ellipse class="region-fur" cx="512" cy="428" rx="186" ry="104"/>
-  <path class="region-fur" d="M450.3 367.9Q512 352.1 573.7 367.9Q588 372 590 386.9L598 447.1Q600 462 588.7 473.5Q553.3 506.6 512 510Q470.7 506.6 435.3 473.5Q424 462 426 447.1L434 386.9Q436 372 450.3 367.9Z"/>
-  <path class="region-accent" d="M446 478Q414 462 408 414Q408 400.1 417.5 392.2Q424 388 430.1 393.4L435.9 398.6Q442 404 441.1 412Q439 441.4 457.3 464.5Q462 470 457.5 475.4Q452.6 479.3 446 478Z"/>
-  <path class="region-accent" d="M578 478Q610 462 616 414Q616 400.1 606.5 392.2Q600 388 593.9 393.4L588.1 398.6Q582 404 582.9 412Q585 441.4 566.7 464.5Q562 470 566.5 475.4Q571.4 479.3 578 478Z"/>
+  <path class="region-fur" d="M436 372 Q512 348 588 372 L600 462 Q560 506 512 510 Q464 506 424 462 Z"/>
+  <path class="region-accent" d="M446 478 Q414 462 408 414 Q408 396 424 388 L442 404 Q436 442 462 470 Q456 480 446 478 Z"/>
+  <path class="region-accent" d="M578 478 Q610 462 616 414 Q616 396 600 388 L582 404 Q588 442 562 470 Q568 480 578 478 Z"/>
   <ellipse class="region-detail" cx="512" cy="432" rx="66" ry="50"/>
-  <circle class="region-fur" cx="490" cy="430" r="12.5"/>
-  <circle class="region-fur" cx="534" cy="430" r="12.5"/>
-  <ellipse fill="#f2a0b3" opacity="0.55" cx="374" cy="404" rx="32" ry="18"/>
-  <ellipse fill="#f2a0b3" opacity="0.55" cx="650" cy="404" rx="32" ry="18"/>
+  <ellipse class="region-fur" cx="490" cy="430" rx="10" ry="15"/>
+  <ellipse class="region-fur" cx="534" cy="430" rx="10" ry="15"/>
 </svg>

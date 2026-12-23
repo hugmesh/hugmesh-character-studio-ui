@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-line{fill:none;stroke:var(--region-line,#5a4450);stroke-width:14;stroke-linecap:round;stroke-linejoin:round}</style>
-  <!-- Happy eyes -->
-  <path class="region-line" d="M395 356Q445 304 495 356"/>
-  <path class="region-line" d="M395 356Q386 360 378 353"/>
-  <path class="region-line" d="M529 356Q579 304 629 356"/>
-  <path class="region-line" d="M629 356Q638 360 646 353"/>
+  <style>.region-line{fill:none;stroke:var(--region-line,#5a4450);stroke-width:14;stroke-linecap:round}</style>
+  <!-- Happy eyes: closed upward ^^ arcs (flat-lid happy band) with tiny outer lash ticks -->
+  <path class="region-line" d="M394 352Q446 294 498 352"/>
+  <path class="region-line" d="M526 352Q578 294 630 352"/>
+  <path class="region-line" d="M392 352q-8 6 -16 6"/>
+  <path class="region-line" d="M632 352q8 6 16 6"/>
 </svg>

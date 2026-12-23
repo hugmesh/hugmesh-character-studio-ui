@@ -1,17 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-fur{fill:var(--region-fur,#8ea2b4)}.region-accent{fill:var(--region-accent,#e9eef2)}.region-detail{fill:var(--region-detail,#4d4f63)}</style>
+  <style>.region-fur{fill:var(--region-fur,#6b7f92)}.region-accent{fill:var(--region-accent,#e8eef2)}.region-detail{fill:var(--region-detail,#2f3a45)}</style>
   <!-- Aquatic body: smooth streamlined torso with countershaded belly panel, flared arms with flipper tips, small hip fins -->
-  <path class="region-detail" d="M470.3 723.1L485.6 771.4Q498.8 830.6 432.8 841Q364.1 847 344.1 829.8Q339 823.6 348.5 813.3Q373.2 787.1 404.2 761L454.4 718.5Q465.8 708.8 470.3 723.1Z"/>
-  <path class="region-detail" d="M553.7 723.1L538.4 771.4Q525.2 830.6 591.2 841Q659.9 847 679.9 829.8Q685 823.6 675.5 813.3Q650.8 787.1 619.8 761L569.6 718.5Q558.2 708.8 553.7 723.1Z"/>
-  <path class="region-fur" d="M381 474C396.8 476.8 407.3 491.8 404.3 506.6L360.6 659.1C357.8 672.8 342.8 682 327 679.6C311.2 677.2 300.7 664.1 303.5 650.4L347.4 497.5C350.2 481.8 365.2 471.2 381 474Z"/>
-  <path class="region-fur" d="M643 474C658.8 471.2 673.8 481.8 676.6 497.5L720.5 650.4C723.3 664.1 712.8 677.2 697 679.6C681.2 682 666.2 672.8 663.4 659.1L619.7 506.6C616.7 491.8 627.2 476.8 643 474Z"/>
-  <path class="region-detail" d="M332.9 670.9C346.8 674 356.4 682.5 354.2 689.9C352.1 697.4 339.1 701 325.1 697.9C311.2 694.9 301.6 686.4 303.8 679C305.9 671.5 318.9 667.9 332.9 670.9Z"/>
-  <path class="region-detail" d="M691.1 670.9C705.1 667.9 718.1 671.5 720.2 679C722.4 686.4 712.8 694.9 698.9 697.9C684.9 701 671.9 697.4 669.8 689.9C667.6 682.5 677.2 674 691.1 670.9Z"/>
-  <path class="region-fur" d="M379.6 647.5Q346.8 666.1 336.3 697.3Q333 710.5 348.8 706.9Q380.6 697.7 397.2 675.9Q402 668.8 397.5 659.9L393.3 651.6Q388.8 642.7 379.6 647.5Z"/>
-  <path class="region-fur" d="M644.4 647.5Q677.2 666.1 687.7 697.3Q691 710.5 675.2 706.9Q643.4 697.7 626.8 675.9Q622 668.8 626.5 659.9L630.7 651.6Q635.2 642.7 644.4 647.5Z"/>
-  <path class="region-fur" d="M504 396L520 396C536.6 396 550 409.4 550 426L550 476C550 492.6 536.6 505.2 520 505.2L504 505.2C487.4 505.2 474 492.6 474 476L474 426C474 409.4 487.4 396 504 396Z"/>
-  <path class="region-fur" d="M512 436Q430 440 398 484Q367 552.2 373.4 639.2Q384.4 710.5 465.8 729.7Q512 736.6 558.2 729.7Q639.6 710.5 650.6 639.2Q657 552.2 626 484Q594 440 512 436Z"/>
-  <path class="region-accent" d="M523.9 474.7Q564.4 494.2 581.4 552.2Q593.4 627 571.4 687.9Q542.8 715.8 512 717.5Q481.2 715.8 452.6 687.9Q430.6 627 442.6 552.2Q459.6 494.2 500.1 474.7Q512 470 523.9 474.7Z"/>
+  <rect class="region-fur" x="352" y="474" width="58" height="236" rx="29" transform="rotate(10 381 474)"/>
+  <rect class="region-fur" x="614" y="474" width="58" height="236" rx="29" transform="rotate(-10 643 474)"/>
+  <ellipse class="region-detail" cx="342" cy="712" rx="26" ry="16" transform="rotate(14 342 712)"/>
+  <ellipse class="region-detail" cx="682" cy="712" rx="26" ry="16" transform="rotate(-14 682 712)"/>
+  <path class="region-fur" d="M400 664 q-46 26 -54 78 q48 -10 66 -48 Z"/>
+  <path class="region-fur" d="M624 664 q46 26 54 78 q-48 -10 -66 -48 Z"/>
+  <rect class="region-fur" x="474" y="396" width="76" height="110" rx="30"/>
+  <path class="region-fur" d="M512 436 Q430 440 398 484 Q378 560 386 660 Q396 742 470 764 Q512 772 554 764 Q628 742 638 660 Q646 560 626 484 Q594 440 512 436 Z"/>
+  <path class="region-accent" d="M512 470 Q562 486 576 560 Q586 646 566 716 Q540 748 512 750 Q484 748 458 716 Q438 646 448 560 Q462 486 512 470 Z"/>
   <circle class="region-detail" cx="438" cy="490" r="8"/>
   <circle class="region-detail" cx="586" cy="490" r="8"/>
 </svg>

@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-fur{fill:none;stroke:var(--region-fur,#b28e79);stroke-width:24;stroke-linecap:round}.region-accent{fill:var(--region-accent,#f0dfc3)}.region-detail{fill:var(--region-detail,#846458)}</style>
+  <style>.region-fur{fill:none;stroke:var(--region-fur,#8a6550);stroke-width:24;stroke-linecap:round}.region-accent{fill:var(--region-accent,#e8d6b8)}.region-detail{fill:var(--region-detail,#6b4a3e)}</style>
   <!-- Pig curl tail: springy corkscrew curl off the hip drawn as a rounded stroke, pale rump tuft at the base, darker nub at the tip -->
-  <path class="region-accent" d="M651.8 664.8Q664.3 658.8 678.4 657.9Q693 658.3 686.5 671.6Q684.1 677.9 683.3 684.4Q683 698.4 669.5 691.9Q660 686.9 651.4 681Q639.6 672.3 651.8 664.8Z"/>
-  <path class="region-fur" d="M661 679.2Q721 646.2 767 674Q805 700.1 787 736.6Q769 766.2 729 757.5Q697 748.8 705 721Q713 698.4 737 705.3"/>
-  <circle class="region-detail" cx="737" cy="705.3" r="12.2"/>
+  <path class="region-accent" d="M628 698 Q650 678 680 682 Q668 704 670 728 Q646 716 628 698 Z"/>
+  <path class="region-fur" d="M648 706 Q708 668 754 700 Q792 730 774 772 Q756 806 716 796 Q684 786 692 754 Q700 728 724 736"/>
+  <circle class="region-detail" cx="724" cy="736" r="13"/>
 </svg>

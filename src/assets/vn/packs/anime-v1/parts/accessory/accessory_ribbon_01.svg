@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-accent{fill:var(--region-accent,#ff8394)}.region-detail{fill:var(--region-detail,#c45564)}</style>
+  <style>.region-accent{fill:var(--region-accent,#e5566d)}.region-detail{fill:var(--region-detail,#b23a4e)}</style>
   <!-- Big head ribbon: oversized bow tilted on the upper-right of the head, knot in detail tone -->
-  <path class="region-accent" d="M607.6 178.4Q520.8 99.5 482 142Q456 186 514 214Q566.2 217.5 609.2 198.3Q622 192 607.6 178.4Z"/>
-  <path class="region-accent" d="M640.3 183.1Q745.9 134 768 182Q782 228 718 240Q669.4 233.1 632.9 202Q622 192 640.3 183.1Z"/>
-  <path class="region-accent" d="M597.9 219.4Q589.3 263.8 602.6 299.6Q608 312 618 303.9Q627.4 294.3 633.2 279.5Q638 264 630.7 249.1Q624.8 234.3 625.2 221.4Q626 214 617.2 212.6L608.8 211.4Q600 210 597.9 219.4Z"/>
-  <path class="region-accent" d="M649.9 219Q664.6 258.7 658.9 294.6Q656 308 666.2 300.3Q676.8 290.1 682.2 273.6Q686 258 677.7 243.8Q669 228.2 663.5 214.1Q662 210 657.2 211.4L652.8 212.6Q648 214 649.9 219Z"/>
-  <path class="region-detail" d="M612 168L632 168C640.8 168 648 175.2 648 184L648 200C648 208.8 640.8 216 632 216L612 216C603.2 216 596 208.8 596 200L596 184C596 175.2 603.2 168 612 168Z"/>
+  <path class="region-accent" d="M622 192 Q524 96 482 142 Q456 186 514 214 Q574 218 622 192 Z"/>
+  <path class="region-accent" d="M622 192 Q744 130 768 182 Q782 228 718 240 Q662 232 622 192 Z"/>
+  <path class="region-accent" d="M600 210 Q586 268 608 312 Q630 298 638 264 Q622 236 626 214 Z"/>
+  <path class="region-accent" d="M648 214 Q668 264 656 308 Q680 294 686 258 Q670 232 662 210 Z"/>
+  <rect class="region-detail" x="596" y="168" width="52" height="48" rx="16"/>
 </svg>

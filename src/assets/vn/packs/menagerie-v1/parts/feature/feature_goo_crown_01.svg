@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-fur{fill:var(--region-fur,#76d5ae)}.region-accent{fill:var(--region-accent,#cdf8e5)}</style>
+  <style>.region-fur{fill:var(--region-fur,#5fc9a0)}.region-accent{fill:var(--region-accent,#c8f7e3)}</style>
   <!-- Goo crown: melting dollop plopped on the top of the skull with drip fingers running down the rim on both sides, glossy accent sheen and a floating bubble -->
-  <path class="region-fur" d="M364.5 202.3Q359.7 122.2 452 100Q512 86 572 100Q664.3 122.2 659.5 202.3Q658 216 644.7 222.3Q582.4 250.2 512 252Q441.6 250.2 379.3 222.3Q366 216 364.5 202.3Z"/>
-  <path class="region-fur" d="M366.3 216.9Q352.4 276.6 360 322Q364 342 378 342Q393 342 395 317Q398.8 264.3 387.5 218.7Q386 213 379.9 212L374.1 211Q368 210 366.3 216.9Z"/>
-  <path class="region-fur" d="M450.9 243.3Q447.5 262 451 276Q454 286 461 286Q469 286 470 274Q471.7 256.6 467.4 242.2Q466 238 461.2 238L456.8 238Q452 238 450.9 243.3Z"/>
-  <path class="region-fur" d="M495 250.3Q491.6 274.1 496 290Q499 301 507 301Q515 301 516 287Q517.8 266 513.4 248.8Q512 244 506.6 244L501.4 244Q496 244 495 250.3Z"/>
-  <path class="region-fur" d="M612.9 242.2Q608.6 268.1 614 286Q617 298 626 298Q635 298 636 283Q637.8 259.9 631.7 240.8Q630 236 624.6 236L619.4 236Q614 236 612.9 242.2Z"/>
-  <path class="region-fur" d="M657.7 216.9Q671.6 276.6 664 322Q660 342 646 342Q631 342 629 317Q625.2 264.3 636.5 218.7Q638 213 644.1 212L649.9 211Q656 210 657.7 216.9Z"/>
-  <path class="region-accent" d="M451.3 118.4C473.9 113.6 494 117.5 496.1 127.3C498.1 137 481.4 148.8 458.7 153.6C436.1 158.4 416 154.5 413.9 144.7C411.9 135 428.6 123.2 451.3 118.4Z"/>
+  <path class="region-fur" d="M366 216 Q352 124 452 100 Q512 86 572 100 Q672 124 658 216 Q590 250 512 252 Q434 250 366 216 Z"/>
+  <path class="region-fur" d="M368 210 q-16 64 -8 112 q4 20 18 20 q15 0 17 -25 q4 -56 -9 -104 z"/>
+  <path class="region-fur" d="M452 238 q-5 22 -1 38 q3 10 10 10 q8 0 9 -12 q2 -20 -4 -36 z"/>
+  <path class="region-fur" d="M496 244 q-5 28 0 46 q3 11 11 11 q8 0 9 -14 q2 -24 -4 -43 z"/>
+  <path class="region-fur" d="M614 236 q-6 30 0 50 q3 12 12 12 q9 0 10 -15 q2 -26 -6 -47 z"/>
+  <path class="region-fur" d="M656 210 q16 64 8 112 q-4 20 -18 20 q-15 0 -17 -25 q-4 -56 9 -104 z"/>
+  <ellipse class="region-accent" cx="455" cy="136" rx="42" ry="18" transform="rotate(-12 455 136)"/>
   <circle class="region-accent" cx="585" cy="120" r="12"/>
   <circle class="region-accent" cx="688" cy="140" r="9"/>
   <circle class="region-fur" cx="352" cy="368" r="8"/>

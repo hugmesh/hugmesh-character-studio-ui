@@ -5188,7 +5188,7 @@
             },
             {
               "region": "pupil",
-              "svgClass": "region-pupil",
+              "svgClass": "region-detail",
               "defaultPalette": "#33303b"
             },
             {
@@ -5240,7 +5240,7 @@
             },
             {
               "region": "pupil",
-              "svgClass": "region-pupil",
+              "svgClass": "region-detail",
               "defaultPalette": "#33303b"
             },
             {
@@ -5294,7 +5294,7 @@
             },
             {
               "region": "pupil",
-              "svgClass": "region-pupil",
+              "svgClass": "region-detail",
               "defaultPalette": "#33303b"
             },
             {
@@ -5326,7 +5326,7 @@
             },
             {
               "region": "pupil",
-              "svgClass": "region-pupil",
+              "svgClass": "region-detail",
               "defaultPalette": "#33303b"
             },
             {
@@ -5358,7 +5358,7 @@
             },
             {
               "region": "pupil",
-              "svgClass": "region-pupil",
+              "svgClass": "region-detail",
               "defaultPalette": "#33303b"
             },
             {
@@ -5389,7 +5389,7 @@
             },
             {
               "region": "pupil",
-              "svgClass": "region-pupil",
+              "svgClass": "region-detail",
               "defaultPalette": "#33303b"
             },
             {
@@ -5421,7 +5421,7 @@
             },
             {
               "region": "pupil",
-              "svgClass": "region-pupil",
+              "svgClass": "region-detail",
               "defaultPalette": "#33303b"
             },
             {
@@ -5476,7 +5476,7 @@
             },
             {
               "region": "pupil",
-              "svgClass": "region-pupil",
+              "svgClass": "region-detail",
               "defaultPalette": "#33303b"
             }
           ],
@@ -5502,7 +5502,7 @@
             },
             {
               "region": "pupil",
-              "svgClass": "region-pupil",
+              "svgClass": "region-detail",
               "defaultPalette": "#33303b"
             },
             {
@@ -5560,7 +5560,7 @@
             },
             {
               "region": "pupil",
-              "svgClass": "region-pupil",
+              "svgClass": "region-detail",
               "defaultPalette": "#33303b"
             },
             {

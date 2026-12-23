@@ -1,32 +1,32 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-fur{fill:var(--region-fur,#aeb6c0)}.region-accent{fill:var(--region-accent,#a0edfd)}.region-detail{fill:var(--region-detail,#646972)}</style>
+  <style>.region-fur{fill:var(--region-fur,#9aa3ad)}.region-accent{fill:var(--region-accent,#8fe3f5)}.region-detail{fill:var(--region-detail,#4a4f58)}</style>
   <!-- Retro robot body: boxy riveted torso with glowing chest screen, indicator lights, tube arms with shoulder joints and sphere hands, stubby piston legs with flat feet -->
-  <path class="region-fur" d="M482 430L542 430C546.4 430 550 433.6 550 438L550 482C550 486.4 546.4 490 542 490L482 490C477.6 490 474 486.4 474 482L474 438C474 433.6 477.6 430 482 430Z"/>
-  <path class="region-detail" d="M472 478L552 478C556.4 478 560 481.6 560 486C560 490.4 556.4 494 552 494L472 494C467.6 494 464 490.4 464 486C464 481.6 467.6 478 472 478Z"/>
-  <path class="region-fur" d="M367.8 505.2C381 505.2 390.6 514.6 388.2 526.1L380 646.2C380 657.7 368.3 667 355 667C341.7 667 331 657.7 331 646.2L339.9 526.1C342.5 514.6 354.5 505.2 367.8 505.2Z"/>
-  <path class="region-fur" d="M656.2 505.2C669.5 505.2 681.5 514.6 684.1 526.1L693 646.2C693 657.7 682.3 667 669 667C655.7 667 644 657.7 644 646.2L635.8 526.1C633.4 514.6 643 505.2 656.2 505.2Z"/>
-  <path class="region-fur" d="M428 492L596 492C612.6 492 626.2 504.7 628.1 519.1L637.4 684.4C637.4 698.9 622.6 710.5 604.4 710.5L419.6 710.5C401.4 710.5 386.6 698.9 386.6 684.4L395.9 519.1C397.8 504.7 411.4 492 428 492Z"/>
-  <path class="region-accent" d="M458.9 520.9L565.1 520.9C573 520.9 580.1 526.3 581.1 533.1L584.6 599.2C584.6 605.9 577.7 611.4 569.2 611.4L454.8 611.4C446.3 611.4 439.4 605.9 439.4 599.2L442.9 533.1C443.9 526.3 451 520.9 458.9 520.9Z"/>
-  <circle class="region-detail" cx="422.9" cy="515.7" r="7.5"/>
-  <circle class="region-detail" cx="601.1" cy="515.7" r="7.5"/>
-  <circle class="region-detail" cx="415.2" cy="600.9" r="7.9"/>
-  <circle class="region-detail" cx="608.8" cy="600.9" r="7.9"/>
-  <circle class="region-detail" cx="415.2" cy="687.9" r="7.9"/>
-  <circle class="region-detail" cx="608.8" cy="687.9" r="7.9"/>
-  <path class="region-detail" d="M436.1 632.2L587.9 632.2C590.9 632.2 593.4 634.2 593.4 636.6C593.4 639 590.9 640.9 587.9 640.9L436.1 640.9C433.1 640.9 430.6 639 430.6 636.6C430.6 634.2 433.1 632.2 436.1 632.2Z"/>
-  <circle class="region-accent" cx="465.8" cy="667" r="8.9"/>
-  <circle class="region-accent" cx="512" cy="667" r="8.9"/>
-  <circle class="region-accent" cx="558.2" cy="667" r="8.9"/>
-  <ellipse class="region-detail" cx="367.2" cy="509.9" rx="20" ry="17.9"/>
-  <ellipse class="region-detail" cx="656.8" cy="509.9" rx="20" ry="17.9"/>
-  <path class="region-detail" d="M337 578.3L373.4 578.3C377 578.3 380 580.6 380 583.5C380 586.4 377 588.7 373.4 588.7L337 588.7C333.7 588.7 331 586.4 331 583.5C331 580.6 333.7 578.3 337 578.3Z"/>
-  <path class="region-detail" d="M650.6 578.3L687 578.3C690.3 578.3 693 580.6 693 583.5C693 586.4 690.3 588.7 687 588.7L650.6 588.7C647 588.7 644 586.4 644 583.5C644 580.6 647 578.3 650.6 578.3Z"/>
-  <ellipse class="region-detail" cx="355" cy="679.2" rx="22.4" ry="19.1"/>
-  <ellipse class="region-detail" cx="669" cy="679.2" rx="22.4" ry="19.1"/>
-  <path class="region-fur" d="M448.2 710.5L472.4 710.5C483.3 710.5 492.2 717.6 492.2 726.2L492.2 825.4C492.2 834 483.3 841 472.4 841L448.2 841C437.3 841 428.4 834 428.4 825.4L428.4 726.2C428.4 717.6 437.3 710.5 448.2 710.5Z"/>
-  <path class="region-fur" d="M551.6 710.5L575.8 710.5C586.7 710.5 595.6 717.6 595.6 726.2L595.6 825.4C595.6 834 586.7 841 575.8 841L551.6 841C540.7 841 531.8 834 531.8 825.4L531.8 726.2C531.8 717.6 540.7 710.5 551.6 710.5Z"/>
-  <path class="region-detail" d="M435 766.2L485.6 766.2C489.2 766.2 492.2 768.6 492.2 771.4C492.2 774.3 489.2 776.7 485.6 776.7L435 776.7C431.4 776.7 428.4 774.3 428.4 771.4C428.4 768.6 431.4 766.2 435 766.2Z"/>
-  <path class="region-detail" d="M538.4 766.2L589 766.2C592.6 766.2 595.6 768.6 595.6 771.4C595.6 774.3 592.6 776.7 589 776.7L538.4 776.7C534.8 776.7 531.8 774.3 531.8 771.4C531.8 768.6 534.8 766.2 538.4 766.2Z"/>
-  <path class="region-detail" d="M428.4 834.1L492.2 834.1C501.9 834.1 509.8 840.3 509.8 848L509.8 855C509.8 862.6 501.9 868.9 492.2 868.9L428.4 868.9C418.7 868.9 410.8 862.6 410.8 855L410.8 848C410.8 840.3 418.7 834.1 428.4 834.1Z"/>
-  <path class="region-detail" d="M531.8 834.1L595.6 834.1C605.3 834.1 613.2 840.3 613.2 848L613.2 855C613.2 862.6 605.3 868.9 595.6 868.9L531.8 868.9C522.1 868.9 514.2 862.6 514.2 855L514.2 848C514.2 840.3 522.1 834.1 531.8 834.1Z"/>
+  <rect class="region-fur" x="474" y="430" width="76" height="60" rx="8"/>
+  <rect class="region-detail" x="464" y="478" width="96" height="16" rx="8"/>
+  <rect class="region-fur" x="344" y="506" width="48" height="186" rx="24"/>
+  <rect class="region-fur" x="632" y="506" width="48" height="186" rx="24"/>
+  <rect class="region-fur" x="398" y="492" width="228" height="250" rx="30"/>
+  <rect class="region-accent" x="446" y="524" width="132" height="104" rx="14"/>
+  <circle class="region-detail" cx="424" cy="518" r="8"/>
+  <circle class="region-detail" cx="600" cy="518" r="8"/>
+  <circle class="region-detail" cx="424" cy="616" r="8"/>
+  <circle class="region-detail" cx="600" cy="616" r="8"/>
+  <circle class="region-detail" cx="424" cy="716" r="8"/>
+  <circle class="region-detail" cx="600" cy="716" r="8"/>
+  <rect class="region-detail" x="438" y="652" width="148" height="10" rx="5"/>
+  <circle class="region-accent" cx="470" cy="692" r="9"/>
+  <circle class="region-accent" cx="512" cy="692" r="9"/>
+  <circle class="region-accent" cx="554" cy="692" r="9"/>
+  <circle class="region-detail" cx="368" cy="512" r="20"/>
+  <circle class="region-detail" cx="656" cy="512" r="20"/>
+  <rect class="region-detail" x="344" y="590" width="48" height="12" rx="6"/>
+  <rect class="region-detail" x="632" y="590" width="48" height="12" rx="6"/>
+  <circle class="region-detail" cx="368" cy="706" r="22"/>
+  <circle class="region-detail" cx="656" cy="706" r="22"/>
+  <rect class="region-fur" x="436" y="742" width="58" height="150" rx="18"/>
+  <rect class="region-fur" x="530" y="742" width="58" height="150" rx="18"/>
+  <rect class="region-detail" x="436" y="806" width="58" height="12" rx="6"/>
+  <rect class="region-detail" x="530" y="806" width="58" height="12" rx="6"/>
+  <rect class="region-detail" x="420" y="884" width="90" height="40" rx="16"/>
+  <rect class="region-detail" x="514" y="884" width="90" height="40" rx="16"/>
 </svg>

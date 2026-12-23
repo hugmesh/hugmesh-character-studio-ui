@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-line{fill:none;stroke:var(--region-line,#5a4450);stroke-width:14;stroke-linecap:round;stroke-linejoin:round}</style>
-  <!-- One-sided smirk -->
-  <path class="region-line" d="M466 448Q520 466 556 438Q564 430 566 422"/>
+  <style>.region-line{fill:none;stroke:var(--region-line,#4a3526);stroke-width:14;stroke-linecap:round;stroke-linejoin:round}</style>
+  <!-- smug: hooked up at one side -->
+  <path class="region-line" d="M468 442 Q522 452 556 424"/>
 </svg>

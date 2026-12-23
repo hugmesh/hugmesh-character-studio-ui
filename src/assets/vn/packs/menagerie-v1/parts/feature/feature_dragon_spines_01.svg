@@ -1,23 +1,23 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-detail{fill:var(--region-detail,#d8c9a6)}.region-accent{fill:var(--region-accent,#f09576)}</style>
+  <style>.region-detail{fill:var(--region-detail,#d9c9a3)}.region-accent{fill:var(--region-accent,#c96a4a)}</style>
   <!-- Dorsal spine row: bone spikes arcing from the crown down the neck to each shoulder, small accent spikes between -->
-  <path class="region-detail" d="M483.1 127.9L506.9 62.1Q512 48 517.1 62.1L540.9 127.9Q546 142 531 142L493 142Q478 142 483.1 127.9Z"/>
-  <path class="region-detail" d="M454.2 137.3L415.8 74.8Q408 62 420.2 70.7L487.9 119.3Q500 128 487.1 135.5L474.9 142.5Q462 150 454.2 137.3Z"/>
-  <path class="region-detail" d="M360.8 200L307.2 152Q296 142 310.5 145.8L411.5 172.2Q426 176 413.3 184L384.7 202Q372 210 360.8 200Z"/>
-  <path class="region-detail" d="M307.9 295L246.1 273Q232 268 246.9 266.1L327.1 255.9Q342 254 336 267.8L328 286.2Q322 300 307.9 295Z"/>
-  <path class="region-detail" d="M307.8 391.8L240.9 400.1Q226 402 239.1 394.6L309.6 355Q322 348 322 362.3L322 375.7Q322 390 307.8 391.8Z"/>
-  <path class="region-detail" d="M345.3 494.1L304.7 519.9Q292 528 298.3 514.4L325.7 455.6Q332 442 339.6 454.9L350.4 473.1Q358 486 345.3 494.1Z"/>
-  <path class="region-detail" d="M569.8 137.3L608.2 74.8Q616 62 603.8 70.7L536.1 119.3Q524 128 536.9 135.5L549.1 142.5Q562 150 569.8 137.3Z"/>
-  <path class="region-detail" d="M663.2 200L716.8 152Q728 142 713.5 145.8L612.5 172.2Q598 176 610.7 184L639.3 202Q652 210 663.2 200Z"/>
-  <path class="region-detail" d="M716.1 295L777.9 273Q792 268 777.1 266.1L696.9 255.9Q682 254 688 267.8L696 286.2Q702 300 716.1 295Z"/>
-  <path class="region-detail" d="M716.2 391.8L783.1 400.1Q798 402 784.9 394.6L714.4 355Q702 348 702 362.3L702 375.7Q702 390 716.2 391.8Z"/>
-  <path class="region-detail" d="M678.7 494.1L719.3 519.9Q732 528 725.7 514.4L698.3 455.6Q692 442 684.4 454.9L673.6 473.1Q666 486 678.7 494.1Z"/>
-  <path class="region-accent" d="M405.6 168.6L374 133.2Q364 122 377.8 127.9L432.4 151.1Q444 156 433.8 163.5L424.2 170.5Q414 178 405.6 168.6Z"/>
-  <path class="region-accent" d="M330.2 246.9L284.9 219.7Q272 212 286.7 214.8L362.5 229.4Q376 232 364.4 239.5L353.6 246.5Q342 254 330.2 246.9Z"/>
-  <path class="region-accent" d="M299.2 345.8L246.8 338.2Q232 336 246.1 330.9L311.9 307.1Q326 302 322.2 316.5L317.8 333.5Q314 348 299.2 345.8Z"/>
-  <path class="region-accent" d="M315.6 448.3L270.4 461.7Q256 466 266.1 454.9L307.9 409.1Q318 398 321.8 412.5L326.2 429.5Q330 444 315.6 448.3Z"/>
-  <path class="region-accent" d="M618.4 168.6L650 133.2Q660 122 646.2 127.9L591.6 151.1Q580 156 590.2 163.5L599.8 170.5Q610 178 618.4 168.6Z"/>
-  <path class="region-accent" d="M693.8 246.9L739.1 219.7Q752 212 737.3 214.8L661.5 229.4Q648 232 659.6 239.5L670.4 246.5Q682 254 693.8 246.9Z"/>
-  <path class="region-accent" d="M724.8 345.8L777.2 338.2Q792 336 777.9 330.9L712.1 307.1Q698 302 701.8 316.5L706.2 333.5Q710 348 724.8 345.8Z"/>
-  <path class="region-accent" d="M708.4 448.3L753.6 461.7Q768 466 757.9 454.9L716.1 409.1Q706 398 702.2 412.5L697.8 429.5Q694 444 708.4 448.3Z"/>
+  <path class="region-detail" d="M478 142 L512 48 L546 142 Z"/>
+  <path class="region-detail" d="M462 150 L408 62 L500 128 Z"/>
+  <path class="region-detail" d="M372 210 L296 142 L426 176 Z"/>
+  <path class="region-detail" d="M322 300 L232 268 L342 254 Z"/>
+  <path class="region-detail" d="M322 390 L226 402 L322 348 Z"/>
+  <path class="region-detail" d="M358 486 L292 528 L332 442 Z"/>
+  <path class="region-detail" d="M562 150 L616 62 L524 128 Z"/>
+  <path class="region-detail" d="M652 210 L728 142 L598 176 Z"/>
+  <path class="region-detail" d="M702 300 L792 268 L682 254 Z"/>
+  <path class="region-detail" d="M702 390 L798 402 L702 348 Z"/>
+  <path class="region-detail" d="M666 486 L732 528 L692 442 Z"/>
+  <path class="region-accent" d="M414 178 L364 122 L444 156 Z"/>
+  <path class="region-accent" d="M342 254 L272 212 L376 232 Z"/>
+  <path class="region-accent" d="M314 348 L232 336 L326 302 Z"/>
+  <path class="region-accent" d="M330 444 L256 466 L318 398 Z"/>
+  <path class="region-accent" d="M610 178 L660 122 L580 156 Z"/>
+  <path class="region-accent" d="M682 254 L752 212 L648 232 Z"/>
+  <path class="region-accent" d="M710 348 L792 336 L698 302 Z"/>
+  <path class="region-accent" d="M694 444 L768 466 L706 398 Z"/>
 </svg>

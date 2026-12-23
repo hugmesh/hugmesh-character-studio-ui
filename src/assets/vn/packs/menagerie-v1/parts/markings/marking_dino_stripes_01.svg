@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-accent{fill:var(--region-accent,#84a172)}</style>
+  <style>.region-accent{fill:var(--region-accent,#4e6b3a)}</style>
   <!-- Dino back stripes: tapered bands wrapping from the spine over the shoulders and down both flanks of the torso -->
-  <path class="region-accent" d="M433.7 469.3Q461.2 476.2 475.1 494.1Q482 505.2 464.8 503.7Q435.2 499.2 420.7 483.2Q418 480 421.4 475.9L424.6 472.1Q428 468 433.7 469.3Z"/>
-  <path class="region-accent" d="M590.3 469.3Q562.8 476.2 548.9 494.1Q542 505.2 559.2 503.7Q588.8 499.2 603.3 483.2Q606 480 602.6 475.9L599.4 472.1Q596 468 590.3 469.3Z"/>
-  <path class="region-accent" d="M387.4 516.3Q430 513 457.7 524.3Q468.4 529.6 452.9 534.5Q411 546.6 373.8 544.2Q365.1 543.5 368.8 534.6L372.3 526.3Q376 517.4 387.4 516.3Z"/>
-  <path class="region-accent" d="M636.6 516.3Q594 513 566.3 524.3Q555.6 529.6 571.1 534.5Q613 546.6 650.2 544.2Q658.9 543.5 655.2 534.6L651.7 526.3Q648 517.4 636.6 516.3Z"/>
-  <path class="region-accent" d="M371.8 567.2Q425.1 564.7 459.4 578.5Q470.2 583.5 455 587.6Q408.4 598.9 365.4 594.9Q357 594 358.4 585.1L359.7 576.7Q361 567.9 371.8 567.2Z"/>
-  <path class="region-accent" d="M652.2 567.2Q598.9 564.7 564.6 578.5Q553.8 583.5 569 587.6Q615.6 598.9 658.6 594.9Q667 594 665.6 585.1L664.3 576.7Q663 567.9 652.2 567.2Z"/>
-  <path class="region-accent" d="M372.9 618.2Q420.5 618.1 452.4 630.7Q463.6 635.7 448.9 639.6Q407.7 649.2 367.1 643.9Q359 642.7 360.4 634.4L361.6 626.6Q363 618.3 372.9 618.2Z"/>
-  <path class="region-accent" d="M651.1 618.2Q603.5 618.1 571.6 630.7Q560.4 635.7 575.1 639.6Q616.3 649.2 656.9 643.9Q665 642.7 663.6 634.4L662.4 626.6Q661 618.3 651.1 618.2Z"/>
-  <path class="region-accent" d="M378.2 666.9Q415.8 666.7 441.4 676.1Q452.6 681 437.7 685.1Q405.3 693.1 374.3 690.4Q367 689.7 367.7 682L368.3 674.7Q369 667 378.2 666.9Z"/>
-  <path class="region-accent" d="M645.8 666.9Q608.2 666.7 582.6 676.1Q571.4 681 586.3 685.1Q618.7 693.1 649.7 690.4Q657 689.7 656.3 682L655.7 674.7Q655 667 645.8 666.9Z"/>
+  <path class="region-accent" d="M428 468 Q468 476 482 506 Q436 504 418 480 Z"/>
+  <path class="region-accent" d="M596 468 Q556 476 542 506 Q588 504 606 480 Z"/>
+  <path class="region-accent" d="M378 520 Q436 512 470 534 Q420 556 374 550 Z"/>
+  <path class="region-accent" d="M646 520 Q588 512 554 534 Q604 556 650 550 Z"/>
+  <path class="region-accent" d="M374 578 Q438 572 474 596 Q420 616 370 608 Z"/>
+  <path class="region-accent" d="M650 578 Q586 572 550 596 Q604 616 654 608 Z"/>
+  <path class="region-accent" d="M376 636 Q434 634 468 656 Q420 674 372 664 Z"/>
+  <path class="region-accent" d="M648 636 Q590 634 556 656 Q604 674 652 664 Z"/>
+  <path class="region-accent" d="M382 692 Q430 690 458 708 Q418 724 380 718 Z"/>
+  <path class="region-accent" d="M642 692 Q594 690 566 708 Q606 724 644 718 Z"/>
 </svg>

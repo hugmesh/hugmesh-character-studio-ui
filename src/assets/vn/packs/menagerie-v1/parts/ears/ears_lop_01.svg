@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-fur{fill:var(--region-fur,#d3bda7)}.region-accent{fill:var(--region-accent,#f3e8db)}</style>
+  <style>.region-fur{fill:var(--region-fur,#c9b29a)}.region-accent{fill:var(--region-accent,#f0e4d6)}</style>
   <!-- Lop ears overlay: floppy lobes folding from the crown and draping past the cheeks, cream inner accent -->
-  <path class="region-fur" d="M450 147Q512 127 574 147Q588 152 580.1 163.2Q556.1 192 512 192Q467.9 192 443.9 163.2Q436 152 450 147Z"/>
-  <path class="region-fur" d="M382.3 157.8C404.8 147.3 428.8 151 435.8 166C442.8 181 430.2 201.7 407.7 212.2C385.2 222.7 361.2 219 354.2 204C347.2 189 359.8 168.3 382.3 157.8Z"/>
-  <path class="region-fur" d="M641.7 157.8C664.2 168.3 676.8 189 669.8 204C662.8 219 638.8 222.7 616.3 212.2C593.8 201.7 581.2 181 588.2 166C595.2 151 619.2 147.3 641.7 157.8Z"/>
-  <path class="region-fur" d="M393.9 173.9C426.8 183.3 434.7 256.4 411.6 337.1C388.5 417.8 343 475.6 310.1 466.1C277.2 456.7 269.3 383.6 292.4 302.9C315.5 222.2 361 164.4 393.9 173.9Z"/>
-  <path class="region-fur" d="M630.1 173.9C663 164.4 708.5 222.2 731.6 302.9C754.7 383.6 746.8 456.7 713.9 466.1C681 475.6 635.5 417.8 612.4 337.1C589.3 256.4 597.2 183.3 630.1 173.9Z"/>
-  <path class="region-accent" d="M378.3 234.3C396.4 239.4 397.4 291 380.7 349.4C363.9 407.8 335.7 450.9 317.7 445.7C299.6 440.6 298.6 389 315.3 330.6C332.1 272.2 360.3 229.1 378.3 234.3Z"/>
-  <path class="region-accent" d="M645.7 234.3C663.7 229.1 691.9 272.2 708.7 330.6C725.4 389 724.4 440.6 706.3 445.7C688.3 450.9 660.1 407.8 643.3 349.4C626.6 291 627.6 239.4 645.7 234.3Z"/>
+  <path class="region-fur" d="M436 152 q76 -30 152 0 q-24 40 -76 40 q-52 0 -76 -40 z"/>
+  <ellipse class="region-fur" cx="395" cy="185" rx="45" ry="30" transform="rotate(-25 395 185)"/>
+  <ellipse class="region-fur" cx="629" cy="185" rx="45" ry="30" transform="rotate(25 629 185)"/>
+  <ellipse class="region-fur" cx="352" cy="320" rx="62" ry="152" transform="rotate(16 352 320)"/>
+  <ellipse class="region-fur" cx="672" cy="320" rx="62" ry="152" transform="rotate(-16 672 320)"/>
+  <ellipse class="region-accent" cx="348" cy="340" rx="34" ry="110" transform="rotate(16 348 340)"/>
+  <ellipse class="region-accent" cx="676" cy="340" rx="34" ry="110" transform="rotate(-16 676 340)"/>
 </svg>

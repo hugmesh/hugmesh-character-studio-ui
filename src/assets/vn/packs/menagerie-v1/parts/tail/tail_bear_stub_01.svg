@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-fur{fill:var(--region-fur,#a88672)}.region-accent{fill:var(--region-accent,#e0c29d)}</style>
+  <style>.region-fur{fill:var(--region-fur,#7a5844)}.region-accent{fill:var(--region-accent,#c8a880)}</style>
   <!-- Bear stub tail: small round fluffy nub peeking out behind the hip, with a pale underside and tufted top edge -->
-  <ellipse class="region-fur" cx="709" cy="660.1" rx="48" ry="41.8"/>
-  <path class="region-fur" d="M692.7 618.8L696.9 611.5Q701 604.4 704.3 611.9L708 620.2Q711 627 703.5 626.4L696.5 625.9Q689 625.3 692.7 618.8Z"/>
-  <path class="region-fur" d="M719 617.8L722.9 612.1Q727 606.1 729.4 612.9L732.7 622.1Q735 628.8 728.2 627L721.8 625.3Q715 623.5 719 617.8Z"/>
-  <path class="region-fur" d="M742.4 629.9L747.6 625.9Q753 621.8 753.7 628.6L754.4 635.9Q755 642.7 748.9 639.7L743.1 636.9Q737 634 742.4 629.9Z"/>
-  <path class="region-accent" d="M685.8 684.2Q705.2 702.3 731.9 692.4Q745 686.2 736.3 696.8Q723.3 708.3 703 707.1Q688.1 698.8 681.5 686.6Q677 674 685.8 684.2Z"/>
+  <circle class="region-fur" cx="696" cy="684" r="48"/>
+  <path class="region-fur" d="M676 644 L688 620 L698 646 Z"/>
+  <path class="region-fur" d="M702 642 L714 622 L722 648 Z"/>
+  <path class="region-fur" d="M724 654 L740 640 L742 664 Z"/>
+  <path class="region-accent" d="M664 700 Q690 742 732 714 Q718 740 690 738 Q668 724 664 700 Z"/>
 </svg>

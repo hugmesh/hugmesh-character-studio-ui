@@ -1,16 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-fur{fill:var(--region-fur,#9387a7)}.region-accent{fill:var(--region-accent,#eccad7)}.region-detail{fill:var(--region-detail,#453b53)}</style>
+  <style>.region-fur{fill:var(--region-fur,#66597a)}.region-accent{fill:var(--region-accent,#dcb8c6)}.region-detail{fill:var(--region-detail,#2e2536)}</style>
   <!-- Bat membrane wings: long arm and three finger bones over deeply scalloped stretched membrane, hooked thumb claws at the wrists -->
-  <path class="region-accent" d="M399.4 457.3Q328.2 352.2 260.2 250.2Q252 238 242 249.1L114 390.9Q104 402 116 411.7Q194.1 478.7 144.9 555Q137.1 566.1 153.7 570.6Q232 594.1 248.3 650.1Q251 661.8 264.8 663.8Q326.6 670.3 384.7 632.5Q397.6 623.5 398.6 608.6L407 485Q408 470 399.4 457.3Z"/>
-  <path class="region-accent" d="M624.6 457.3Q695.8 352.2 763.8 250.2Q772 238 782 249.1L910 390.9Q920 402 908 411.7Q829.9 478.7 879.1 555Q886.9 566.1 870.3 570.6Q792 594.1 775.7 650.1Q773 661.8 759.2 663.8Q697.4 670.3 639.3 632.5Q626.4 623.5 625.4 608.6L617 485Q616 470 624.6 457.3Z"/>
-  <path class="region-fur" d="M401.1 443.1Q323.5 343.3 251.1 248.7Q246 242 239.9 248.1L234.1 253.9Q228 260 232.9 266.3Q305.6 359.8 385.1 470.4Q392 480 397.4 470.5L402.6 461.5Q408 452 401.1 443.1Z"/>
-  <path class="region-fur" d="M239.3 239.5L110.4 390.8Q106 396 111.4 400.1L116.6 403.9Q122 408 126.4 402.8L253.3 255.5Q258 250 253.2 244.6L248.8 239.4Q244 234 239.3 239.5Z"/>
-  <path class="region-fur" d="M239.4 247.2L129.4 555.8Q127.6 560.9 132.9 562.1L137.9 563.2Q143.2 564.4 145.1 559.3L255.3 263.2Q258 256 252.6 250.6L247.4 245.4Q242 240 239.4 247.2Z"/>
-  <path class="region-fur" d="M246 252.4L243 652.8Q243 658.3 248.4 657.2L253.6 656Q259 654.9 259 649.3L262 262.4Q262 256 256.6 252.6L251.4 249.4Q246 246 246 252.4Z"/>
-  <path class="region-fur" d="M622.9 443.1Q700.5 343.3 772.9 248.7Q778 242 784.1 248.1L789.9 253.9Q796 260 791.1 266.3Q718.4 359.8 638.9 470.4Q632 480 626.6 470.5L621.4 461.5Q616 452 622.9 443.1Z"/>
-  <path class="region-fur" d="M784.7 239.5L913.6 390.8Q918 396 912.6 400.1L907.4 403.9Q902 408 897.6 402.8L770.7 255.5Q766 250 770.8 244.6L775.2 239.4Q780 234 784.7 239.5Z"/>
-  <path class="region-fur" d="M784.6 247.2L894.6 555.8Q896.4 560.9 891.1 562.1L886.1 563.2Q880.8 564.4 878.9 559.3L768.7 263.2Q766 256 771.4 250.6L776.6 245.4Q782 240 784.6 247.2Z"/>
-  <path class="region-fur" d="M778 252.4L781 652.8Q781 658.3 775.6 657.2L770.4 656Q765 654.9 765 649.3L762 262.4Q762 256 767.4 252.6L772.6 249.4Q778 246 778 252.4Z"/>
-  <path class="region-detail" d="M234.5 221.4L220.9 195.3Q214 182 227.7 188.2L247.2 197.1Q258 202 251.9 212.2L246.1 221.8Q240 232 234.5 221.4Z"/>
-  <path class="region-detail" d="M789.5 221.4L803.1 195.3Q810 182 796.3 188.2L776.8 197.1Q766 202 772.1 212.2L777.9 221.8Q784 232 789.5 221.4Z"/>
+  <path class="region-accent" d="M408 470 Q328 352 252 238 L104 402 Q204 478 150 576 Q252 604 264 686 Q340 702 408 642 Z"/>
+  <path class="region-accent" d="M616 470 Q696 352 772 238 L920 402 Q820 478 874 576 Q772 604 760 686 Q684 702 616 642 Z"/>
+  <path class="region-fur" d="M408 452 Q324 344 246 242 L228 260 Q306 360 392 480 Z"/>
+  <path class="region-fur" d="M244 234 L106 396 L122 408 L258 250 Z"/>
+  <path class="region-fur" d="M242 240 L140 570 L156 574 L258 256 Z"/>
+  <path class="region-fur" d="M246 246 L256 682 L272 678 L262 256 Z"/>
+  <path class="region-fur" d="M616 452 Q700 344 778 242 L796 260 Q718 360 632 480 Z"/>
+  <path class="region-fur" d="M780 234 L918 396 L902 408 L766 250 Z"/>
+  <path class="region-fur" d="M782 240 L884 570 L868 574 L766 256 Z"/>
+  <path class="region-fur" d="M778 246 L768 682 L752 678 L762 256 Z"/>
+  <path class="region-detail" d="M240 232 L214 182 L258 202 Z"/>
+  <path class="region-detail" d="M784 232 L810 182 L766 202 Z"/>
 </svg>

@@ -1,16 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-iris{fill:var(--region-iris,#3f7fd0)}.region-line{fill:none;stroke:var(--region-line,#54404c);stroke-width:14;stroke-linecap:round;stroke-linejoin:round}</style>
-  <!-- Sparkle eyes, set above the muzzle -->
-  <path class="region-iris" d="M442.3 255A48 63 6 1 1 429.7 381A48 63 6 1 1 442.3 255Z"/>
-  <path fill="#fff3a0" d="M438 294.2Q438 324 467.8 324Q438 324 438 353.8Q438 324 408.2 324Q438 324 438 294.2Z"/>
-  <circle fill="#ffffff" cx="421.6" cy="290.3" r="14.9"/>
-  <circle fill="#ffffff" cx="453.3" cy="347" r="6.2"/>
-  <path class="region-line" d="M385 288Q428 224.4 487 265.2"/>
-  <path class="region-line" d="M385 288Q377 286 368 275"/>
-  <path class="region-iris" d="M581.7 255A48 63 -6 1 1 594.3 381A48 63 -6 1 1 581.7 255Z"/>
-  <path fill="#fff3a0" d="M586 294.2Q586 324 615.8 324Q586 324 586 353.8Q586 324 556.2 324Q586 324 586 294.2Z"/>
-  <circle fill="#ffffff" cx="573.6" cy="290.3" r="14.9"/>
-  <circle fill="#ffffff" cx="605.3" cy="347" r="6.2"/>
-  <path class="region-line" d="M639 288Q596 224.4 537 265.2"/>
-  <path class="region-line" d="M639 288Q647 286 656 275"/>
+  <style>.region-iris{fill:var(--region-iris,#6ec1e4)}.region-detail{fill:var(--region-detail,#33303b)}</style>
+  <!-- Sparkle eyes: oversized shiny iris, big pupil, large white glints plus star twinkle -->
+  <circle class="region-iris" cx="440" cy="300" r="50"/>
+  <circle class="region-iris" cx="584" cy="300" r="50"/>
+  <circle class="region-detail" cx="442" cy="306" r="27"/>
+  <circle class="region-detail" cx="582" cy="306" r="27"/>
+  <circle fill="#ffffff" cx="424" cy="284" r="15"/>
+  <circle fill="#ffffff" cx="568" cy="284" r="15"/>
+  <circle fill="#ffffff" cx="456" cy="322" r="7"/>
+  <circle fill="#ffffff" cx="600" cy="322" r="7"/>
+  <polygon fill="#ffffff" points="460,262 465,273 476,278 465,283 460,294 455,283 444,278 455,273"/>
+  <polygon fill="#ffffff" points="604,262 609,273 620,278 609,283 604,294 599,283 588,278 599,273"/>
 </svg>

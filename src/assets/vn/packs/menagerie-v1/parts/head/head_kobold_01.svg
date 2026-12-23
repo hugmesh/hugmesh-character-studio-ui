@@ -1,19 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-fur{fill:var(--region-fur,#ca8c66)}.region-accent{fill:var(--region-accent,#efd19f)}.region-detail{fill:var(--region-detail,#856043)}</style>
+  <style>.region-fur{fill:var(--region-fur,#a6663d)}.region-accent{fill:var(--region-accent,#e0c08a)}.region-detail{fill:var(--region-detail,#6b4526)}</style>
   <!-- Kobold head: small cute draconic face, big pointy ears, tiny horn nubs, short rounded snout with pale muzzle patch -->
-  <path class="region-fur" d="M347.9 279.4L248.1 124.6Q240 112 253.9 117.8L438.1 194.2Q452 200 441.2 210.4L366.8 281.6Q356 292 347.9 279.4Z"/>
-  <path class="region-fur" d="M676.1 279.4L775.9 124.6Q784 112 770.1 117.8L585.9 194.2Q572 200 582.8 210.4L657.2 281.6Q668 292 676.1 279.4Z"/>
-  <path class="region-accent" d="M353.9 259.4L290.1 160.6Q282 148 295.8 153.8L410.2 202.2Q424 208 413.6 218.8L372.4 261.2Q362 272 353.9 259.4Z"/>
-  <path class="region-accent" d="M670.1 259.4L733.9 160.6Q742 148 728.2 153.8L613.8 202.2Q600 208 610.4 218.8L651.6 261.2Q662 272 670.1 259.4Z"/>
+  <path class="region-fur" d="M356 292 L240 112 L452 200 Z"/>
+  <path class="region-fur" d="M668 292 L784 112 L572 200 Z"/>
+  <path class="region-accent" d="M362 272 L282 148 L424 208 Z"/>
+  <path class="region-accent" d="M662 272 L742 148 L600 208 Z"/>
   <circle class="region-fur" cx="512" cy="340" r="170"/>
   <circle class="region-fur" cx="386" cy="404" r="36"/>
   <circle class="region-fur" cx="638" cy="404" r="36"/>
-  <path class="region-detail" d="M427 181.7Q422.6 162.4 429.1 148.3Q436 138 445.6 144.6Q455.3 154.3 457.4 172.9Q458 184 448.5 186.7L439.5 189.3Q430 192 427 181.7Z"/>
-  <path class="region-detail" d="M597 181.7Q601.4 162.4 594.9 148.3Q588 138 578.4 144.6Q568.7 154.3 566.6 172.9Q566 184 575.5 186.7L584.5 189.3Q594 192 597 181.7Z"/>
-  <path class="region-fur" d="M453.8 382.8Q512 363.2 570.2 382.8Q584 388 589.4 402.2Q601.5 441.4 576 472Q546 500 512 500Q478 500 448 472Q422.5 441.4 434.6 402.2Q440 388 453.8 382.8Z"/>
-  <path class="region-accent" d="M475.9 403.2Q512 392.8 548.1 403.2Q562 408 566.3 422.6Q571.4 449.1 554 468Q534 488 512 488Q490 488 470 468Q452.6 449.1 457.7 422.6Q462 408 475.9 403.2Z"/>
-  <circle class="region-detail" cx="487" cy="432" r="7.5"/>
-  <circle class="region-detail" cx="537" cy="432" r="7.5"/>
-  <ellipse fill="#f2a0b3" opacity="0.55" cx="394" cy="404" rx="32" ry="18"/>
-  <ellipse fill="#f2a0b3" opacity="0.55" cx="630" cy="404" rx="32" ry="18"/>
+  <path class="region-detail" d="M430 192 q-12 -34 6 -54 q22 10 22 46 z"/>
+  <path class="region-detail" d="M594 192 q12 -34 -6 -54 q-22 10 -22 46 z"/>
+  <path class="region-fur" d="M440 388 q72 -30 144 0 q22 48 -8 84 q-30 28 -64 28 q-34 0 -64 -28 q-30 -36 -8 -84 z"/>
+  <path class="region-accent" d="M462 408 q50 -20 100 0 q14 36 -8 60 q-20 20 -42 20 q-22 0 -42 -20 q-22 -24 -8 -60 z"/>
+  <ellipse class="region-detail" cx="487" cy="432" rx="6" ry="9"/>
+  <ellipse class="region-detail" cx="537" cy="432" rx="6" ry="9"/>
 </svg>

@@ -1,17 +1,4 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-fur{fill:var(--region-fur,#e6c08f)}.region-accent{fill:var(--region-accent,#fff1dc)}.region-detail{fill:var(--region-detail,#c98f8f)}</style>
-  <!-- Canine body: a soft bean with a pale belly, short arms and mitten paws -->
-  <path class="region-fur" d="M414 548Q362 566 340 632Q328 676 350 694Q382 706 404 672Q424 634 432 590Z"/>
-  <path class="region-fur" d="M610 548Q662 566 684 632Q696 676 674 694Q642 706 620 672Q600 634 592 590Z"/>
-  <path class="region-fur" d="M420 760Q392 846 384 872Q380 912 440 912Q500 912 500 876L500 780Z"/>
-  <path class="region-fur" d="M604 760Q632 846 640 872Q644 912 584 912Q524 912 524 876L524 780Z"/>
-  <path class="region-fur" d="M512 480Q400 484 382 640Q368 800 420 846Q512 884 604 846Q656 800 642 640Q624 484 512 480Z"/>
-  <ellipse class="region-accent" cx="512" cy="704" rx="86" ry="118"/>
-  <path class="region-accent" d="M452 540Q512 520 572 540Q570 578 552 590Q546 574 534 578Q530 604 512 614Q494 604 490 578Q478 574 472 590Q454 578 452 540Z"/>
-  <circle class="region-detail" cx="420" cy="886" r="8"/>
-  <circle class="region-detail" cx="440" cy="880" r="8"/>
-  <circle class="region-detail" cx="460" cy="886" r="8"/>
-  <circle class="region-detail" cx="564" cy="886" r="8"/>
-  <circle class="region-detail" cx="584" cy="880" r="8"/>
-  <circle class="region-detail" cx="604" cy="886" r="8"/>
+  <style>.region-fur{fill:var(--region-fur,#b0b0b0)}</style>
+  <rect class="region-fur" x="312" y="380" width="400" height="500" rx="80"/>
 </svg>

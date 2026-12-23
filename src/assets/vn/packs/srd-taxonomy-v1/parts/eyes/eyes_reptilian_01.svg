@@ -1,18 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-iris{fill:var(--region-iris,#a3cc3f)}.region-pupil{fill:var(--region-pupil,#33303b)}.region-line{fill:none;stroke:var(--region-line,#5a4450);stroke-width:14;stroke-linecap:round;stroke-linejoin:round}</style>
-  <!-- Reptilian eyes -->
-  <path class="region-iris" d="M451.6 284A50 66 6 1 1 438.4 416A50 66 6 1 1 451.6 284Z"/>
-  <path class="region-pupil" d="M447 298.5Q460 350 447 401.5Q434 350 447 298.5Z"/>
-  <circle fill="#ffffff" cx="430" cy="321" r="15.5"/>
-  <circle fill="#ffffff" cx="463" cy="380.4" r="6.5"/>
-  <path fill="#fff3a0" d="M430 373Q430 383 440 383Q430 383 430 393Q430 383 420 383Q430 383 430 373Z"/>
-  <path class="region-line" d="M390 309.1Q437 286.6 500 317"/>
-  <path class="region-line" d="M390 309.1Q382 307.1 373 296.1"/>
-  <path class="region-iris" d="M572.4 284A50 66 -6 1 1 585.6 416A50 66 -6 1 1 572.4 284Z"/>
-  <path class="region-pupil" d="M577 298.5Q590 350 577 401.5Q564 350 577 298.5Z"/>
-  <circle fill="#ffffff" cx="564" cy="321" r="15.5"/>
-  <circle fill="#ffffff" cx="597" cy="380.4" r="6.5"/>
-  <path fill="#fff3a0" d="M564 373Q564 383 574 383Q564 383 564 393Q564 383 554 383Q564 383 564 373Z"/>
-  <path class="region-line" d="M634 309.1Q587 286.6 524 317"/>
-  <path class="region-line" d="M634 309.1Q642 307.1 651 296.1"/>
+  <style>.region-iris{fill:var(--region-iris,#a3cc3f)}.region-detail{fill:var(--region-detail,#33303b)}.region-line{fill:none;stroke:var(--region-line,#5a4450);stroke-width:14;stroke-linecap:round}</style>
+  <!-- Reptilian eyes: big lime irises, vertical slit lens pupils, half-lowered dangerous-but-cute lids -->
+  <ellipse class="region-iris" cx="446" cy="350" rx="52" ry="68"/>
+  <ellipse class="region-iris" cx="578" cy="350" rx="52" ry="68"/>
+  <path class="region-detail" d="M446 294Q459 350 446 406Q433 350 446 294Z"/>
+  <path class="region-detail" d="M578 294Q591 350 578 406Q565 350 578 294Z"/>
+  <circle fill="#ffffff" cx="428" cy="316" r="13"/>
+  <circle fill="#ffffff" cx="560" cy="316" r="13"/>
+  <circle fill="#ffffff" cx="462" cy="390" r="5"/>
+  <circle fill="#ffffff" cx="594" cy="390" r="5"/>
+  <path class="region-line" d="M394 312Q446 298 498 314"/>
+  <path class="region-line" d="M526 314Q578 298 630 312"/>
 </svg>

@@ -1,17 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-fur{fill:var(--region-fur,#75afab)}.region-accent{fill:var(--region-accent,#f2cb6f)}.region-detail{fill:var(--region-detail,#4c7370)}</style>
+  <style>.region-fur{fill:var(--region-fur,#4f8f8b)}.region-accent{fill:var(--region-accent,#e0b64e)}.region-detail{fill:var(--region-detail,#2f5a57)}</style>
   <!-- Dromaeosaur raptor head: sleek tapered snout, swept golden feather crest, keen cheek stripes, corner-teeth glint -->
-  <path class="region-accent" d="M423.6 217.4L442.4 142.6Q446 128 452.7 141.4L471.3 178.6Q478 192 481.6 177.4L498.4 110.6Q502 96 506 110.5L524 175.5Q528 190 534.1 176.3L553.9 131.7Q560 118 564.7 132.2L581.3 181.8Q586 196 595.3 184.2L606.7 169.8Q616 158 616.7 173L619.3 225Q620 240 606.5 231.8Q512.9 177.7 431.6 224.8Q420 232 423.6 217.4Z"/>
-  <path class="region-detail" d="M440.9 242.9Q512.6 199.2 600.1 246.7Q606 250 604.6 256.1L603.4 261.9Q602 268 595.8 265Q512.8 226.9 447 261.3Q442 264 440 257.9L438 252.1Q436 246 440.9 242.9Z"/>
+  <path class="region-accent" d="M420 232 L446 128 L478 192 L502 96 L528 190 L560 118 L586 196 L616 158 L620 240 Q512 170 420 232 Z"/>
+  <path class="region-detail" d="M436 246 Q512 196 606 250 L602 268 Q512 224 442 264 Z"/>
   <circle class="region-fur" cx="512" cy="330" r="200"/>
-  <path class="region-fur" d="M428.8 357.5Q512 344.5 595.2 357.5Q610 360 621.9 372.5Q646.6 401.6 640 428Q616 476 552 488Q532 492 512 492Q492 492 472 488Q408 476 384 428Q377.4 401.6 402.1 372.5Q414 360 428.8 357.5Z"/>
-  <path class="region-detail" d="M428.5 425.5Q512 452.5 595.5 425.5Q600 424 600 428.8L600 433.2Q600 438 595.5 439.5Q512 466.5 428.5 439.5Q424 438 424 433.2L424 428.8Q424 424 428.5 425.5Z"/>
-  <path class="region-accent" d="M449.9 445.2L454.2 453Q458 460 462.1 453.2L465.9 446.8Q470 440 462.1 439.3L454.2 438.7Q446 438 449.9 445.2Z"/>
-  <path class="region-accent" d="M558.1 446.8L561.9 453.2Q566 460 569.8 453L574.1 445.2Q578 438 569.8 438.7L561.9 439.3Q554 440 558.1 446.8Z"/>
+  <path class="region-fur" d="M414 360 Q512 342 610 360 Q648 396 640 428 Q616 476 552 488 Q532 492 512 492 Q492 492 472 488 Q408 476 384 428 Q376 396 414 360 Z"/>
+  <path class="region-detail" d="M424 424 Q512 454 600 424 L600 438 Q512 468 424 438 Z"/>
+  <path class="region-accent" d="M446 438 L458 460 L470 440 Z"/>
+  <path class="region-accent" d="M554 440 L566 460 L578 438 Z"/>
   <circle class="region-detail" cx="468" cy="380" r="8"/>
   <circle class="region-detail" cx="556" cy="380" r="8"/>
-  <path class="region-detail" d="M368.3 320.6Q397.2 333 419.3 353.5Q424 358 419.2 362.8L414.8 367.2Q410 372 404.8 367.3Q383.6 349.1 359.9 338.5Q354 336 356.7 329.9L359.3 324.1Q362 318 368.3 320.6Z"/>
-  <path class="region-detail" d="M655.7 320.6Q626.8 333 604.7 353.5Q600 358 604.8 362.8L609.2 367.2Q614 372 619.2 367.3Q640.4 349.1 664.1 338.5Q670 336 667.3 329.9L664.7 324.1Q662 318 655.7 320.6Z"/>
-  <ellipse fill="#f2a0b3" opacity="0.55" cx="374" cy="404" rx="32" ry="18"/>
-  <ellipse fill="#f2a0b3" opacity="0.55" cx="650" cy="404" rx="32" ry="18"/>
+  <path class="region-detail" d="M362 318 Q398 332 424 358 L410 372 Q384 348 354 336 Z"/>
+  <path class="region-detail" d="M662 318 Q626 332 600 358 L614 372 Q640 348 670 336 Z"/>
 </svg>

@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-fur{fill:var(--region-fur,#c0a072)}.region-accent{fill:var(--region-accent,#efc190)}.region-detail{fill:var(--region-detail,#77614c)}</style>
+  <style>.region-fur{fill:var(--region-fur,#a3814f)}.region-accent{fill:var(--region-accent,#d9a874)}.region-detail{fill:var(--region-detail,#5c4630)}</style>
   <!-- Triceratops head: broad scalloped neck frill with rimmed edge, twin brow horns, stubby nose horn, hooked beak -->
   <circle class="region-detail" cx="444" cy="98" r="16"/>
   <circle class="region-detail" cx="512" cy="90" r="16"/>
@@ -10,15 +10,13 @@
   <circle class="region-detail" cx="300" cy="172" r="16"/>
   <circle class="region-detail" cx="768" cy="244" r="16"/>
   <circle class="region-detail" cx="256" cy="244" r="16"/>
-  <path class="region-detail" d="M512 96Q640 96 724 168Q790 226 796 320Q797.7 372.5 759.7 403.5Q748 412 733 412L291 412Q276 412 264.3 403.5Q226.3 372.5 228 320Q234 226 300 168Q384 96 512 96Z"/>
-  <path class="region-accent" d="M512 128Q622 130 696 194Q754 248 760 322Q760 362.5 731.6 387.3Q720 396 705 396L319 396Q304 396 292.4 387.3Q264 362.5 264 322Q270 248 328 194Q402 130 512 128Z"/>
+  <path class="region-detail" d="M512 96 Q640 96 724 168 Q790 226 796 320 Q798 380 748 412 L276 412 Q226 380 228 320 Q234 226 300 168 Q384 96 512 96 Z"/>
+  <path class="region-accent" d="M512 128 Q622 130 696 194 Q754 248 760 322 Q760 370 720 396 L304 396 Q264 370 264 322 Q270 248 328 194 Q402 130 512 128 Z"/>
   <circle class="region-fur" cx="512" cy="330" r="200"/>
-  <path class="region-detail" d="M322.3 432.9L307.7 457.1Q300 470 314.9 468L345.1 464Q360 462 351.3 449.8L338.7 432.2Q330 420 322.3 432.9Z"/>
-  <path class="region-detail" d="M701.7 432.9L716.3 457.1Q724 470 709.1 468L678.9 464Q664 462 672.7 449.8L685.3 432.2Q694 420 701.7 432.9Z"/>
-  <path class="region-detail" d="M418.8 253.9Q402.2 203 418 152Q428 138 438 152Q458.9 202.6 467.7 250.1Q470 264 457.2 270.1Q447.6 273.1 437.7 271.8Q424 268 418.8 253.9Z"/>
-  <path class="region-detail" d="M605.2 253.9Q621.8 203 606 152Q596 138 586 152Q565.1 202.6 556.3 250.1Q554 264 566.8 270.1Q576.4 273.1 586.3 271.8Q600 268 605.2 253.9Z"/>
-  <path class="region-detail" d="M507.9 358.4L498 393.8Q494 408 506.2 413.4Q512 414.6 517.8 413.4Q530 408 526 393.8L516.1 358.4Q512 344 507.9 358.4Z"/>
-  <path class="region-detail" d="M476.4 424.5Q512 417.5 547.6 424.5Q562 428 559.1 441.1Q550.9 467.8 525.1 487.2Q512 496 498.9 487.2Q473.1 467.8 464.9 441.1Q462 428 476.4 424.5Z"/>
-  <ellipse fill="#f2a0b3" opacity="0.55" cx="374" cy="404" rx="32" ry="18"/>
-  <ellipse fill="#f2a0b3" opacity="0.55" cx="650" cy="404" rx="32" ry="18"/>
+  <path class="region-detail" d="M330 420 L300 470 L360 462 Z"/>
+  <path class="region-detail" d="M694 420 L724 470 L664 462 Z"/>
+  <path class="region-detail" d="M424 268 Q400 210 418 152 Q428 138 438 152 Q462 210 470 264 Q448 278 424 268 Z"/>
+  <path class="region-detail" d="M600 268 Q624 210 606 152 Q596 138 586 152 Q562 210 554 264 Q576 278 600 268 Z"/>
+  <path class="region-detail" d="M512 344 L494 408 Q512 420 530 408 Z"/>
+  <path class="region-detail" d="M462 428 Q512 414 562 428 Q556 470 512 496 Q468 470 462 428 Z"/>
 </svg>

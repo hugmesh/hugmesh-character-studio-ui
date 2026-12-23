@@ -1,16 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-accent{fill:var(--region-accent,#f3d7a1)}.region-detail{fill:var(--region-detail,#cbad78)}</style>
+  <style>.region-accent{fill:var(--region-accent,#e8c98f)}.region-detail{fill:var(--region-detail,#c9a86e)}</style>
   <!-- Belly-scute marking: stacked pale plates down the torso midline with darker seam shadows -->
-  <path class="region-accent" d="M444.3 538.3L579.7 538.3C589 538.3 597.6 544.5 598.8 552.2C599.6 559.9 592.1 566.1 582.4 566.1L441.6 566.1C431.9 566.1 424.4 559.9 425.2 552.2C426.4 544.5 435 538.3 444.3 538.3Z"/>
-  <path class="region-detail" d="M437.4 562.6L586.6 562.6C589 562.6 591.1 564.2 591.1 566.1C591.2 568 589.2 569.6 586.8 569.6L437.2 569.6C434.8 569.6 432.8 568 432.9 566.1C432.9 564.2 435 562.6 437.4 562.6Z"/>
-  <path class="region-accent" d="M432.8 574.8L591.2 574.8C600.9 574.8 608.8 581.1 608.8 588.7C608.8 596.4 600.9 602.7 591.2 602.7L432.8 602.7C423.1 602.7 415.2 596.4 415.2 588.7C415.2 581.1 423.1 574.8 432.8 574.8Z"/>
-  <path class="region-detail" d="M428.4 599.2L595.6 599.2C598 599.2 600 600.7 600 602.7C600 604.6 598 606.1 595.6 606.1L428.4 606.1C426 606.1 424 604.6 424 602.7C424 600.7 426 599.2 428.4 599.2Z"/>
-  <path class="region-accent" d="M428.4 611.4L595.6 611.4C605.3 611.4 613.2 617.6 613.2 625.3C613.2 633 605.3 639.2 595.6 639.2L428.4 639.2C418.7 639.2 410.8 633 410.8 625.3C410.8 617.6 418.7 611.4 428.4 611.4Z"/>
-  <path class="region-detail" d="M424 635.7L600 635.7C602.4 635.7 604.4 637.3 604.4 639.2C604.4 641.1 602.4 642.7 600 642.7L424 642.7C421.6 642.7 419.6 641.1 419.6 639.2C419.6 637.3 421.6 635.7 424 635.7Z"/>
-  <path class="region-accent" d="M432.8 647.9L591.2 647.9C600.9 647.9 608.8 654.1 608.8 661.8C608.8 669.5 600.9 675.7 591.2 675.7L432.8 675.7C423.1 675.7 415.2 669.5 415.2 661.8C415.2 654.1 423.1 647.9 432.8 647.9Z"/>
-  <path class="region-detail" d="M428.4 672.3L595.6 672.3C598 672.3 600 673.8 600 675.7C600 677.7 598 679.2 595.6 679.2L428.4 679.2C426 679.2 424 677.7 424 675.7C424 673.8 426 672.3 428.4 672.3Z"/>
-  <path class="region-accent" d="M441.6 684.4L582.4 684.4C592.1 684.4 600 690.7 600 698.4C600 706 592.1 712.3 582.4 712.3L441.6 712.3C431.9 712.3 424 706 424 698.4C424 690.7 431.9 684.4 441.6 684.4Z"/>
-  <path class="region-detail" d="M437.2 708.8L586.8 708.8C589.2 708.8 591.2 710.4 591.2 712.3C591.2 714.2 589.2 715.8 586.8 715.8L437.2 715.8C434.8 715.8 432.8 714.2 432.8 712.3C432.8 710.4 434.8 708.8 437.2 708.8Z"/>
-  <path class="region-accent" d="M453.7 721L570.3 721C579.4 721 586.8 726.8 586.8 734C586.8 741.2 579.4 747.1 570.3 747.1L453.7 747.1C444.6 747.1 437.2 741.2 437.2 734C437.2 726.8 444.6 721 453.7 721Z"/>
-  <path class="region-detail" d="M450.4 743.6L573.6 743.6C576 743.6 578 745.2 578 747.1C578 749 576 750.6 573.6 750.6L450.4 750.6C448 750.6 446 749 446 747.1C446 745.2 448 743.6 450.4 743.6Z"/>
+  <rect class="region-accent" x="432" y="544" width="160" height="32" rx="16"/>
+  <rect class="region-detail" x="440" y="572" width="144" height="8" rx="4"/>
+  <rect class="region-accent" x="424" y="586" width="176" height="32" rx="16"/>
+  <rect class="region-detail" x="432" y="614" width="160" height="8" rx="4"/>
+  <rect class="region-accent" x="420" y="628" width="184" height="32" rx="16"/>
+  <rect class="region-detail" x="428" y="656" width="168" height="8" rx="4"/>
+  <rect class="region-accent" x="424" y="670" width="176" height="32" rx="16"/>
+  <rect class="region-detail" x="432" y="698" width="160" height="8" rx="4"/>
+  <rect class="region-accent" x="432" y="712" width="160" height="32" rx="16"/>
+  <rect class="region-detail" x="440" y="740" width="144" height="8" rx="4"/>
+  <rect class="region-accent" x="444" y="754" width="136" height="30" rx="15"/>
+  <rect class="region-detail" x="452" y="780" width="120" height="8" rx="4"/>
 </svg>

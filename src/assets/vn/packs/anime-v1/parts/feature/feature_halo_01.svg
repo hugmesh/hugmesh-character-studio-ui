@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-accent{fill:var(--region-accent,#ffdf7e)}.region-detail{fill:var(--region-detail,#fef3c8)}</style>
+  <style>.region-accent{fill:var(--region-accent,#ffd76b)}.region-detail{fill:var(--region-detail,#fff3c4)}</style>
   <!-- Halo: golden ring floating above the head with two sparkles -->
-  <path class="region-accent" fill-rule="evenodd" d="M396 80C396 98.8 447.9 114 512 114C576.1 114 628 98.8 628 80C628 61.2 576.1 46 512 46C447.9 46 396 61.2 396 80ZM422 80C422 89.9 462.3 98 512 98C561.7 98 602 89.9 602 80C602 70.1 561.7 62 512 62C462.3 62 422 70.1 422 80Z"/>
-  <path class="region-detail" d="M654 23.4L656 28.6Q658 34 663.4 36L668.6 38Q674 40 668.6 42L663.4 44Q658 46 656 51.4L654 56.6Q652 62 650 56.6L648 51.4Q646 46 640.6 44L635.4 42Q630 40 635.4 38L640.6 36Q646 34 648 28.6L650 23.4Q652 18 654 23.4Z"/>
-  <path class="region-detail" d="M387.4 103.7L388.6 107.3Q390 111 393.7 112.4L397.3 113.6Q401 115 397.3 116.4L393.7 117.6Q390 119 388.6 122.7L387.4 126.3Q386 130 384.6 126.3L383.4 122.7Q382 119 378.3 117.6L374.7 116.4Q371 115 374.7 113.6L378.3 112.4Q382 111 383.4 107.3L384.6 103.7Q386 100 387.4 103.7Z"/>
+  <path class="region-accent" fill-rule="evenodd" d="M396 80 a116 34 0 1 0 232 0 a116 34 0 1 0 -232 0 Z M422 80 a90 18 0 1 0 180 0 a90 18 0 1 0 -180 0 Z"/>
+  <polygon class="region-detail" points="652,18 658,34 674,40 658,46 652,62 646,46 630,40 646,34"/>
+  <polygon class="region-detail" points="386,100 390,111 401,115 390,119 386,130 382,119 371,115 382,111"/>
 </svg>

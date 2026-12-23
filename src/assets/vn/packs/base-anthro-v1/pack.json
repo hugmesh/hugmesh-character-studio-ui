@@ -18,9 +18,7 @@
           "category": "base",
           "headArchetype": "canid",
           "tintRegions": [
-            { "region": "fur", "svgClass": "region-fur", "defaultPalette": "#e6c08f" },
-            { "region": "accent", "svgClass": "region-accent", "defaultPalette": "#fff1dc" },
-            { "region": "detail", "svgClass": "region-detail", "defaultPalette": "#c98f8f" }
+            { "region": "fur", "svgClass": "region-fur", "defaultPalette": "#C9A06A" }
           ],
           "anchorOverride": null,
           "offset": { "x": 0, "y": 0 }
@@ -40,9 +38,7 @@
           "category": "head",
           "headArchetype": "canid",
           "tintRegions": [
-            { "region": "fur", "svgClass": "region-fur", "defaultPalette": "#e6c08f" },
-            { "region": "accent", "svgClass": "region-accent", "defaultPalette": "#fff1dc" },
-            { "region": "detail", "svgClass": "region-detail", "defaultPalette": "#4a3a44" }
+            { "region": "fur", "svgClass": "region-fur", "defaultPalette": "#C9A06A" }
           ],
           "anchorOverride": null,
           "offset": { "x": 0, "y": 0 }
@@ -63,7 +59,7 @@
           "compatibleHeads": ["*"],
           "tags": ["expression", "neutral"],
           "tintRegions": [
-            { "region": "line", "svgClass": "region-line", "defaultPalette": "#5a4450" }
+            { "region": "line", "svgClass": "region-line", "defaultPalette": "#4A3526" }
           ],
           "anchorOverride": null,
           "offset": { "x": 0, "y": 0 }
@@ -76,7 +72,7 @@
           "compatibleHeads": ["*"],
           "tags": ["expression", "happy"],
           "tintRegions": [
-            { "region": "line", "svgClass": "region-line", "defaultPalette": "#5a4450" }
+            { "region": "line", "svgClass": "region-line", "defaultPalette": "#4A3526" }
           ],
           "anchorOverride": null,
           "offset": { "x": 0, "y": 0 }
@@ -89,7 +85,7 @@
           "compatibleHeads": ["*"],
           "tags": ["expression", "sad"],
           "tintRegions": [
-            { "region": "line", "svgClass": "region-line", "defaultPalette": "#5a4450" }
+            { "region": "line", "svgClass": "region-line", "defaultPalette": "#4A3526" }
           ],
           "anchorOverride": null,
           "offset": { "x": 0, "y": 0 }
@@ -102,7 +98,7 @@
           "compatibleHeads": ["*"],
           "tags": ["expression", "angry"],
           "tintRegions": [
-            { "region": "line", "svgClass": "region-line", "defaultPalette": "#5a4450" }
+            { "region": "line", "svgClass": "region-line", "defaultPalette": "#4A3526" }
           ],
           "anchorOverride": null,
           "offset": { "x": 0, "y": 0 }
@@ -115,7 +111,7 @@
           "compatibleHeads": ["*"],
           "tags": ["expression", "surprised"],
           "tintRegions": [
-            { "region": "line", "svgClass": "region-line", "defaultPalette": "#5a4450" }
+            { "region": "line", "svgClass": "region-line", "defaultPalette": "#4A3526" }
           ],
           "anchorOverride": null,
           "offset": { "x": 0, "y": 0 }
@@ -128,7 +124,7 @@
           "compatibleHeads": ["*"],
           "tags": ["expression", "quirk"],
           "tintRegions": [
-            { "region": "line", "svgClass": "region-line", "defaultPalette": "#5a4450" }
+            { "region": "line", "svgClass": "region-line", "defaultPalette": "#4A3526" }
           ],
           "anchorOverride": null,
           "offset": { "x": 0, "y": 0 }
@@ -149,9 +145,7 @@
           "compatibleHeads": ["canid", "felid", "ursine_musteline", "humanoid"],
           "tags": ["expression", "neutral"],
           "tintRegions": [
-            { "region": "iris", "svgClass": "region-iris", "defaultPalette": "#4f7fd0" },
-            { "region": "pupil", "svgClass": "region-pupil", "defaultPalette": "#2c2440" },
-            { "region": "line", "svgClass": "region-line", "defaultPalette": "#5a4450" }
+            { "region": "iris", "svgClass": "region-iris", "defaultPalette": "#3A78C2" }
           ],
           "anchorOverride": null,
           "offset": { "x": 0, "y": 0 }
@@ -164,7 +158,7 @@
           "compatibleHeads": ["canid", "felid", "ursine_musteline", "humanoid"],
           "tags": ["expression", "happy"],
           "tintRegions": [
-            { "region": "line", "svgClass": "region-line", "defaultPalette": "#5a4450" }
+            { "region": "iris", "svgClass": "region-iris", "defaultPalette": "#3A78C2" }
           ],
           "anchorOverride": null,
           "offset": { "x": 0, "y": 0 }
@@ -177,9 +171,7 @@
           "compatibleHeads": ["canid", "felid", "ursine_musteline", "humanoid"],
           "tags": ["expression", "sad"],
           "tintRegions": [
-            { "region": "iris", "svgClass": "region-iris", "defaultPalette": "#4f7fd0" },
-            { "region": "pupil", "svgClass": "region-pupil", "defaultPalette": "#2c2440" },
-            { "region": "line", "svgClass": "region-line", "defaultPalette": "#5a4450" }
+            { "region": "iris", "svgClass": "region-iris", "defaultPalette": "#3A78C2" }
           ],
           "anchorOverride": null,
           "offset": { "x": 0, "y": 0 }
@@ -192,9 +184,7 @@
           "compatibleHeads": ["canid", "felid", "ursine_musteline", "humanoid"],
           "tags": ["expression", "angry"],
           "tintRegions": [
-            { "region": "iris", "svgClass": "region-iris", "defaultPalette": "#4f7fd0" },
-            { "region": "pupil", "svgClass": "region-pupil", "defaultPalette": "#2c2440" },
-            { "region": "line", "svgClass": "region-line", "defaultPalette": "#5a4450" }
+            { "region": "iris", "svgClass": "region-iris", "defaultPalette": "#3A78C2" }
           ],
           "anchorOverride": null,
           "offset": { "x": 0, "y": 0 }
@@ -207,8 +197,7 @@
           "compatibleHeads": ["*"],
           "tags": ["expression", "surprised"],
           "tintRegions": [
-            { "region": "iris", "svgClass": "region-iris", "defaultPalette": "#4f7fd0" },
-            { "region": "pupil", "svgClass": "region-pupil", "defaultPalette": "#2c2440" }
+            { "region": "iris", "svgClass": "region-iris", "defaultPalette": "#3A78C2" }
           ],
           "anchorOverride": null,
           "offset": { "x": 0, "y": 0 }
@@ -221,9 +210,7 @@
           "compatibleHeads": ["*"],
           "tags": ["expression", "embarrassed"],
           "tintRegions": [
-            { "region": "iris", "svgClass": "region-iris", "defaultPalette": "#4f7fd0" },
-            { "region": "pupil", "svgClass": "region-pupil", "defaultPalette": "#2c2440" },
-            { "region": "line", "svgClass": "region-line", "defaultPalette": "#5a4450" }
+            { "region": "iris", "svgClass": "region-iris", "defaultPalette": "#3A78C2" }
           ],
           "anchorOverride": null,
           "offset": { "x": 0, "y": 0 }
@@ -236,9 +223,7 @@
           "compatibleHeads": ["*"],
           "tags": ["expression", "thinking"],
           "tintRegions": [
-            { "region": "iris", "svgClass": "region-iris", "defaultPalette": "#4f7fd0" },
-            { "region": "pupil", "svgClass": "region-pupil", "defaultPalette": "#2c2440" },
-            { "region": "line", "svgClass": "region-line", "defaultPalette": "#5a4450" }
+            { "region": "iris", "svgClass": "region-iris", "defaultPalette": "#3A78C2" }
           ],
           "anchorOverride": null,
           "offset": { "x": 0, "y": 0 }
@@ -251,9 +236,8 @@
           "compatibleHeads": ["*"],
           "tags": ["expression", "wink"],
           "tintRegions": [
-            { "region": "iris", "svgClass": "region-iris", "defaultPalette": "#4f7fd0" },
-            { "region": "pupil", "svgClass": "region-pupil", "defaultPalette": "#2c2440" },
-            { "region": "line", "svgClass": "region-line", "defaultPalette": "#5a4450" }
+            { "region": "iris", "svgClass": "region-iris", "defaultPalette": "#3A78C2" },
+            { "region": "line", "svgClass": "region-line", "defaultPalette": "#4A3526" }
           ],
           "anchorOverride": null,
           "offset": { "x": 0, "y": 0 }
@@ -266,9 +250,8 @@
           "compatibleHeads": ["*"],
           "tags": ["expression", "sleepy"],
           "tintRegions": [
-            { "region": "iris", "svgClass": "region-iris", "defaultPalette": "#4f7fd0" },
-            { "region": "pupil", "svgClass": "region-pupil", "defaultPalette": "#2c2440" },
-            { "region": "line", "svgClass": "region-line", "defaultPalette": "#5a4450" }
+            { "region": "iris", "svgClass": "region-iris", "defaultPalette": "#3A78C2" },
+            { "region": "line", "svgClass": "region-line", "defaultPalette": "#4A3526" }
           ],
           "anchorOverride": null,
           "offset": { "x": 0, "y": 0 }
@@ -281,9 +264,8 @@
           "compatibleHeads": ["*"],
           "tags": ["expression", "smug"],
           "tintRegions": [
-            { "region": "iris", "svgClass": "region-iris", "defaultPalette": "#4f7fd0" },
-            { "region": "pupil", "svgClass": "region-pupil", "defaultPalette": "#2c2440" },
-            { "region": "line", "svgClass": "region-line", "defaultPalette": "#5a4450" }
+            { "region": "iris", "svgClass": "region-iris", "defaultPalette": "#3A78C2" },
+            { "region": "line", "svgClass": "region-line", "defaultPalette": "#4A3526" }
           ],
           "anchorOverride": null,
           "offset": { "x": 0, "y": 0 }
@@ -304,7 +286,7 @@
           "compatibleHeads": ["*"],
           "tags": ["expression", "neutral"],
           "tintRegions": [
-            { "region": "line", "svgClass": "region-line", "defaultPalette": "#5a4450" }
+            { "region": "line", "svgClass": "region-line", "defaultPalette": "#4A3526" }
           ],
           "anchorOverride": null,
           "offset": { "x": 0, "y": 0 }
@@ -317,8 +299,7 @@
           "compatibleHeads": ["*"],
           "tags": ["expression", "happy"],
           "tintRegions": [
-            { "region": "accent", "svgClass": "region-accent", "defaultPalette": "#f08a9c" },
-            { "region": "line", "svgClass": "region-line", "defaultPalette": "#5a4450" }
+            { "region": "line", "svgClass": "region-line", "defaultPalette": "#4A3526" }
           ],
           "anchorOverride": null,
           "offset": { "x": 0, "y": 0 }
@@ -331,7 +312,7 @@
           "compatibleHeads": ["*"],
           "tags": ["expression", "sad"],
           "tintRegions": [
-            { "region": "line", "svgClass": "region-line", "defaultPalette": "#5a4450" }
+            { "region": "line", "svgClass": "region-line", "defaultPalette": "#4A3526" }
           ],
           "anchorOverride": null,
           "offset": { "x": 0, "y": 0 }
@@ -344,7 +325,7 @@
           "compatibleHeads": ["*"],
           "tags": ["expression", "angry"],
           "tintRegions": [
-            { "region": "line", "svgClass": "region-line", "defaultPalette": "#5a4450" }
+            { "region": "line", "svgClass": "region-line", "defaultPalette": "#4A3526" }
           ],
           "anchorOverride": null,
           "offset": { "x": 0, "y": 0 }
@@ -357,8 +338,7 @@
           "compatibleHeads": ["*"],
           "tags": ["expression", "surprised"],
           "tintRegions": [
-            { "region": "accent", "svgClass": "region-accent", "defaultPalette": "#f08a9c" },
-            { "region": "line", "svgClass": "region-line", "defaultPalette": "#5a4450" }
+            { "region": "line", "svgClass": "region-line", "defaultPalette": "#4A3526" }
           ],
           "anchorOverride": null,
           "offset": { "x": 0, "y": 0 }
@@ -371,7 +351,7 @@
           "compatibleHeads": ["*"],
           "tags": ["expression", "embarrassed"],
           "tintRegions": [
-            { "region": "line", "svgClass": "region-line", "defaultPalette": "#5a4450" }
+            { "region": "line", "svgClass": "region-line", "defaultPalette": "#4A3526" }
           ],
           "anchorOverride": null,
           "offset": { "x": 0, "y": 0 }
@@ -384,7 +364,7 @@
           "compatibleHeads": ["*"],
           "tags": ["expression", "smug"],
           "tintRegions": [
-            { "region": "line", "svgClass": "region-line", "defaultPalette": "#5a4450" }
+            { "region": "line", "svgClass": "region-line", "defaultPalette": "#4A3526" }
           ],
           "anchorOverride": null,
           "offset": { "x": 0, "y": 0 }
@@ -397,7 +377,7 @@
           "compatibleHeads": ["*"],
           "tags": ["expression", "thinking"],
           "tintRegions": [
-            { "region": "line", "svgClass": "region-line", "defaultPalette": "#5a4450" }
+            { "region": "line", "svgClass": "region-line", "defaultPalette": "#4A3526" }
           ],
           "anchorOverride": null,
           "offset": { "x": 0, "y": 0 }

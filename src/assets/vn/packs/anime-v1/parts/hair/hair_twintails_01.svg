@@ -1,17 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-hair{fill:var(--region-hair,#d27898)}.region-accent{fill:var(--region-accent,#f8b3cb)}.region-detail{fill:var(--region-detail,#efd25c)}</style>
+  <style>.region-hair{fill:var(--region-hair,#c9698c)}.region-accent{fill:var(--region-accent,#e39ab4)}.region-detail{fill:var(--region-detail,#f2d24b)}</style>
   <!-- Twintails: crown dome with pointed bangs, two long side tails tied high with bead pairs, sheen streaks in each tail. -->
-  <path class="region-hair" d="M307.7 363.4Q306.6 107.5 512 92Q717.4 107.5 716.3 363.4Q716 380 714.4 367.5Q693.5 236.8 512 212Q330.5 236.8 309.6 367.5Q308 380 307.7 363.4Z"/>
-  <path class="region-hair" d="M362.9 244.5Q370.7 263.7 383.8 278.1Q394 288 397.9 273.1Q405.4 240.3 403.4 208.4Q402 194 389.2 200.9Q377.5 208.3 367.7 218.5Q358 230 362.9 244.5Z"/>
-  <path class="region-hair" d="M404.8 215.2Q420.8 253.1 439.7 272.5Q448 280 452.2 266.4Q461.3 233 459.3 195.6Q458 180 443.3 181.7Q426.7 184.5 411.3 191.3Q398 198 404.8 215.2Z"/>
-  <path class="region-hair" d="M459 197.9Q480.4 245 504.2 276.2Q512 286 519.2 274.9Q539.3 241.3 546.1 194.4Q548 178 533.3 174.6Q498.5 168 465.7 177.4Q452 182 459 197.9Z"/>
-  <path class="region-hair" d="M549.1 196.4Q562.2 237.6 576.5 268.4Q582 280 590.4 271.8Q608.7 251.6 622.2 215Q628 198 613.8 191.9Q586 181.1 558.2 180Q544 180 549.1 196.4Z"/>
-  <path class="region-hair" d="M626.7 216.7Q635 249.8 633.4 275.7Q632 288 642.5 277.1Q654.9 262.6 661.6 245.7Q666 232 657.1 220.1Q647.7 209.8 635.4 204.3Q622 200 626.7 216.7Z"/>
-  <path class="region-hair" d="M340 240Q244 280 226 420Q212.8 557.7 254.7 659.8Q260 672 271.1 666.6Q303.1 647.3 310 594Q280 500 294 402Q308.7 308.3 353.8 265.2Q362 258 355.9 245.1Q349.2 236 340 240Z"/>
-  <path class="region-hair" d="M684 240Q780 280 798 420Q811.2 557.7 769.3 659.8Q764 672 752.9 666.6Q720.9 647.3 714 594Q744 500 730 402Q715.3 308.3 670.2 265.2Q662 258 668.1 245.1Q674.8 236 684 240Z"/>
-  <path class="region-accent" d="M268 340Q247.4 442.8 256.6 550.8Q258 566 260.2 550.7Q274.7 448.8 284 352Q278 326 268 340Z"/>
-  <path class="region-accent" d="M756 340Q776.6 442.8 767.4 550.8Q766 566 763.8 550.7Q749.3 448.8 740 352Q746 326 756 340Z"/>
-  <path class="region-accent" d="M402.6 134.5Q493.5 104.9 591.1 126.4Q606 130 591.5 125Q497.4 94.9 406.6 120.7Q402 122 400.6 126.8L399.4 131.2Q398 136 402.6 134.5Z"/>
+  <path class="region-hair" d="M308 380 Q300 108 512 92 Q724 108 716 380 Q702 238 512 212 Q322 238 308 380 Z"/>
+  <path class="region-hair" d="M358 230 Q368 266 394 288 Q408 240 402 194 Q376 206 358 230 Z"/>
+  <path class="region-hair" d="M398 198 Q420 258 448 280 Q464 234 458 180 Q426 182 398 198 Z"/>
+  <path class="region-hair" d="M452 182 Q480 248 512 286 Q542 244 548 178 Q498 164 452 182 Z"/>
+  <path class="region-hair" d="M544 180 Q562 240 582 280 Q610 256 628 198 Q586 178 544 180 Z"/>
+  <path class="region-hair" d="M622 200 Q638 252 632 288 Q658 264 666 232 Q650 206 622 200 Z"/>
+  <path class="region-hair" d="M340 240 Q244 280 226 420 Q212 566 260 672 Q302 656 310 594 Q280 500 294 402 Q310 300 362 258 Q354 234 340 240 Z"/>
+  <path class="region-hair" d="M684 240 Q780 280 798 420 Q812 566 764 672 Q722 656 714 594 Q744 500 730 402 Q714 300 662 258 Q670 234 684 240 Z"/>
+  <path class="region-accent" d="M268 340 Q246 450 258 566 Q274 456 284 352 Q278 326 268 340 Z"/>
+  <path class="region-accent" d="M756 340 Q778 450 766 566 Q750 456 740 352 Q746 326 756 340 Z"/>
+  <path class="region-accent" d="M398 136 Q498 102 606 130 Q502 92 402 122 Z"/>
   <circle class="region-detail" cx="330" cy="240" r="16"/>
   <circle class="region-detail" cx="356" cy="218" r="16"/>
   <circle class="region-detail" cx="694" cy="240" r="16"/>

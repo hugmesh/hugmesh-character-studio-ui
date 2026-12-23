@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-accent{fill:var(--region-accent,#ecdfc0)}.region-detail{fill:var(--region-detail,#5b4e53)}</style>
+  <style>.region-accent{fill:var(--region-accent,#e4d6b4)}.region-detail{fill:var(--region-detail,#453729)}</style>
   <!-- Bull horns: wide cream horns thrusting out from the temples then hooking upward, with dark tips and base bands -->
-  <path class="region-accent" d="M349.9 194.5Q271.7 171.7 222.7 178.2Q212 180 202 170.6Q179.5 147 171 111.4Q168 96 178.2 110Q204.3 146.3 223.2 175.3Q230 186 242.3 190.7Q296.8 212.3 358 252.6Q372 262 366.9 247Q362.2 229 364.7 212.9Q368 200 349.9 194.5Z"/>
-  <path class="region-accent" d="M674.1 194.5Q752.3 171.7 801.3 178.2Q812 180 822 170.6Q844.5 147 853 111.4Q856 96 845.8 110Q819.7 146.3 800.8 175.3Q794 186 781.7 190.7Q727.2 212.3 666 252.6Q652 262 657.1 247Q661.8 229 659.3 212.9Q656 200 674.1 194.5Z"/>
-  <path class="region-detail" d="M177.5 109Q197.1 136.6 212.4 162Q216 168 209.2 171.4L202.8 174.6Q196 178 193.2 171.3Q181.7 142.8 172.3 111Q168 96 177.5 109Z"/>
-  <path class="region-detail" d="M846.5 109Q826.9 136.6 811.6 162Q808 168 814.8 171.4L821.2 174.6Q828 178 830.8 171.3Q842.3 142.8 851.7 111Q856 96 846.5 109Z"/>
-  <path class="region-detail" d="M344.5 198L337.2 196Q330 194 329.3 201.5L328.7 208.5Q328 216 334.8 219.1L342.5 222.6Q350 226 350.6 217.8L351.4 207.7Q352 200 344.5 198Z"/>
-  <path class="region-detail" d="M679.5 198L686.8 196Q694 194 694.7 201.5L695.3 208.5Q696 216 689.2 219.1L681.5 222.6Q674 226 673.4 217.8L672.6 207.7Q672 200 679.5 198Z"/>
-  <path class="region-detail" d="M307.2 188.6L300.7 187.3Q294 186 293.3 192.8L292.7 199.2Q292 206 298.5 208L305.2 210Q312 212 312.6 204.9L313.4 196.9Q314 190 307.2 188.6Z"/>
-  <path class="region-detail" d="M716.8 188.6L723.3 187.3Q730 186 730.7 192.8L731.3 199.2Q732 206 725.5 208L718.8 210Q712 212 711.4 204.9L710.6 196.9Q710 190 716.8 188.6Z"/>
+  <path class="region-accent" d="M368 200 Q268 168 212 180 Q176 150 168 96 Q206 148 230 186 Q296 210 372 262 Q358 228 368 200 Z"/>
+  <path class="region-accent" d="M656 200 Q756 168 812 180 Q848 150 856 96 Q818 148 794 186 Q728 210 652 262 Q666 228 656 200 Z"/>
+  <path class="region-detail" d="M168 96 Q196 134 216 168 L196 178 Q180 140 168 96 Z"/>
+  <path class="region-detail" d="M856 96 Q828 134 808 168 L828 178 Q844 140 856 96 Z"/>
+  <path class="region-detail" d="M352 200 L330 194 L328 216 L350 226 Z"/>
+  <path class="region-detail" d="M672 200 L694 194 L696 216 L674 226 Z"/>
+  <path class="region-detail" d="M314 190 L294 186 L292 206 L312 212 Z"/>
+  <path class="region-detail" d="M710 190 L730 186 L732 206 L712 212 Z"/>
 </svg>

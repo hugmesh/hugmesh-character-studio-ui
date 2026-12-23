@@ -48,12 +48,12 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#a6a9b4"
+              "defaultPalette": "#8b8e99"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#4c455a"
+              "defaultPalette": "#33303b"
             }
           ],
           "anchorOverride": null,
@@ -83,12 +83,12 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#90c771"
+              "defaultPalette": "#79b356"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#bae2d3"
+              "defaultPalette": "#a8d4c4"
             },
             {
               "region": "line",
@@ -120,17 +120,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#8ea2b4"
+              "defaultPalette": "#6b7f92"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#e9eef2"
+              "defaultPalette": "#e8eef2"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#4d4f63"
+              "defaultPalette": "#2f3a45"
             }
           ],
           "anchorOverride": null,
@@ -159,17 +159,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#8ea2b4"
+              "defaultPalette": "#6b7f92"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#e9eef2"
+              "defaultPalette": "#e8eef2"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#4d4f63"
+              "defaultPalette": "#2f3a45"
             }
           ],
           "anchorOverride": null,
@@ -198,12 +198,12 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#caa179"
+              "defaultPalette": "#b0855a"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#f0dec1"
+              "defaultPalette": "#e8d5b5"
             }
           ],
           "anchorOverride": null,
@@ -231,17 +231,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#caa179"
+              "defaultPalette": "#b0855a"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#f0dec1"
+              "defaultPalette": "#e8d5b5"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#ce9952"
+              "defaultPalette": "#c98f3f"
             }
           ],
           "anchorOverride": null,
@@ -273,12 +273,12 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#ea8d53"
+              "defaultPalette": "#cf6c28"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#f6eddb"
+              "defaultPalette": "#f6ecd9"
             }
           ],
           "anchorOverride": null,
@@ -309,7 +309,7 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#8995a6"
+              "defaultPalette": "#5f6b7d"
             },
             {
               "region": "accent",
@@ -341,12 +341,12 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#c69c71"
+              "defaultPalette": "#a97d4e"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#f4edda"
+              "defaultPalette": "#f4ecd8"
             }
           ],
           "anchorOverride": null,
@@ -374,17 +374,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#c09068"
+              "defaultPalette": "#9c6a3f"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#6c595a"
+              "defaultPalette": "#58402a"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#483c43"
+              "defaultPalette": "#33261c"
             }
           ],
           "anchorOverride": null,
@@ -414,17 +414,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#96b979"
+              "defaultPalette": "#7ba05b"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#f1e1b2"
+              "defaultPalette": "#ead9a6"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#5f7854"
+              "defaultPalette": "#46603a"
             }
           ],
           "anchorOverride": null,
@@ -454,17 +454,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#ca8c66"
+              "defaultPalette": "#a6663d"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#efd19f"
+              "defaultPalette": "#e0c08a"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#856043"
+              "defaultPalette": "#6b4526"
             }
           ],
           "anchorOverride": null,
@@ -492,17 +492,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#d36e6d"
+              "defaultPalette": "#a63d40"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#f3d7a1"
+              "defaultPalette": "#e8c98f"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#7d4a4b"
+              "defaultPalette": "#5e2a2d"
             }
           ],
           "anchorOverride": null,
@@ -530,17 +530,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#89c478"
+              "defaultPalette": "#6fae5c"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#d9e99e"
+              "defaultPalette": "#cfe08e"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#58824e"
+              "defaultPalette": "#3f6b34"
             }
           ],
           "anchorOverride": null,
@@ -567,12 +567,12 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#a8afba"
+              "defaultPalette": "#8f97a3"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#878f9a"
+              "defaultPalette": "#4d5560"
             }
           ],
           "anchorOverride": null,
@@ -600,12 +600,12 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#daae70"
+              "defaultPalette": "#c99a56"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#bf8f67"
+              "defaultPalette": "#8a5a2e"
             }
           ],
           "anchorOverride": null,
@@ -633,12 +633,12 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#d3ae83"
+              "defaultPalette": "#c19a6b"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#483c45"
+              "defaultPalette": "#33261f"
             }
           ],
           "anchorOverride": null,
@@ -667,17 +667,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#b28e79"
+              "defaultPalette": "#8a6550"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#f0dfc3"
+              "defaultPalette": "#e8d6b8"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#846458"
+              "defaultPalette": "#6b4a3e"
             }
           ],
           "anchorOverride": null,
@@ -705,12 +705,12 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#d3bda7"
+              "defaultPalette": "#c9b29a"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#f3e8db"
+              "defaultPalette": "#f0e4d6"
             }
           ],
           "anchorOverride": null,
@@ -738,17 +738,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#ada098"
+              "defaultPalette": "#8d8078"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#d397a2"
+              "defaultPalette": "#cf8f9b"
             },
             {
               "region": "line",
               "svgClass": "region-line",
-              "defaultPalette": "#54404c"
+              "defaultPalette": "#4a3526"
             }
           ],
           "anchorOverride": null,
@@ -777,12 +777,12 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#d58d64"
+              "defaultPalette": "#b56a3c"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#f2e1c7"
+              "defaultPalette": "#ecd9bd"
             }
           ],
           "anchorOverride": null,
@@ -810,17 +810,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#a9a6af"
+              "defaultPalette": "#8d8a93"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#eeeae0"
+              "defaultPalette": "#ece7dc"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#4b4355"
+              "defaultPalette": "#322e35"
             }
           ],
           "anchorOverride": null,
@@ -849,17 +849,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#dc7b59"
+              "defaultPalette": "#b5502a"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#f3eadd"
+              "defaultPalette": "#f2e8da"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#54414b"
+              "defaultPalette": "#402a24"
             }
           ],
           "anchorOverride": null,
@@ -889,17 +889,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#a08268"
+              "defaultPalette": "#6f5136"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#e8d3b5"
+              "defaultPalette": "#d9c3a3"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#4f4049"
+              "defaultPalette": "#3a2a22"
             }
           ],
           "anchorOverride": null,
@@ -929,17 +929,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#f87761"
+              "defaultPalette": "#d9503a"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#ffbf62"
+              "defaultPalette": "#f7a83c"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#e99c45"
+              "defaultPalette": "#e8952f"
             }
           ],
           "anchorOverride": null,
@@ -969,17 +969,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#72ba9f"
+              "defaultPalette": "#4f9e82"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#f5e5b8"
+              "defaultPalette": "#f0dfae"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#cab48a"
+              "defaultPalette": "#c9b183"
             }
           ],
           "anchorOverride": null,
@@ -1008,12 +1008,12 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#76d5ae"
+              "defaultPalette": "#5fc9a0"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#cdf8e5"
+              "defaultPalette": "#c8f7e3"
             }
           ],
           "anchorOverride": null,
@@ -1041,17 +1041,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#cea16f"
+              "defaultPalette": "#b5854f"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#f1d8b4"
+              "defaultPalette": "#e6cba4"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#855d44"
+              "defaultPalette": "#6b4226"
             }
           ],
           "anchorOverride": null,
@@ -1080,17 +1080,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#56546a"
+              "defaultPalette": "#3a3f4b"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#7ae8e5"
+              "defaultPalette": "#5ad7d4"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#39374a"
+              "defaultPalette": "#1f232c"
             }
           ],
           "anchorOverride": null,
@@ -1118,12 +1118,12 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#a88672"
+              "defaultPalette": "#7a5844"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#e0c29d"
+              "defaultPalette": "#c8a880"
             }
           ],
           "anchorOverride": null,
@@ -1152,17 +1152,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#ebe5d9"
+              "defaultPalette": "#ece5d8"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#e4dbcb"
+              "defaultPalette": "#d9cfbe"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#524953"
+              "defaultPalette": "#3a332e"
             }
           ],
           "anchorOverride": null,
@@ -1201,12 +1201,12 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#f5efe3"
+              "defaultPalette": "#f5efe2"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#e6d7b9"
+              "defaultPalette": "#d9c9a8"
             }
           ],
           "anchorOverride": null,
@@ -1235,12 +1235,12 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#af9575"
+              "defaultPalette": "#8a6f4d"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#e6d7b9"
+              "defaultPalette": "#d9c9a8"
             }
           ],
           "anchorOverride": null,
@@ -1269,12 +1269,12 @@
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#dacaff"
+              "defaultPalette": "#c9b8f0"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#665c92"
+              "defaultPalette": "#4b3f78"
             }
           ],
           "anchorOverride": null,
@@ -1303,17 +1303,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#d36e6d"
+              "defaultPalette": "#a63d40"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#f6aa8c"
+              "defaultPalette": "#d98a6a"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#d8c9a6"
+              "defaultPalette": "#d9c9a3"
             }
           ],
           "anchorOverride": null,
@@ -1340,17 +1340,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#9387a7"
+              "defaultPalette": "#66597a"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#eccad7"
+              "defaultPalette": "#dcb8c6"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#453b53"
+              "defaultPalette": "#2e2536"
             }
           ],
           "anchorOverride": null,
@@ -1380,7 +1380,7 @@
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#dfeff6"
+              "defaultPalette": "#dceef5"
             },
             {
               "region": "line",
@@ -1414,17 +1414,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#efa466"
+              "defaultPalette": "#e0904a"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#fce19b"
+              "defaultPalette": "#f6d98c"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#5f4b52"
+              "defaultPalette": "#4b3328"
             }
           ],
           "anchorOverride": null,
@@ -1453,17 +1453,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#76d5ae"
+              "defaultPalette": "#5fc9a0"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#cdf8e5"
+              "defaultPalette": "#c8f7e3"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#ebfaf2"
+              "defaultPalette": "#eafaf2"
             }
           ],
           "anchorOverride": null,
@@ -1491,17 +1491,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#dcc9a2"
+              "defaultPalette": "#d9c49a"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#f3ebd9"
+              "defaultPalette": "#f2e9d5"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#78647c"
+              "defaultPalette": "#5f4a63"
             }
           ],
           "anchorOverride": null,
@@ -1538,17 +1538,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#b8a185"
+              "defaultPalette": "#9a8265"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#eee4d0"
+              "defaultPalette": "#e8ddc8"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#605158"
+              "defaultPalette": "#4a3a2e"
             }
           ],
           "anchorOverride": null,
@@ -1576,17 +1576,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#90c771"
+              "defaultPalette": "#79b356"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#e7f0bc"
+              "defaultPalette": "#e3edb4"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#e99a67"
+              "defaultPalette": "#e8935a"
             }
           ],
           "anchorOverride": null,
@@ -1611,17 +1611,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#8ea2b4"
+              "defaultPalette": "#6b7f92"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#e9eef2"
+              "defaultPalette": "#e8eef2"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#4d4f63"
+              "defaultPalette": "#2f3a45"
             }
           ],
           "anchorOverride": null,
@@ -1647,17 +1647,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#8ea2b4"
+              "defaultPalette": "#6b7f92"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#c8ecf3"
+              "defaultPalette": "#bfe6ee"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#4d4f63"
+              "defaultPalette": "#2f3a45"
             }
           ],
           "anchorOverride": null,
@@ -1683,17 +1683,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#f2c560"
+              "defaultPalette": "#f2c14e"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#f9f0de"
+              "defaultPalette": "#faf0dc"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#e99a4d"
+              "defaultPalette": "#e8933a"
             }
           ],
           "anchorOverride": null,
@@ -1721,17 +1721,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#caa179"
+              "defaultPalette": "#b0855a"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#f0dec1"
+              "defaultPalette": "#e8d5b5"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#84644b"
+              "defaultPalette": "#6b4a2f"
             }
           ],
           "anchorOverride": null,
@@ -1757,17 +1757,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#a3988c"
+              "defaultPalette": "#7d7266"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#e7ddce"
+              "defaultPalette": "#ddd3c2"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#564b51"
+              "defaultPalette": "#403528"
             }
           ],
           "anchorOverride": null,
@@ -1793,17 +1793,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#c69c71"
+              "defaultPalette": "#a97d4e"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#f1e1c2"
+              "defaultPalette": "#ead9b8"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#53454b"
+              "defaultPalette": "#3e2e22"
             }
           ],
           "anchorOverride": null,
@@ -1829,12 +1829,12 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#c09068"
+              "defaultPalette": "#9c6a3f"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#483c43"
+              "defaultPalette": "#33261c"
             }
           ],
           "anchorOverride": null,
@@ -1861,17 +1861,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#89da88"
+              "defaultPalette": "#78d178"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#c2f5bd"
+              "defaultPalette": "#b9f0b3"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#f1fdef"
+              "defaultPalette": "#f0fdee"
             }
           ],
           "anchorOverride": null,
@@ -1899,17 +1899,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#aeb6c0"
+              "defaultPalette": "#9aa3ad"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#a0edfd"
+              "defaultPalette": "#8fe3f5"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#646972"
+              "defaultPalette": "#4a4f58"
             }
           ],
           "anchorOverride": null,
@@ -1935,17 +1935,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#96b979"
+              "defaultPalette": "#7ba05b"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#f1e1b2"
+              "defaultPalette": "#ead9a6"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#5f7854"
+              "defaultPalette": "#46603a"
             }
           ],
           "anchorOverride": null,
@@ -1971,17 +1971,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#a8aebb"
+              "defaultPalette": "#8f95a3"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#e3eaf1"
+              "defaultPalette": "#dfe6ee"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#606673"
+              "defaultPalette": "#454b59"
             }
           ],
           "anchorOverride": null,
@@ -2007,17 +2007,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#aaa192"
+              "defaultPalette": "#8a8071"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#a1c683"
+              "defaultPalette": "#7da35c"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#655d65"
+              "defaultPalette": "#4d463c"
             }
           ],
           "anchorOverride": null,
@@ -2043,17 +2043,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#ca8c66"
+              "defaultPalette": "#a6663d"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#efd19f"
+              "defaultPalette": "#e0c08a"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#856043"
+              "defaultPalette": "#6b4526"
             }
           ],
           "anchorOverride": null,
@@ -2078,17 +2078,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#d36e6d"
+              "defaultPalette": "#a63d40"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#f3d7a1"
+              "defaultPalette": "#e8c98f"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#d8c9a6"
+              "defaultPalette": "#d9c9a3"
             }
           ],
           "anchorOverride": null,
@@ -2114,17 +2114,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#a2bc74"
+              "defaultPalette": "#8aa657"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#e7d89e"
+              "defaultPalette": "#d9c98a"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#646f52"
+              "defaultPalette": "#4a5537"
             }
           ],
           "anchorOverride": null,
@@ -2149,17 +2149,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#ccaf84"
+              "defaultPalette": "#b99a6b"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#eee5d6"
+              "defaultPalette": "#e9e0cf"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#8e7768"
+              "defaultPalette": "#7a6252"
             }
           ],
           "anchorOverride": null,
@@ -2185,17 +2185,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#d3ae83"
+              "defaultPalette": "#c19a6b"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#edddc1"
+              "defaultPalette": "#e4d3b4"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#483c45"
+              "defaultPalette": "#33261f"
             }
           ],
           "anchorOverride": null,
@@ -2221,17 +2221,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#9387a7"
+              "defaultPalette": "#66597a"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#eccad7"
+              "defaultPalette": "#dcb8c6"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#453b53"
+              "defaultPalette": "#2e2536"
             }
           ],
           "anchorOverride": null,
@@ -2256,17 +2256,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#d3bda7"
+              "defaultPalette": "#c9b29a"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#f3e8db"
+              "defaultPalette": "#f0e4d6"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#da8496"
+              "defaultPalette": "#d4788c"
             }
           ],
           "anchorOverride": null,
@@ -2292,17 +2292,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#b0b0bc"
+              "defaultPalette": "#9a9aa6"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#efe4dc"
+              "defaultPalette": "#eadfd6"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#db97a6"
+              "defaultPalette": "#d98fa0"
             }
           ],
           "anchorOverride": null,
@@ -2329,17 +2329,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#a6896e"
+              "defaultPalette": "#7a5c40"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#e9d7b8"
+              "defaultPalette": "#dcc9a8"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#514249"
+              "defaultPalette": "#3c2b20"
             }
           ],
           "anchorOverride": null,
@@ -2365,17 +2365,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#a9a6af"
+              "defaultPalette": "#8d8a93"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#eeeae0"
+              "defaultPalette": "#ece7dc"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#4b4355"
+              "defaultPalette": "#322e35"
             }
           ],
           "anchorOverride": null,
@@ -2403,17 +2403,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#56546a"
+              "defaultPalette": "#3a3f4b"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#7ae8e5"
+              "defaultPalette": "#5ad7d4"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#39374a"
+              "defaultPalette": "#1f232c"
             }
           ],
           "anchorOverride": null,
@@ -2440,17 +2440,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#cea16f"
+              "defaultPalette": "#b5854f"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#f1d8b4"
+              "defaultPalette": "#e6cba4"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#855d44"
+              "defaultPalette": "#6b4226"
             }
           ],
           "anchorOverride": null,
@@ -2477,17 +2477,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#d5c29e"
+              "defaultPalette": "#cdb891"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#f2e9d5"
+              "defaultPalette": "#f0e6d0"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#8e775f"
+              "defaultPalette": "#7a6248"
             }
           ],
           "anchorOverride": null,
@@ -2514,17 +2514,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#a88672"
+              "defaultPalette": "#7a5844"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#e0c29d"
+              "defaultPalette": "#c8a880"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#4c4048"
+              "defaultPalette": "#362a22"
             }
           ],
           "anchorOverride": null,
@@ -2551,17 +2551,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#ebe5d9"
+              "defaultPalette": "#ece5d8"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#e4dbcb"
+              "defaultPalette": "#d9cfbe"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#524953"
+              "defaultPalette": "#3a332e"
             }
           ],
           "anchorOverride": null,
@@ -2601,20 +2601,19 @@
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#50475a"
+              "defaultPalette": "#38313a"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#f1eade"
+              "defaultPalette": "#efe8db"
             }
           ],
           "anchorOverride": null,
           "offset": {
             "x": 0,
             "y": 0
-          },
-          "zOrder": 62
+          }
         },
         {
           "id": "marking_countershade_01",
@@ -2634,12 +2633,12 @@
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#e9eef2"
+              "defaultPalette": "#e8eef2"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#4d4f63"
+              "defaultPalette": "#2f3a45"
             }
           ],
           "anchorOverride": null,
@@ -2666,7 +2665,7 @@
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#f1ebdf"
+              "defaultPalette": "#f0e9dc"
             }
           ],
           "anchorOverride": null,
@@ -2694,15 +2693,14 @@
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#f1ebdf"
+              "defaultPalette": "#f0e9dc"
             }
           ],
           "anchorOverride": null,
           "offset": {
             "x": 0,
             "y": 0
-          },
-          "zOrder": 62
+          }
         },
         {
           "id": "marking_fawn_spots_01",
@@ -2723,7 +2721,7 @@
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#f4eace"
+              "defaultPalette": "#f2e7c9"
             }
           ],
           "anchorOverride": null,
@@ -2752,7 +2750,7 @@
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#84a172"
+              "defaultPalette": "#4e6b3a"
             }
           ],
           "anchorOverride": null,
@@ -2808,7 +2806,7 @@
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#655d65"
+              "defaultPalette": "#4d463c"
             }
           ],
           "anchorOverride": null,
@@ -2836,12 +2834,12 @@
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#dacaff"
+              "defaultPalette": "#c9b8f0"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#665c92"
+              "defaultPalette": "#4b3f78"
             }
           ],
           "anchorOverride": null,
@@ -2870,12 +2868,12 @@
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#f3d7a1"
+              "defaultPalette": "#e8c98f"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#cbad78"
+              "defaultPalette": "#c9a86e"
             }
           ],
           "anchorOverride": null,
@@ -2903,7 +2901,7 @@
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#4d4550"
+              "defaultPalette": "#35302b"
             }
           ],
           "anchorOverride": null,
@@ -2930,7 +2928,7 @@
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#483c45"
+              "defaultPalette": "#33261f"
             }
           ],
           "anchorOverride": null,
@@ -2959,7 +2957,7 @@
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#4f4347"
+              "defaultPalette": "#3a2d1c"
             }
           ],
           "anchorOverride": null,
@@ -2986,7 +2984,7 @@
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#f3e8db"
+              "defaultPalette": "#f0e4d6"
             }
           ],
           "anchorOverride": null,
@@ -3016,7 +3014,7 @@
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#a8dabc"
+              "defaultPalette": "#8fc4a5"
             }
           ],
           "anchorOverride": null,
@@ -3046,7 +3044,7 @@
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#e2ecb3"
+              "defaultPalette": "#dbe6a8"
             }
           ],
           "anchorOverride": null,
@@ -3076,17 +3074,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#76d5ae"
+              "defaultPalette": "#5fc9a0"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#cdf8e5"
+              "defaultPalette": "#c8f7e3"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#ebfaf2"
+              "defaultPalette": "#eafaf2"
             }
           ],
           "anchorOverride": null,
@@ -3115,7 +3113,7 @@
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#524953"
+              "defaultPalette": "#3a332e"
             }
           ],
           "anchorOverride": null,
@@ -3152,17 +3150,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#a6a9b4"
+              "defaultPalette": "#8b8e99"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#ebe9e3"
+              "defaultPalette": "#e8e6df"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#4c455a"
+              "defaultPalette": "#33303b"
             }
           ],
           "anchorOverride": null,
@@ -3190,17 +3188,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#90c771"
+              "defaultPalette": "#79b356"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#e7f0bc"
+              "defaultPalette": "#e3edb4"
             },
             {
               "region": "line",
               "svgClass": "region-line",
-              "defaultPalette": "#54404c"
+              "defaultPalette": "#3e6b2f"
             }
           ],
           "anchorOverride": null,
@@ -3228,17 +3226,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#9687b8"
+              "defaultPalette": "#6a5a8c"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#efc25c"
+              "defaultPalette": "#f2c14e"
             },
             {
               "region": "line",
               "svgClass": "region-line",
-              "defaultPalette": "#54404c"
+              "defaultPalette": "#3d3355"
             }
           ],
           "anchorOverride": null,
@@ -3265,17 +3263,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#eba16e"
+              "defaultPalette": "#d98a52"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#ffcb61"
+              "defaultPalette": "#f2b83d"
             },
             {
               "region": "line",
               "svgClass": "region-line",
-              "defaultPalette": "#54404c"
+              "defaultPalette": "#7a4426"
             }
           ],
           "anchorOverride": null,
@@ -3301,17 +3299,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#8ea2b4"
+              "defaultPalette": "#6b7f92"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#e9eef2"
+              "defaultPalette": "#e8eef2"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#4d4f63"
+              "defaultPalette": "#2f3a45"
             }
           ],
           "anchorOverride": null,
@@ -3337,7 +3335,7 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#373546"
+              "defaultPalette": "#1d2228"
             },
             {
               "region": "accent",
@@ -3347,7 +3345,7 @@
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#606c75"
+              "defaultPalette": "#46525c"
             }
           ],
           "anchorOverride": null,
@@ -3373,17 +3371,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#f2bcc9"
+              "defaultPalette": "#f2b8c6"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#ff95b0"
+              "defaultPalette": "#e0708e"
             },
             {
               "region": "line",
               "svgClass": "region-line",
-              "defaultPalette": "#54404c"
+              "defaultPalette": "#8a4a5e"
             }
           ],
           "anchorOverride": null,
@@ -3410,17 +3408,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#f2c560"
+              "defaultPalette": "#f2c14e"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#f9f0de"
+              "defaultPalette": "#faf0dc"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#e99a4d"
+              "defaultPalette": "#e8933a"
             }
           ],
           "anchorOverride": null,
@@ -3448,17 +3446,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#9d816c"
+              "defaultPalette": "#6b4f3a"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#efe3d0"
+              "defaultPalette": "#e9dcc8"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#daa952"
+              "defaultPalette": "#d9a441"
             }
           ],
           "anchorOverride": null,
@@ -3485,17 +3483,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#caa179"
+              "defaultPalette": "#b0855a"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#f0dec1"
+              "defaultPalette": "#e8d5b5"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#ce9952"
+              "defaultPalette": "#c98f3f"
             }
           ],
           "anchorOverride": null,
@@ -3521,17 +3519,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#ea8d53"
+              "defaultPalette": "#cf6c28"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#f6eddb"
+              "defaultPalette": "#f6ecd9"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#4f414c"
+              "defaultPalette": "#3a2b26"
             }
           ],
           "anchorOverride": null,
@@ -3557,7 +3555,7 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#8995a6"
+              "defaultPalette": "#5f6b7d"
             },
             {
               "region": "accent",
@@ -3567,7 +3565,7 @@
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#474457"
+              "defaultPalette": "#2c2f38"
             }
           ],
           "anchorOverride": null,
@@ -3592,17 +3590,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#c69c71"
+              "defaultPalette": "#a97d4e"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#f1e1c2"
+              "defaultPalette": "#ead9b8"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#53454b"
+              "defaultPalette": "#3e2e22"
             }
           ],
           "anchorOverride": null,
@@ -3627,22 +3625,22 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#c09068"
+              "defaultPalette": "#9c6a3f"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#6c595a"
+              "defaultPalette": "#58402a"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#483c43"
+              "defaultPalette": "#33261c"
             },
             {
               "region": "line",
               "svgClass": "region-line",
-              "defaultPalette": "#54404c"
+              "defaultPalette": "#241a12"
             }
           ],
           "anchorOverride": null,
@@ -3669,17 +3667,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#89da88"
+              "defaultPalette": "#78d178"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#c2f5bd"
+              "defaultPalette": "#b9f0b3"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#f1fdef"
+              "defaultPalette": "#f0fdee"
             }
           ],
           "anchorOverride": null,
@@ -3706,17 +3704,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#aeb6c0"
+              "defaultPalette": "#9aa3ad"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#a0edfd"
+              "defaultPalette": "#8fe3f5"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#646972"
+              "defaultPalette": "#4a4f58"
             }
           ],
           "anchorOverride": null,
@@ -3742,17 +3740,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#96b979"
+              "defaultPalette": "#7ba05b"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#f2ead8"
+              "defaultPalette": "#f0e8d4"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#5f7854"
+              "defaultPalette": "#46603a"
             }
           ],
           "anchorOverride": null,
@@ -3778,17 +3776,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#75afab"
+              "defaultPalette": "#4f8f8b"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#f2cb6f"
+              "defaultPalette": "#e0b64e"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#4c7370"
+              "defaultPalette": "#2f5a57"
             }
           ],
           "anchorOverride": null,
@@ -3815,17 +3813,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#c0a072"
+              "defaultPalette": "#a3814f"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#efc190"
+              "defaultPalette": "#d9a874"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#77614c"
+              "defaultPalette": "#5c4630"
             }
           ],
           "anchorOverride": null,
@@ -3852,17 +3850,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#a8aebb"
+              "defaultPalette": "#8f95a3"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#e3eaf1"
+              "defaultPalette": "#dfe6ee"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#606673"
+              "defaultPalette": "#454b59"
             }
           ],
           "anchorOverride": null,
@@ -3888,17 +3886,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#aaa192"
+              "defaultPalette": "#8a8071"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#a1c683"
+              "defaultPalette": "#7da35c"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#655d65"
+              "defaultPalette": "#4d463c"
             }
           ],
           "anchorOverride": null,
@@ -3926,17 +3924,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#9d94d0"
+              "defaultPalette": "#7a6fae"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#dacaff"
+              "defaultPalette": "#c9b8f0"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#665c92"
+              "defaultPalette": "#4b3f78"
             }
           ],
           "anchorOverride": null,
@@ -3963,17 +3961,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#ca8c66"
+              "defaultPalette": "#a6663d"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#efd19f"
+              "defaultPalette": "#e0c08a"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#856043"
+              "defaultPalette": "#6b4526"
             }
           ],
           "anchorOverride": null,
@@ -3998,17 +3996,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#d36e6d"
+              "defaultPalette": "#a63d40"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#f3d7a1"
+              "defaultPalette": "#e8c98f"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#7d4a4b"
+              "defaultPalette": "#5e2a2d"
             }
           ],
           "anchorOverride": null,
@@ -4034,22 +4032,22 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#89c478"
+              "defaultPalette": "#6fae5c"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#d9e99e"
+              "defaultPalette": "#cfe08e"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#58824e"
+              "defaultPalette": "#3f6b34"
             },
             {
               "region": "line",
               "svgClass": "region-line",
-              "defaultPalette": "#54404c"
+              "defaultPalette": "#2f4a28"
             }
           ],
           "anchorOverride": null,
@@ -4075,17 +4073,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#a2bc74"
+              "defaultPalette": "#8aa657"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#e7d89e"
+              "defaultPalette": "#d9c98a"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#646f52"
+              "defaultPalette": "#4a5537"
             }
           ],
           "anchorOverride": null,
@@ -4110,17 +4108,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#a8afba"
+              "defaultPalette": "#8f97a3"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#ece7df"
+              "defaultPalette": "#e8e3da"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#dc939c"
+              "defaultPalette": "#d98a94"
             }
           ],
           "anchorOverride": null,
@@ -4146,17 +4144,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#eea15e"
+              "defaultPalette": "#dd8a3e"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#4d4550"
+              "defaultPalette": "#35302b"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#eee6d9"
+              "defaultPalette": "#efe6d8"
             }
           ],
           "anchorOverride": null,
@@ -4182,17 +4180,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#daae70"
+              "defaultPalette": "#c99a56"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#bf8f67"
+              "defaultPalette": "#8a5a2e"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#e7d9bf"
+              "defaultPalette": "#e8d9bd"
             }
           ],
           "anchorOverride": null,
@@ -4218,17 +4216,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#d3ae83"
+              "defaultPalette": "#c19a6b"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#edddc1"
+              "defaultPalette": "#e4d3b4"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#483c45"
+              "defaultPalette": "#33261f"
             }
           ],
           "anchorOverride": null,
@@ -4254,17 +4252,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#9387a7"
+              "defaultPalette": "#66597a"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#eccad7"
+              "defaultPalette": "#dcb8c6"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#453b53"
+              "defaultPalette": "#2e2536"
             }
           ],
           "anchorOverride": null,
@@ -4291,17 +4289,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#b28e79"
+              "defaultPalette": "#8a6550"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#f0dfc3"
+              "defaultPalette": "#e8d6b8"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#846458"
+              "defaultPalette": "#6b4a3e"
             }
           ],
           "anchorOverride": null,
@@ -4329,17 +4327,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#edbe5b"
+              "defaultPalette": "#e8b544"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#f9eabf"
+              "defaultPalette": "#f7e7b8"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#57484b"
+              "defaultPalette": "#42311f"
             }
           ],
           "anchorOverride": null,
@@ -4366,17 +4364,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#96c36f"
+              "defaultPalette": "#7fae52"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#dfedb3"
+              "defaultPalette": "#d9e8a8"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#576d44"
+              "defaultPalette": "#3b5226"
             }
           ],
           "anchorOverride": null,
@@ -4401,17 +4399,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#d3bda7"
+              "defaultPalette": "#c9b29a"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#f3e8db"
+              "defaultPalette": "#f0e4d6"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#da8496"
+              "defaultPalette": "#d4788c"
             }
           ],
           "anchorOverride": null,
@@ -4435,17 +4433,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#b0b0bc"
+              "defaultPalette": "#9a9aa6"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#efe4dc"
+              "defaultPalette": "#eadfd6"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#db97a6"
+              "defaultPalette": "#d98fa0"
             }
           ],
           "anchorOverride": null,
@@ -4469,22 +4467,22 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#ada098"
+              "defaultPalette": "#8d8078"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#dfd3c9"
+              "defaultPalette": "#cfc3b8"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#d397a2"
+              "defaultPalette": "#cf8f9b"
             },
             {
               "region": "line",
               "svgClass": "region-line",
-              "defaultPalette": "#54404c"
+              "defaultPalette": "#4a3526"
             }
           ],
           "anchorOverride": null,
@@ -4508,17 +4506,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#d58d64"
+              "defaultPalette": "#b56a3c"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#f2e1c7"
+              "defaultPalette": "#ecd9bd"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#7b5741"
+              "defaultPalette": "#5f3a22"
             }
           ],
           "anchorOverride": null,
@@ -4543,17 +4541,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#a08268"
+              "defaultPalette": "#6f5136"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#e8d3b5"
+              "defaultPalette": "#d9c3a3"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#4f4049"
+              "defaultPalette": "#3a2a22"
             }
           ],
           "anchorOverride": null,
@@ -4579,17 +4577,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#e7dcc6"
+              "defaultPalette": "#e8dcc4"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#998374"
+              "defaultPalette": "#5a4536"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#9d7068"
+              "defaultPalette": "#8a5a52"
             }
           ],
           "anchorOverride": null,
@@ -4614,17 +4612,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#a9a6af"
+              "defaultPalette": "#8d8a93"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#eeeae0"
+              "defaultPalette": "#ece7dc"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#4b4355"
+              "defaultPalette": "#322e35"
             }
           ],
           "anchorOverride": null,
@@ -4650,17 +4648,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#dc7b59"
+              "defaultPalette": "#b5502a"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#f3eadd"
+              "defaultPalette": "#f2e8da"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#54414b"
+              "defaultPalette": "#402a24"
             }
           ],
           "anchorOverride": null,
@@ -4686,17 +4684,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#f0ebf6"
+              "defaultPalette": "#f0ebf7"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#d1aff5"
+              "defaultPalette": "#b48fd9"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#aa9bbf"
+              "defaultPalette": "#a292b8"
             }
           ],
           "anchorOverride": null,
@@ -4723,17 +4721,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#f87761"
+              "defaultPalette": "#d9503a"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#ffbf62"
+              "defaultPalette": "#f7a83c"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#e99c45"
+              "defaultPalette": "#e8952f"
             }
           ],
           "anchorOverride": null,
@@ -4760,17 +4758,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#dbb475"
+              "defaultPalette": "#cda45e"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#a8dabc"
+              "defaultPalette": "#8fc4a5"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#866a50"
+              "defaultPalette": "#6e5136"
             }
           ],
           "anchorOverride": null,
@@ -4797,22 +4795,22 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#72ba9f"
+              "defaultPalette": "#4f9e82"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#f5e5b8"
+              "defaultPalette": "#f0dfae"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#cab48a"
+              "defaultPalette": "#c9b183"
             },
             {
               "region": "line",
               "svgClass": "region-line",
-              "defaultPalette": "#54404c"
+              "defaultPalette": "#2e5b4c"
             }
           ],
           "anchorOverride": null,
@@ -4838,17 +4836,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#70afbb"
+              "defaultPalette": "#4a8f9c"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#b3ece4"
+              "defaultPalette": "#a5e3da"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#476f78"
+              "defaultPalette": "#28545e"
             }
           ],
           "anchorOverride": null,
@@ -4875,22 +4873,22 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#8faf6f"
+              "defaultPalette": "#6e8f4a"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#e2ecb3"
+              "defaultPalette": "#dbe6a8"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#d7b958"
+              "defaultPalette": "#d9b84a"
             },
             {
               "region": "line",
               "svgClass": "region-line",
-              "defaultPalette": "#54404c"
+              "defaultPalette": "#3a4d26"
             }
           ],
           "anchorOverride": null,
@@ -4917,7 +4915,7 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#56546a"
+              "defaultPalette": "#3a3f4b"
             },
             {
               "region": "iris",
@@ -4927,7 +4925,7 @@
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#39374a"
+              "defaultPalette": "#1f232c"
             }
           ],
           "anchorOverride": null,
@@ -4953,17 +4951,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#cea16f"
+              "defaultPalette": "#b5854f"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#f1d8b4"
+              "defaultPalette": "#e6cba4"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#855d44"
+              "defaultPalette": "#6b4226"
             }
           ],
           "anchorOverride": null,
@@ -4990,17 +4988,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#d5c29e"
+              "defaultPalette": "#cdb891"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#f2e9d5"
+              "defaultPalette": "#f0e6d0"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#8e775f"
+              "defaultPalette": "#7a6248"
             }
           ],
           "anchorOverride": null,
@@ -5025,17 +5023,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#a88672"
+              "defaultPalette": "#7a5844"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#e0c29d"
+              "defaultPalette": "#c8a880"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#4c4048"
+              "defaultPalette": "#362a22"
             }
           ],
           "anchorOverride": null,
@@ -5060,17 +5058,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#d3c8b5"
+              "defaultPalette": "#cfc3ae"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#f1e9d8"
+              "defaultPalette": "#efe6d4"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#706356"
+              "defaultPalette": "#55483a"
             }
           ],
           "anchorOverride": null,
@@ -5095,17 +5093,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#ebe5d9"
+              "defaultPalette": "#ece5d8"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#f0b9bd"
+              "defaultPalette": "#d99fa4"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#524953"
+              "defaultPalette": "#3a332e"
             }
           ],
           "anchorOverride": null,
@@ -5144,12 +5142,12 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#d3bda7"
+              "defaultPalette": "#c9b29a"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#f3e8db"
+              "defaultPalette": "#f0e4d6"
             }
           ],
           "anchorOverride": null,
@@ -5177,12 +5175,12 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#76d5ae"
+              "defaultPalette": "#5fc9a0"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#cdf8e5"
+              "defaultPalette": "#c8f7e3"
             }
           ],
           "anchorOverride": null,
@@ -5222,12 +5220,12 @@
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#bf8f67"
+              "defaultPalette": "#8a5a2e"
             },
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#daae70"
+              "defaultPalette": "#c99a56"
             }
           ],
           "anchorOverride": null,
@@ -5256,17 +5254,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#e5b07b"
+              "defaultPalette": "#d9a066"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#c08f72"
+              "defaultPalette": "#8c5a3c"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#855d44"
+              "defaultPalette": "#6b4226"
             }
           ],
           "anchorOverride": null,
@@ -5293,17 +5291,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#8ea2b4"
+              "defaultPalette": "#6b7f92"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#e9eef2"
+              "defaultPalette": "#e8eef2"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#4d4f63"
+              "defaultPalette": "#2f3a45"
             }
           ],
           "anchorOverride": null,
@@ -5332,12 +5330,12 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#8ea2b4"
+              "defaultPalette": "#6b7f92"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#c8ecf3"
+              "defaultPalette": "#bfe6ee"
             }
           ],
           "anchorOverride": null,
@@ -5367,12 +5365,12 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#fb7d6f"
+              "defaultPalette": "#e05a4e"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#ffc767"
+              "defaultPalette": "#f2b344"
             }
           ],
           "anchorOverride": null,
@@ -5400,12 +5398,12 @@
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#bba07d"
+              "defaultPalette": "#b59872"
             },
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#c69c71"
+              "defaultPalette": "#a97d4e"
             }
           ],
           "anchorOverride": null,
@@ -5432,12 +5430,12 @@
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#6c595a"
+              "defaultPalette": "#58402a"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#483c43"
+              "defaultPalette": "#33261c"
             }
           ],
           "anchorOverride": null,
@@ -5468,12 +5466,12 @@
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#d8c9a6"
+              "defaultPalette": "#d9c9a3"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#f09576"
+              "defaultPalette": "#c96a4a"
             }
           ],
           "anchorOverride": null,
@@ -5501,12 +5499,12 @@
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#dacaff"
+              "defaultPalette": "#c9b8f0"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#665c92"
+              "defaultPalette": "#4b3f78"
             }
           ],
           "anchorOverride": null,
@@ -5533,7 +5531,7 @@
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#d8c9a6"
+              "defaultPalette": "#d9c9a3"
             },
             {
               "region": "line",
@@ -5566,12 +5564,12 @@
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#f6bd7c"
+              "defaultPalette": "#e0a45c"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#9e7048"
+              "defaultPalette": "#8a5a2e"
             }
           ],
           "anchorOverride": null,
@@ -5598,12 +5596,12 @@
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#f0dfc3"
+              "defaultPalette": "#e8d6b8"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#846458"
+              "defaultPalette": "#6b4a3e"
             }
           ],
           "anchorOverride": null,
@@ -5631,12 +5629,12 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#d3ae83"
+              "defaultPalette": "#c19a6b"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#483c45"
+              "defaultPalette": "#33261f"
             }
           ],
           "anchorOverride": null,
@@ -5665,7 +5663,7 @@
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#605157"
+              "defaultPalette": "#4a3a2c"
             }
           ],
           "anchorOverride": null,
@@ -5694,17 +5692,17 @@
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#e5d3a7"
+              "defaultPalette": "#e6d3a3"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#f7f1df"
+              "defaultPalette": "#f8f1dd"
             },
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#f0ebf6"
+              "defaultPalette": "#f0ebf7"
             }
           ],
           "anchorOverride": null,
@@ -5734,12 +5732,12 @@
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#b3ece4"
+              "defaultPalette": "#a5e3da"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#476f78"
+              "defaultPalette": "#28545e"
             }
           ],
           "anchorOverride": null,
@@ -5767,12 +5765,12 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#76d5ae"
+              "defaultPalette": "#5fc9a0"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#cdf8e5"
+              "defaultPalette": "#c8f7e3"
             }
           ],
           "anchorOverride": null,
@@ -5801,12 +5799,12 @@
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#4b9b7c"
+              "defaultPalette": "#2e8b6a"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#cdf8e5"
+              "defaultPalette": "#c8f7e3"
             }
           ],
           "anchorOverride": null,
@@ -5834,12 +5832,12 @@
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#f2e9d5"
+              "defaultPalette": "#f0e6d0"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#8e775f"
+              "defaultPalette": "#7a6248"
             }
           ],
           "anchorOverride": null,
@@ -5868,7 +5866,7 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#56546a"
+              "defaultPalette": "#3a3f4b"
             },
             {
               "region": "iris",
@@ -5878,7 +5876,7 @@
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#39374a"
+              "defaultPalette": "#1f232c"
             }
           ],
           "anchorOverride": null,
@@ -5905,12 +5903,12 @@
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#aa987a"
+              "defaultPalette": "#a08c6c"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#dacaad"
+              "defaultPalette": "#c4b394"
             }
           ],
           "anchorOverride": null,
@@ -5939,12 +5937,12 @@
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#b7a27f"
+              "defaultPalette": "#b09a74"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#e6d7b5"
+              "defaultPalette": "#d8c8a4"
             }
           ],
           "anchorOverride": null,
@@ -5971,12 +5969,12 @@
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#ecdfc0"
+              "defaultPalette": "#e4d6b4"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#5b4e53"
+              "defaultPalette": "#453729"
             }
           ],
           "anchorOverride": null,
@@ -6012,7 +6010,7 @@
             {
               "region": "line",
               "svgClass": "region-line",
-              "defaultPalette": "#54404c"
+              "defaultPalette": "#4a3526"
             }
           ],
           "anchorOverride": null,
@@ -6038,7 +6036,7 @@
             {
               "region": "line",
               "svgClass": "region-line",
-              "defaultPalette": "#54404c"
+              "defaultPalette": "#4a3526"
             }
           ],
           "anchorOverride": null,
@@ -6064,7 +6062,7 @@
             {
               "region": "line",
               "svgClass": "region-line",
-              "defaultPalette": "#54404c"
+              "defaultPalette": "#4a3526"
             }
           ],
           "anchorOverride": null,
@@ -6090,7 +6088,7 @@
             {
               "region": "line",
               "svgClass": "region-line",
-              "defaultPalette": "#54404c"
+              "defaultPalette": "#4a3526"
             }
           ],
           "anchorOverride": null,
@@ -6114,7 +6112,7 @@
             {
               "region": "line",
               "svgClass": "region-line",
-              "defaultPalette": "#54404c"
+              "defaultPalette": "#4a3526"
             }
           ],
           "anchorOverride": null,
@@ -6138,7 +6136,7 @@
             {
               "region": "line",
               "svgClass": "region-line",
-              "defaultPalette": "#54404c"
+              "defaultPalette": "#4a3526"
             }
           ],
           "anchorOverride": null,
@@ -6177,17 +6175,12 @@
             {
               "region": "iris",
               "svgClass": "region-iris",
-              "defaultPalette": "#3f7fd0"
+              "defaultPalette": "#3a78c2"
             },
             {
               "region": "pupil",
-              "svgClass": "region-pupil",
-              "defaultPalette": "#2c2440"
-            },
-            {
-              "region": "line",
-              "svgClass": "region-line",
-              "defaultPalette": "#54404c"
+              "svgClass": "region-detail",
+              "defaultPalette": "#33303b"
             }
           ],
           "anchorOverride": null,
@@ -6216,17 +6209,12 @@
             {
               "region": "iris",
               "svgClass": "region-iris",
-              "defaultPalette": "#3f7fd0"
+              "defaultPalette": "#c9a13b"
             },
             {
               "region": "pupil",
-              "svgClass": "region-pupil",
-              "defaultPalette": "#2c2440"
-            },
-            {
-              "region": "line",
-              "svgClass": "region-line",
-              "defaultPalette": "#54404c"
+              "svgClass": "region-detail",
+              "defaultPalette": "#33303b"
             }
           ],
           "anchorOverride": null,
@@ -6255,12 +6243,12 @@
             {
               "region": "iris",
               "svgClass": "region-iris",
-              "defaultPalette": "#3f7fd0"
+              "defaultPalette": "#6ec1e4"
             },
             {
-              "region": "line",
-              "svgClass": "region-line",
-              "defaultPalette": "#54404c"
+              "region": "pupil",
+              "svgClass": "region-detail",
+              "defaultPalette": "#33303b"
             }
           ],
           "anchorOverride": null,
@@ -6288,7 +6276,7 @@
             {
               "region": "line",
               "svgClass": "region-line",
-              "defaultPalette": "#54404c"
+              "defaultPalette": "#4a3526"
             }
           ],
           "anchorOverride": null,
@@ -6316,17 +6304,17 @@
             {
               "region": "iris",
               "svgClass": "region-iris",
-              "defaultPalette": "#3f7fd0"
+              "defaultPalette": "#3a78c2"
             },
             {
               "region": "pupil",
-              "svgClass": "region-pupil",
-              "defaultPalette": "#2c2440"
+              "svgClass": "region-detail",
+              "defaultPalette": "#33303b"
             },
             {
               "region": "line",
               "svgClass": "region-line",
-              "defaultPalette": "#54404c"
+              "defaultPalette": "#4a3526"
             }
           ],
           "anchorOverride": null,
@@ -6354,17 +6342,17 @@
             {
               "region": "iris",
               "svgClass": "region-iris",
-              "defaultPalette": "#3f7fd0"
+              "defaultPalette": "#3a78c2"
             },
             {
               "region": "pupil",
-              "svgClass": "region-pupil",
-              "defaultPalette": "#2c2440"
+              "svgClass": "region-detail",
+              "defaultPalette": "#33303b"
             },
             {
               "region": "line",
               "svgClass": "region-line",
-              "defaultPalette": "#54404c"
+              "defaultPalette": "#4a3526"
             }
           ],
           "anchorOverride": null,
@@ -6389,12 +6377,12 @@
             {
               "region": "iris",
               "svgClass": "region-iris",
-              "defaultPalette": "#3f7fd0"
+              "defaultPalette": "#3a78c2"
             },
             {
               "region": "pupil",
-              "svgClass": "region-pupil",
-              "defaultPalette": "#2c2440"
+              "svgClass": "region-detail",
+              "defaultPalette": "#33303b"
             }
           ],
           "anchorOverride": null,
@@ -6419,17 +6407,17 @@
             {
               "region": "iris",
               "svgClass": "region-iris",
-              "defaultPalette": "#3f7fd0"
+              "defaultPalette": "#3a78c2"
             },
             {
               "region": "pupil",
-              "svgClass": "region-pupil",
-              "defaultPalette": "#2c2440"
+              "svgClass": "region-detail",
+              "defaultPalette": "#33303b"
             },
             {
               "region": "line",
               "svgClass": "region-line",
-              "defaultPalette": "#54404c"
+              "defaultPalette": "#4a3526"
             }
           ],
           "anchorOverride": null,
@@ -6454,17 +6442,17 @@
             {
               "region": "iris",
               "svgClass": "region-iris",
-              "defaultPalette": "#3f7fd0"
+              "defaultPalette": "#3a78c2"
             },
             {
               "region": "pupil",
-              "svgClass": "region-pupil",
-              "defaultPalette": "#2c2440"
+              "svgClass": "region-detail",
+              "defaultPalette": "#33303b"
             },
             {
               "region": "line",
               "svgClass": "region-line",
-              "defaultPalette": "#54404c"
+              "defaultPalette": "#4a3526"
             }
           ],
           "anchorOverride": null,
@@ -6489,17 +6477,17 @@
             {
               "region": "iris",
               "svgClass": "region-iris",
-              "defaultPalette": "#3f7fd0"
+              "defaultPalette": "#3a78c2"
             },
             {
               "region": "pupil",
-              "svgClass": "region-pupil",
-              "defaultPalette": "#2c2440"
+              "svgClass": "region-detail",
+              "defaultPalette": "#33303b"
             },
             {
               "region": "line",
               "svgClass": "region-line",
-              "defaultPalette": "#54404c"
+              "defaultPalette": "#4a3526"
             }
           ],
           "anchorOverride": null,
@@ -6524,17 +6512,17 @@
             {
               "region": "iris",
               "svgClass": "region-iris",
-              "defaultPalette": "#3f7fd0"
+              "defaultPalette": "#3a78c2"
             },
             {
               "region": "pupil",
-              "svgClass": "region-pupil",
-              "defaultPalette": "#2c2440"
+              "svgClass": "region-detail",
+              "defaultPalette": "#33303b"
             },
             {
               "region": "line",
               "svgClass": "region-line",
-              "defaultPalette": "#54404c"
+              "defaultPalette": "#4a3526"
             }
           ],
           "anchorOverride": null,
@@ -6559,17 +6547,17 @@
             {
               "region": "iris",
               "svgClass": "region-iris",
-              "defaultPalette": "#3f7fd0"
+              "defaultPalette": "#3a78c2"
             },
             {
               "region": "pupil",
-              "svgClass": "region-pupil",
-              "defaultPalette": "#2c2440"
+              "svgClass": "region-detail",
+              "defaultPalette": "#33303b"
             },
             {
               "region": "line",
               "svgClass": "region-line",
-              "defaultPalette": "#54404c"
+              "defaultPalette": "#4a3526"
             }
           ],
           "anchorOverride": null,
@@ -6606,7 +6594,7 @@
             {
               "region": "line",
               "svgClass": "region-line",
-              "defaultPalette": "#54404c"
+              "defaultPalette": "#4a3526"
             }
           ],
           "anchorOverride": null,
@@ -6632,14 +6620,14 @@
           ],
           "tintRegions": [
             {
-              "region": "accent",
-              "svgClass": "region-accent",
-              "defaultPalette": "#f08a9c"
-            },
-            {
               "region": "line",
               "svgClass": "region-line",
-              "defaultPalette": "#54404c"
+              "defaultPalette": "#4a3526"
+            },
+            {
+              "region": "detail",
+              "svgClass": "region-detail",
+              "defaultPalette": "#c96a7a"
             }
           ],
           "anchorOverride": null,
@@ -6665,7 +6653,7 @@
             {
               "region": "line",
               "svgClass": "region-line",
-              "defaultPalette": "#54404c"
+              "defaultPalette": "#4a3526"
             }
           ],
           "anchorOverride": null,
@@ -6693,7 +6681,7 @@
             {
               "region": "line",
               "svgClass": "region-line",
-              "defaultPalette": "#54404c"
+              "defaultPalette": "#4a3526"
             }
           ],
           "anchorOverride": null,
@@ -6715,14 +6703,9 @@
           ],
           "tintRegions": [
             {
-              "region": "accent",
-              "svgClass": "region-accent",
-              "defaultPalette": "#f08a9c"
-            },
-            {
               "region": "line",
               "svgClass": "region-line",
-              "defaultPalette": "#54404c"
+              "defaultPalette": "#4a3526"
             }
           ],
           "anchorOverride": null,
@@ -6746,7 +6729,7 @@
             {
               "region": "line",
               "svgClass": "region-line",
-              "defaultPalette": "#54404c"
+              "defaultPalette": "#4a3526"
             }
           ],
           "anchorOverride": null,
@@ -6770,7 +6753,7 @@
             {
               "region": "line",
               "svgClass": "region-line",
-              "defaultPalette": "#54404c"
+              "defaultPalette": "#4a3526"
             }
           ],
           "anchorOverride": null,
@@ -6794,7 +6777,7 @@
             {
               "region": "line",
               "svgClass": "region-line",
-              "defaultPalette": "#54404c"
+              "defaultPalette": "#4a3526"
             }
           ],
           "anchorOverride": null,
@@ -6818,7 +6801,7 @@
             {
               "region": "line",
               "svgClass": "region-line",
-              "defaultPalette": "#54404c"
+              "defaultPalette": "#4a3526"
             }
           ],
           "anchorOverride": null,
@@ -6858,17 +6841,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#f6b0c0"
+              "defaultPalette": "#f2a7b8"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#fde086"
+              "defaultPalette": "#f7d774"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#6f9a5d"
+              "defaultPalette": "#5c8a48"
             }
           ],
           "anchorOverride": null,
@@ -6897,17 +6880,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#89c470"
+              "defaultPalette": "#6fae52"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#fec6d5"
+              "defaultPalette": "#f2b6c6"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#5e8a4a"
+              "defaultPalette": "#46752f"
             }
           ],
           "anchorOverride": null,
@@ -6936,12 +6919,12 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#76d5ae"
+              "defaultPalette": "#5fc9a0"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#cdf8e5"
+              "defaultPalette": "#c8f7e3"
             }
           ],
           "anchorOverride": null,
@@ -6980,12 +6963,12 @@
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#e67570"
+              "defaultPalette": "#b03a3a"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#eee3ca"
+              "defaultPalette": "#efe3c8"
             }
           ],
           "anchorOverride": null,
@@ -7014,17 +6997,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#f5816e"
+              "defaultPalette": "#d95f4c"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#f5efe1"
+              "defaultPalette": "#f6efe0"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#e2d5bb"
+              "defaultPalette": "#e3d5b8"
             }
           ],
           "anchorOverride": null,
@@ -7053,12 +7036,12 @@
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#e07570"
+              "defaultPalette": "#a83a3a"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#daa952"
+              "defaultPalette": "#d9a441"
             }
           ],
           "anchorOverride": null,
@@ -7086,7 +7069,7 @@
             {
               "region": "line",
               "svgClass": "region-line",
-              "defaultPalette": "#54404c"
+              "defaultPalette": "#33303b"
             }
           ],
           "anchorOverride": null,
@@ -7114,7 +7097,7 @@
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#daa952"
+              "defaultPalette": "#d9a441"
             }
           ],
           "anchorOverride": null,
@@ -7143,17 +7126,17 @@
             {
               "region": "fur",
               "svgClass": "region-fur",
-              "defaultPalette": "#76d5ae"
+              "defaultPalette": "#5fc9a0"
             },
             {
               "region": "accent",
               "svgClass": "region-accent",
-              "defaultPalette": "#cdf8e5"
+              "defaultPalette": "#c8f7e3"
             },
             {
               "region": "detail",
               "svgClass": "region-detail",
-              "defaultPalette": "#446e5b"
+              "defaultPalette": "#24523f"
             }
           ],
           "anchorOverride": null,

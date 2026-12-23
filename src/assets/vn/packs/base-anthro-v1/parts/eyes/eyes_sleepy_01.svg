@@ -1,16 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-iris{fill:var(--region-iris,#4f7fd0)}.region-pupil{fill:var(--region-pupil,#2c2440)}.region-line{fill:none;stroke:var(--region-line,#5a4450);stroke-width:14;stroke-linecap:round;stroke-linejoin:round}</style>
-  <!-- Sleepy eyes -->
-  <path class="region-iris" d="M396 341.4L492 341.4Q496 392.8 444 400.8Q392 392.8 396 341.4Z"/>
-  <circle class="region-pupil" cx="444" cy="362.8" r="17"/>
-  <circle fill="#ffffff" cx="427" cy="355.7" r="10"/>
-  <circle fill="#ffffff" cx="460" cy="380.6" r="5.5"/>
-  <path class="region-line" d="M389 341.4Q436 333.5 499 341.4"/>
-  <path class="region-line" d="M408 313.7Q444 304.4 480 313.7"/>
-  <path class="region-iris" d="M532 341.4L628 341.4Q632 392.8 580 400.8Q528 392.8 532 341.4Z"/>
-  <circle class="region-pupil" cx="580" cy="362.8" r="17"/>
-  <circle fill="#ffffff" cx="563" cy="355.7" r="10"/>
-  <circle fill="#ffffff" cx="596" cy="380.6" r="5.5"/>
-  <path class="region-line" d="M635 341.4Q588 333.5 525 341.4"/>
-  <path class="region-line" d="M544 313.7Q580 304.4 616 313.7"/>
+  <style>.region-iris{fill:var(--region-iris,#3a78c2)}.region-line{fill:none;stroke:var(--region-line,#4a3526);stroke-width:14;stroke-linecap:round;stroke-linejoin:round}</style>
+  <!-- sleepy: lids half down -->
+  <path class="region-iris" d="M 402 306 L 478 306 Q 474 338 440 340 Q 406 338 402 306 Z"/>
+  <path class="region-iris" d="M 622 306 L 546 306 Q 550 338 584 340 Q 618 338 622 306 Z"/>
+  <path class="region-line" d="M 482 304 L 398 304"/>
+  <path class="region-line" d="M 542 304 L 626 304"/>
 </svg>

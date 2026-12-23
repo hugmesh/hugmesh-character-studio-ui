@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-line{fill:none;stroke:var(--region-line,#54404c);stroke-width:17;stroke-linecap:round;stroke-linejoin:round}</style>
-  <!-- Sad brows -->
-  <path class="region-line" d="M403 240Q434 214 465 208"/>
-  <path class="region-line" d="M621 240Q590 214 559 208"/>
+  <style>.region-line{fill:none;stroke:var(--region-line,#4a3526);stroke-width:16;stroke-linecap:round}</style>
+  <!-- Sad brows: inner ends tilted up toward the center, worried slope -->
+  <path class="region-line" d="M406 266 Q444 258 480 240"/>
+  <path class="region-line" d="M544 240 Q580 258 618 266"/>
 </svg>

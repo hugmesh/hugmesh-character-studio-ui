@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-accent{fill:var(--region-accent,#e9eef2)}.region-detail{fill:var(--region-detail,#4d4f63)}</style>
+  <style>.region-accent{fill:var(--region-accent,#e8eef2)}.region-detail{fill:var(--region-detail,#2f3a45)}</style>
   <!-- Countershade marking: broad pale ventral panel from throat to hips with notched shoulder boundary, small transition speckles along each edge -->
-  <path class="region-accent" d="M512 456Q553.9 457.7 582.1 483.9Q590 492 583.6 498.9Q580.4 505.9 588.8 513.9Q608.6 534.8 622 576.6Q630.8 642.7 619.8 674Q602.2 714 512 722.7Q421.8 714 404.2 674Q393.2 642.7 402 576.6Q415.4 534.8 435.2 513.9Q443.6 505.9 440.4 498.9Q434 492 441.9 483.9Q470.1 457.7 512 456Z"/>
-  <circle class="region-detail" cx="443.7" cy="527.8" r="7.6"/>
-  <circle class="region-detail" cx="580.3" cy="527.8" r="7.6"/>
-  <circle class="region-detail" cx="421.8" cy="574.8" r="6.9"/>
-  <circle class="region-detail" cx="602.2" cy="574.8" r="6.9"/>
-  <circle class="region-detail" cx="430.6" cy="632.2" r="6.9"/>
-  <circle class="region-detail" cx="593.4" cy="632.2" r="6.9"/>
+  <path class="region-accent" d="M512 456 Q560 458 590 492 Q576 502 588 516 Q604 540 612 588 Q620 664 610 700 Q594 746 512 756 Q430 746 414 700 Q404 664 412 588 Q420 540 436 516 Q448 502 434 492 Q464 458 512 456 Z"/>
+  <circle class="region-detail" cx="446" cy="532" r="8"/>
+  <circle class="region-detail" cx="578" cy="532" r="8"/>
+  <circle class="region-detail" cx="430" cy="586" r="7"/>
+  <circle class="region-detail" cx="594" cy="586" r="7"/>
+  <circle class="region-detail" cx="438" cy="652" r="7"/>
+  <circle class="region-detail" cx="586" cy="652" r="7"/>
 </svg>

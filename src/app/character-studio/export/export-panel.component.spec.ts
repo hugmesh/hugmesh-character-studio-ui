@@ -88,13 +88,13 @@ describe('ExportPanelComponent — export fidelity + status mapping', () => {
     // arg, dropping the on-screen expression layers from the export.
     const composeSpy = spyOn(rig, 'compose').and.rejectWith(new Error('stop-before-raster'));
     await component.download();
-    expect(composeSpy).toHaveBeenCalledOnceWith(state.character()!, pack, { eyes: 'eyes_happy' }, jasmine.objectContaining({ omit: [] }));
+    expect(composeSpy).toHaveBeenCalledOnceWith(state.character()!, pack, { eyes: 'eyes_happy' });
   });
 
   it('setAsAvatar() composes with the active expression slots (WYSIWYG — would-have-caught)', async () => {
     const composeSpy = spyOn(rig, 'compose').and.rejectWith(new Error('stop-before-raster'));
     await component.setAsAvatar();
-    expect(composeSpy).toHaveBeenCalledOnceWith(state.character()!, pack, { eyes: 'eyes_happy' }, jasmine.objectContaining({ omit: [] }));
+    expect(composeSpy).toHaveBeenCalledOnceWith(state.character()!, pack, { eyes: 'eyes_happy' });
   });
 
   it('maps a successful avatar write to the success status', async () => {

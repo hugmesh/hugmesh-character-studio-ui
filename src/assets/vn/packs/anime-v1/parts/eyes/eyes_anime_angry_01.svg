@@ -1,16 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-iris{fill:var(--region-iris,#8d78dd)}.region-pupil{fill:var(--region-pupil,#2c2440)}.region-line{fill:none;stroke:var(--region-line,#5a4450);stroke-width:15;stroke-linecap:round;stroke-linejoin:round}</style>
-  <!-- Angry eyes, low on the face -->
-  <path fill="#ffffff" d="M389.8 314.8L492.2 346Q484.2 396.4 442 400Q389.8 388 389.8 314.8Z"/>
-  <path class="region-iris" d="M399.8 316L484.2 343.6Q484.2 391.6 442 396.4Q393.8 385.6 399.8 316Z"/>
-  <circle class="region-pupil" cx="446" cy="361.6" r="14.5"/>
-  <circle fill="#ffffff" cx="427.9" cy="353.2" r="8.8"/>
-  <circle fill="#ffffff" cx="454.3" cy="380.8" r="4.8"/>
-  <path class="region-line" d="M393 308.8Q434 322 491 344.8"/>
-  <path fill="#ffffff" d="M634.2 314.8L531.8 346Q539.8 396.4 582 400Q634.2 388 634.2 314.8Z"/>
-  <path class="region-iris" d="M624.2 316L539.8 343.6Q539.8 391.6 582 396.4Q630.2 385.6 624.2 316Z"/>
-  <circle class="region-pupil" cx="578" cy="361.6" r="14.5"/>
-  <circle fill="#ffffff" cx="567.9" cy="353.2" r="8.8"/>
-  <circle fill="#ffffff" cx="594.3" cy="380.8" r="4.8"/>
-  <path class="region-line" d="M631 308.8Q590 322 533 344.8"/>
+  <style>.region-iris{fill:var(--region-iris,#b3452e)}.region-detail{fill:var(--region-detail,#2b2438)}.region-line{fill:none;stroke:var(--region-line,#3b3441);stroke-width:18;stroke-linecap:round}</style>
+  <!-- Angry anime eyes: hard glare, lids slashing down toward the nose, narrowed iris and tight pupil -->
+  <ellipse fill="#ffffff" cx="440" cy="316" rx="44" ry="42"/>
+  <ellipse fill="#ffffff" cx="584" cy="316" rx="44" ry="42"/>
+  <ellipse class="region-iris" cx="440" cy="320" rx="28" ry="36"/>
+  <ellipse class="region-iris" cx="584" cy="320" rx="28" ry="36"/>
+  <ellipse class="region-detail" cx="440" cy="324" rx="11" ry="18"/>
+  <ellipse class="region-detail" cx="584" cy="324" rx="11" ry="18"/>
+  <circle fill="#ffffff" cx="428" cy="304" r="7"/>
+  <circle fill="#ffffff" cx="572" cy="304" r="7"/>
+  <path class="region-line" d="M394 256 q52 2 90 38"/>
+  <path class="region-line" d="M630 256 q-52 2 -90 38"/>
+  <path class="region-line" d="M394 256 l-14 -8"/>
+  <path class="region-line" d="M630 256 l14 -8"/>
+  <path class="region-line" d="M406 358 q26 8 50 2"/>
+  <path class="region-line" d="M618 358 q-26 8 -50 2"/>
 </svg>

@@ -1,22 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-skin{fill:var(--region-skin,#fbdcc6)}.region-accent{fill:var(--region-accent,#b3a0dd)}.region-detail{fill:var(--region-detail,#7c69a8)}.region-line{fill:none;stroke:var(--region-line,#5a4450);stroke-width:9;stroke-linecap:round;stroke-linejoin:round}</style>
-  <!-- Hoodie with a big pocket, and trousers -->
-  <path class="region-detail" d="M418 726L424 846Q426 866 466 866L500 866L508 736Z"/>
-  <path class="region-detail" d="M606 726L600 846Q598 866 558 866L524 866L516 736Z"/>
-  <path class="region-accent" d="M424 844Q396 852 392 878Q392 898 424 898L484 898Q504 898 504 876L502 844Z"/>
-  <path class="region-accent" d="M600 844Q628 852 632 878Q632 898 600 898L540 898Q520 898 520 876L522 844Z"/>
-  <circle class="region-skin" cx="364" cy="716" r="25"/>
-  <circle class="region-skin" cx="660" cy="716" r="25"/>
-  <path class="region-skin" d="M476 480L548 480L552 560Q512 584 472 560Z"/>
-  <path class="region-accent" d="M440 552Q396 556 376 612Q352 668 342 704Q344 728 370 730Q392 728 398 706Q414 660 438 632Z"/>
-  <path class="region-accent" d="M584 552Q628 556 648 612Q672 668 682 704Q680 728 654 730Q632 728 626 706Q610 660 586 632Z"/>
-  <path class="region-accent" d="M452 540Q512 566 572 540Q606 552 610 610Q612 690 624 754Q512 790 400 754Q412 690 414 610Q418 552 452 540Z"/>
-  <path class="region-accent" d="M412 566Q430 508 512 504Q594 508 612 566Q572 606 512 608Q452 606 412 566Z"/>
-  <path class="region-detail" d="M440 560Q466 530 512 528Q558 530 584 560Q554 584 512 586Q470 584 440 560Z"/>
-  <path class="region-detail" d="M460 676L564 676Q584 706 588 742Q512 758 436 742Q440 706 460 676Z"/>
-  <path class="region-detail" d="M340 696Q366 714 400 702L396 724Q364 736 338 718Z"/>
-  <path class="region-detail" d="M684 696Q658 714 624 702L628 724Q660 736 686 718Z"/>
-  <path class="region-line" d="M492 602L490 648M532 602L534 648"/>
-  <path class="region-line" d="M432 640Q424 668 424 704"/>
-  <path class="region-line" d="M592 640Q600 668 600 704"/>
+  <style>.region-skin{fill:var(--region-skin,#f2c9a8)}.region-accent{fill:var(--region-accent,#8a76b8)}.region-detail{fill:var(--region-detail,#5c4a85)}</style>
+  <!-- Anime body C: androgynous silhouette, cozy hoodie (accent) with bunched hood, kangaroo pocket + drawstrings (detail), skin hands -->
+  <path class="region-skin" d="M478 458 h68 v60 q-34 18 -68 0 z"/>
+  <ellipse class="region-skin" cx="388" cy="748" rx="20" ry="23"/>
+  <ellipse class="region-skin" cx="636" cy="748" rx="20" ry="23"/>
+  <path class="region-accent" d="M430 548 Q470 530 512 532 Q554 530 594 548 Q632 562 640 600 L652 700 Q654 726 644 734 Q630 740 622 728 L606 664 L608 744 Q560 764 512 764 Q464 764 416 744 L418 664 L402 728 Q394 740 380 734 Q370 726 372 700 L384 600 Q392 562 430 548 Z"/>
+  <path class="region-accent" d="M420 560 Q436 508 512 504 Q588 508 604 560 Q570 588 512 590 Q454 588 420 560 Z"/>
+  <path class="region-detail" d="M446 552 Q478 522 512 520 Q546 522 578 552 Q548 574 512 576 Q476 574 446 552 Z"/>
+  <path class="region-detail" d="M490 588 h10 l4 54 h-10 z"/>
+  <path class="region-detail" d="M524 588 h10 l-4 54 h-10 z"/>
+  <path class="region-detail" d="M462 668 L562 668 L576 734 Q512 748 448 734 Z"/>
+  <path class="region-detail" d="M374 700 L402 694 L400 716 L376 722 Z"/>
+  <path class="region-detail" d="M650 700 L622 694 L624 716 L648 722 Z"/>
 </svg>

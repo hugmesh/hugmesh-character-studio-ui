@@ -1,5 +1,4 @@
 import { CURATED_COLORS, randomizeCharacter } from './randomize';
-import { cleanLife } from '../rig/life';
 import { PartManifest } from '../models/vn-manifest';
 
 /**
@@ -221,15 +220,6 @@ describe('randomizeCharacter', () => {
       expect(c.slots['body']).withContext(`seed ${seed}`).toBe('body-canid');
       expect(c.slots['saddle']).withContext(`seed ${seed}`).toBe('saddle-equine');
     }
-  });
-
-  it('sometimes adds hops, hearts, sparkles and something to hold', () => {
-    const lives = Array.from({ length: 60 }, (_, seed) => randomizeCharacter(pack, seededRng(seed)).life!);
-    for (const life of lives) {
-      expect(cleanLife(life)).toEqual(life);
-    }
-    expect(lives.some(l => l.holding)).toBeTrue();
-    expect(lives.some(l => !l.holding)).toBeTrue();
   });
 
   it('returns a well-formed character for the pack', () => {

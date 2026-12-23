@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-fur{fill:var(--region-fur,#ebe5d9)}.region-accent{fill:var(--region-accent,#f0b9bd)}.region-detail{fill:var(--region-detail,#524953)}</style>
+  <style>.region-fur{fill:var(--region-fur,#ece5d8)}.region-accent{fill:var(--region-accent,#d99fa4)}.region-detail{fill:var(--region-detail,#3a332e)}</style>
   <!-- Cow head: rounded skull with a small forelock, short side-sticking ears, big broad pink muzzle with oval nostrils -->
-  <g class="ear-l"><path class="region-fur" d="M329.4 197.6Q255.1 188.9 206.4 220.6Q196 228 205.8 235.5Q253.7 269.1 332.9 260.3Q350 258 354.7 244.5Q358.4 228.3 352.5 212.8Q346 200 329.4 197.6Z"/><path class="region-detail" d="M330.9 212.9Q280 208.7 240.3 224.5Q228 230 240.4 235.8Q281.7 252.8 333.2 245.7Q344 244 343.3 233.8L342.7 224.2Q342 214 330.9 212.9Z"/></g>
-  <g class="ear-r"><path class="region-fur" d="M694.6 197.6Q768.9 188.9 817.6 220.6Q828 228 818.2 235.5Q770.3 269.1 691.1 260.3Q674 258 669.3 244.5Q665.6 228.3 671.5 212.8Q678 200 694.6 197.6Z"/><path class="region-detail" d="M693.1 212.9Q744 208.7 783.7 224.5Q796 230 783.6 235.8Q742.3 252.8 690.8 245.7Q680 244 680.7 233.8L681.3 224.2Q682 214 693.1 212.9Z"/></g>
+  <path class="region-fur" d="M346 200 Q252 184 196 228 Q250 274 350 258 Q364 228 346 200 Z"/>
+  <path class="region-fur" d="M678 200 Q772 184 828 228 Q774 274 674 258 Q660 228 678 200 Z"/>
+  <path class="region-detail" d="M342 214 Q276 206 228 230 Q278 256 344 244 Z"/>
+  <path class="region-detail" d="M682 214 Q748 206 796 230 Q746 256 680 244 Z"/>
   <circle class="region-fur" cx="512" cy="330" r="200"/>
-  <path class="region-fur" d="M473.3 131.2Q512 104.8 550.7 131.2Q562 140 552.4 152.2Q535.2 170.9 512 174Q488.8 170.9 471.6 152.2Q462 140 473.3 131.2Z"/>
-  <path class="region-accent" d="M444.3 383.9Q512 366.1 579.7 383.9Q594 388 600.7 401.7Q612 428.3 611.2 455.8Q610 470 600.4 480.1Q566.1 512.5 512 516Q457.9 512.5 423.6 480.1Q414 470 412.8 455.8Q412 428.3 423.3 401.7Q430 388 444.3 383.9Z"/>
+  <path class="region-fur" d="M462 140 Q512 96 562 140 Q542 170 512 174 Q482 170 462 140 Z"/>
+  <path class="region-accent" d="M430 388 Q512 362 594 388 Q616 428 610 470 Q574 512 512 516 Q450 512 414 470 Q408 428 430 388 Z"/>
   <ellipse class="region-detail" cx="468" cy="440" rx="13" ry="17"/>
   <ellipse class="region-detail" cx="556" cy="440" rx="13" ry="17"/>
-  <ellipse fill="#f2a0b3" opacity="0.55" cx="374" cy="404" rx="32" ry="18"/>
-  <ellipse fill="#f2a0b3" opacity="0.55" cx="650" cy="404" rx="32" ry="18"/>
 </svg>

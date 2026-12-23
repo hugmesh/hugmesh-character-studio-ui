@@ -1,13 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-fur{fill:var(--region-fur,#d5c29e)}.region-accent{fill:var(--region-accent,#f2e9d5)}.region-detail{fill:var(--region-detail,#8e775f)}</style>
+  <style>.region-fur{fill:var(--region-fur,#cdb891)}.region-accent{fill:var(--region-accent,#f0e6d0)}.region-detail{fill:var(--region-detail,#7a6248)}</style>
   <!-- Moth head: round fuzzy skull with crown tuft, thick jagged cream ruff wrapping the cheeks and chin, slim feathery antennae with barbs (detail) -->
-  <g class="ear-l"><path class="region-detail" d="M463.4 173.4Q426 119.9 385.8 76.4Q376 66 380.9 77Q401.9 122.6 442.8 182.5Q448 190 454.8 186.6L461.2 183.4Q468 180 463.4 173.4Z"/><path class="region-detail" d="M410.6 111.9L392.6 100.2Q380 92 389.6 103.6L420.8 141.4Q428 150 425.3 139.1L422.7 128.9Q420 118 410.6 111.9Z"/><path class="region-detail" d="M439.2 153.1L424.2 144.8Q412 138 421.7 148.1L451 178.7Q458 186 454.6 176.5L451.4 167.5Q448 158 439.2 153.1Z"/></g>
-  <g class="ear-r"><path class="region-detail" d="M560.6 173.4Q598 119.9 638.2 76.4Q648 66 643.1 77Q622.1 122.6 581.2 182.5Q576 190 569.2 186.6L562.8 183.4Q556 180 560.6 173.4Z"/><path class="region-detail" d="M613.4 111.9L631.4 100.2Q644 92 634.4 103.6L603.2 141.4Q596 150 598.7 139.1L601.3 128.9Q604 118 613.4 111.9Z"/><path class="region-detail" d="M584.8 153.1L599.8 144.8Q612 138 602.3 148.1L573 178.7Q566 186 569.4 176.5L572.6 167.5Q576 158 584.8 153.1Z"/></g>
+  <path class="region-detail" d="M468 180 Q424 116 376 66 Q398 118 448 190 Z"/>
+  <path class="region-detail" d="M420 118 L380 92 L428 150 Z"/>
+  <path class="region-detail" d="M448 158 L412 138 L458 186 Z"/>
+  <path class="region-detail" d="M556 180 Q600 116 648 66 Q626 118 576 190 Z"/>
+  <path class="region-detail" d="M604 118 L644 92 L596 150 Z"/>
+  <path class="region-detail" d="M576 158 L612 138 L566 186 Z"/>
   <circle class="region-fur" cx="512" cy="330" r="200"/>
-  <path class="region-fur" d="M480.1 132.3Q512 105.7 543.9 132.3Q554 142 540.7 136.1Q512 125.9 483.3 136.1Q470 142 480.1 132.3Z"/>
-  <path class="region-fur" d="M323.2 256.8Q304.4 241.4 292.7 222.4Q286 210 300.3 215.4Q323.5 225.3 342.1 240.8Q348 246 341.9 251.4L336.1 256.6Q330 262 323.2 256.8Z"/>
-  <path class="region-fur" d="M700.8 256.8Q719.6 241.4 731.3 222.4Q738 210 723.7 215.4Q700.5 225.3 681.9 240.8Q676 246 682.1 251.4L687.9 256.6Q694 262 700.8 256.8Z"/>
-  <path class="region-accent" d="M347.3 407.8L358.7 422.2Q368 434 353.5 437.8L336.5 442.2Q322 446 333.9 455.2L354.9 471.4Q366 480 353.8 486.8L342.2 493.2Q330 500 343.2 504.7L372 515Q386 520 375.8 530.9L366.2 541.1Q356 552 370.9 552.9L405.1 555.1Q420 556 413.9 569.6L408.1 582.4Q402 596 416.4 592L453.5 581.5Q466 578 466.7 590.9L467.3 603.1Q468 616 479.4 609.8L498.8 599.2Q512 592 525.2 599.2L544.6 609.8Q556 616 556.7 603.1L557.3 590.9Q558 578 570.5 581.5L607.6 592Q622 596 615.9 582.4L610.1 569.6Q604 556 618.9 555.1L653.1 552.9Q668 552 657.8 541.1L648.2 530.9Q638 520 652 515L680.8 504.7Q694 500 681.8 493.2L670.2 486.8Q658 480 669.1 471.4L690.1 455.2Q702 446 687.5 442.2L670.5 437.8Q656 434 665.3 422.2L676.7 407.8Q686 396 676.2 406.1Q612.1 468.3 512 472Q411.9 468.3 347.8 406.1Q338 396 347.3 407.8Z"/>
-  <ellipse fill="#f2a0b3" opacity="0.55" cx="374" cy="404" rx="32" ry="18"/>
-  <ellipse fill="#f2a0b3" opacity="0.55" cx="650" cy="404" rx="32" ry="18"/>
+  <path class="region-fur" d="M470 142 Q512 96 554 142 Q512 120 470 142 Z"/>
+  <path class="region-fur" d="M330 262 Q300 240 286 210 Q322 222 348 246 Z"/>
+  <path class="region-fur" d="M694 262 Q724 240 738 210 Q702 222 676 246 Z"/>
+  <path class="region-accent" d="M338 396 L368 434 L322 446 L366 480 L330 500 L386 520 L356 552 L420 556 L402 596 L466 578 L468 616 L512 592 L556 616 L558 578 L622 596 L604 556 L668 552 L638 520 L694 500 L658 480 L702 446 L656 434 L686 396 Q620 468 512 472 Q404 468 338 396 Z"/>
 </svg>

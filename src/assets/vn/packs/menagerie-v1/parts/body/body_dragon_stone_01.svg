@@ -1,23 +1,23 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-fur{fill:var(--region-fur,#aaa192)}.region-accent{fill:var(--region-accent,#a1c683)}.region-detail{fill:none;stroke:var(--region-detail,#655d65);stroke-width:9;stroke-linecap:round;stroke-linejoin:round}</style>
+  <style>.region-fur{fill:var(--region-fur,#8a8071)}.region-accent{fill:var(--region-accent,#7da35c)}.region-detail{fill:none;stroke:var(--region-detail,#4d463c);stroke-width:9;stroke-linecap:round;stroke-linejoin:round}</style>
   <!-- Stone dragon body: chunky angular slab torso with boulder shoulders, crack web and moss tufts -->
-  <path class="region-fur" d="M477 458L547 458Q562 458 572.4 468.8L619.7 517.4L664.5 551.8Q676.4 560.9 677.7 575.8L685 665.3L664.6 746.5Q661 761 648.2 768.8L597.8 799.3L426.2 799.3L375.8 768.8Q363 761 359.4 746.5L339 665.3L346.3 575.8Q347.6 560.9 359.5 551.8L404.3 517.4L451.6 468.8Q462 458 477 458Z"/>
-  <path class="region-fur" d="M364.2 523.3L335.3 535.8Q321.6 541.8 324.4 556.5L328.2 575.8Q331 590.5 345.6 586.8L372 580.2Q386.6 576.6 384.4 561.7L380.1 532.2Q378 517.4 364.2 523.3Z"/>
-  <path class="region-fur" d="M659.8 523.3L688.7 535.8Q702.4 541.8 699.6 556.5L695.8 575.8Q693 590.5 678.4 586.8L652 580.2Q637.4 576.6 639.6 561.7L643.9 532.2Q646 517.4 659.8 523.3Z"/>
-  <path class="region-fur" d="M363.6 599.8L342.1 679.9Q339 691.4 349.9 696.1L360.3 700.6Q371.2 705.3 374.4 693.8L394 624.2Q397.6 611.4 387.2 603.1L377.4 595.3Q367 587 363.6 599.8Z"/>
-  <path class="region-fur" d="M660.4 599.8L681.9 679.9Q685 691.4 674.1 696.1L663.7 700.6Q652.8 705.3 649.6 693.8L630 624.2Q626.4 611.4 636.8 603.1L646.6 595.3Q657 587 660.4 599.8Z"/>
-  <path class="region-fur" d="M408.1 775.8L400.3 819.3Q397.6 834.1 412.6 834.1L492.6 834.1Q507.6 834.1 505.8 819.2L500.6 775.9Q498.8 761 483.8 761L425.8 761Q410.8 761 408.1 775.8Z"/>
-  <path class="region-fur" d="M615.9 775.8L623.7 819.3Q626.4 834.1 611.4 834.1L531.4 834.1Q516.4 834.1 518.2 819.2L523.4 775.9Q525.2 761 540.2 761L598.2 761Q613.2 761 615.9 775.8Z"/>
-  <path class="region-fur" d="M396.5 828.9L502.1 828.9C511.2 828.9 518.6 834.7 518.6 841.9L518.6 843.6C518.6 850.9 511.2 856.7 502.1 856.7L396.5 856.7C387.4 856.7 380 850.9 380 843.6L380 841.9C380 834.7 387.4 828.9 396.5 828.9Z"/>
-  <path class="region-fur" d="M521.9 828.9L627.5 828.9C636.6 828.9 644 834.7 644 841.9L644 843.6C644 850.9 636.6 856.7 627.5 856.7L521.9 856.7C512.8 856.7 505.4 850.9 505.4 843.6L505.4 841.9C505.4 834.7 512.8 828.9 521.9 828.9Z"/>
-  <path class="region-accent" d="M349.5 534.8Q376 523.9 395.2 529Q405.3 533.1 405.9 542.9Q403.5 551.7 389.7 557.4Q365.9 566.1 348.9 559.1Q342.4 555.7 341.7 547.8Q342.6 540.5 349.5 534.8Z"/>
-  <path class="region-accent" d="M606.6 689.7Q631.4 679.9 651.5 685.8Q661 689.7 663.6 698.5Q663.5 706.5 652.8 712.3Q630.9 719.5 612 713.5Q604.4 710.5 601.7 703.4Q600.8 696.6 606.6 689.7Z"/>
-  <path class="region-accent" d="M484.5 465.5Q498.2 461 510.2 464.7Q518 468 520 475.7Q519.9 482.7 512 488Q497.1 494.6 483.6 488.9Q478 486 476.2 479.4Q475.8 476.4 476.2 473.7Q478 468 484.5 465.5Z"/>
-  <path class="region-detail" d="M434.8 517.4L462.5 547L452.6 581.8L481.2 607.9"/>
-  <path class="region-detail" d="M462.5 547L492.9 540"/>
-  <path class="region-detail" d="M560 480L583.1 517.4L616.6 533.1"/>
-  <path class="region-detail" d="M388.8 639.2L426.2 658.3L421.8 689.7"/>
-  <path class="region-detail" d="M630.8 604.4L602.2 630.5L608.8 660.1"/>
-  <path class="region-detail" d="M498.8 726.2L520.8 748.8L512 774.9"/>
-  <path class="region-detail" d="M602.2 630.5L628.6 640.9"/>
+  <path class="region-fur" d="M462 458 L562 458 L618 520 L664 570 L672 690 L648 800 L590 844 L434 844 L376 800 L352 690 L360 570 L406 520 Z"/>
+  <path class="region-fur" d="M380 520 L330 548 L344 604 L398 588 Z"/>
+  <path class="region-fur" d="M644 520 L694 548 L680 604 L626 588 Z"/>
+  <path class="region-fur" d="M380 600 L352 720 L384 736 L408 628 Z"/>
+  <path class="region-fur" d="M644 600 L672 720 L640 736 L616 628 Z"/>
+  <path class="region-fur" d="M420 800 L408 884 L508 884 L500 800 Z"/>
+  <path class="region-fur" d="M604 800 L616 884 L516 884 L524 800 Z"/>
+  <rect class="region-fur" x="392" y="878" width="126" height="32" rx="15"/>
+  <rect class="region-fur" x="506" y="878" width="126" height="32" rx="15"/>
+  <path class="region-accent" d="M356 540 q30 -16 54 -2 q8 18 -10 28 q-26 12 -46 -2 q-6 -14 2 -24 z"/>
+  <path class="region-accent" d="M598 718 q28 -14 50 0 q8 16 -8 26 q-24 10 -44 -2 q-6 -12 2 -24 z"/>
+  <path class="region-accent" d="M478 468 q22 -10 40 0 q6 12 -6 20 q-18 8 -34 -2 q-4 -10 0 -18 z"/>
+  <path class="region-detail" d="M436 520 l30 34 l-8 40 l26 30"/>
+  <path class="region-detail" d="M466 554 l28 -8"/>
+  <path class="region-detail" d="M560 480 l22 40 l30 18"/>
+  <path class="region-detail" d="M400 660 l34 22 l-4 36"/>
+  <path class="region-detail" d="M620 620 l-26 30 l6 34"/>
+  <path class="region-detail" d="M500 760 l20 26 l-8 30"/>
+  <path class="region-detail" d="M594 650 l24 12"/>
 </svg>

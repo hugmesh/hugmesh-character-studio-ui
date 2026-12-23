@@ -43,38 +43,6 @@ describe('StickerMakerComponent', () => {
     }
   });
 
-  it('makes moving ones that play in a loop, trimmed as one picture', async () => {
-    const { maker } = await create();
-    const canvas = document.createElement('canvas');
-    canvas.width = canvas.height = 64;
-    const ctx = canvas.getContext('2d')!;
-    async function* frames() {
-      for (const y of [4, 20]) {
-        ctx.clearRect(0, 0, 64, 64);
-        ctx.fillRect(16, y, 32, 32);
-        yield canvas;
-      }
-    }
-    spyOn(TestBed.inject(CharacterShotService), 'frames').and.callFake(frames);
-    maker.outline.set(false);
-    maker.moving.set(true);
-    await maker.makeAll();
-    const [tile] = maker.tiles();
-    const decoder = new ImageDecoder({ data: await tile.blob.arrayBuffer(), type: 'image/png' });
-    await decoder.tracks.ready;
-    await decoder.completed;
-    expect(decoder.tracks.selectedTrack!.frameCount).toBe(2);
-    const tops: number[] = [];
-    for (const frameIndex of [0, 1]) {
-      const { image } = await decoder.decode({ frameIndex });
-      const c = new OffscreenCanvas(image.displayWidth, image.displayHeight).getContext('2d')!;
-      c.drawImage(image, 0, 0);
-      const column = c.getImageData(image.displayWidth / 2, 0, 1, image.displayHeight).data;
-      tops.push(column.findIndex((v, i) => i % 4 === 3 && v > 128) / 4);
-    }
-    expect(tops[1] - tops[0]).withContext('the square moved down inside the sticker').toBeGreaterThan(60);
-  });
-
   it('says when the character changed since, but not when only another expression is on show', async () => {
     const { maker, state } = await create();
     await maker.makeAll();
