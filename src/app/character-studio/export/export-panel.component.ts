@@ -1,7 +1,8 @@
 import { Component, inject, input, signal } from '@angular/core';
 import { CharacterStateService } from '../services/character-state.service';
-import { CharacterShotService } from '../services/character-shot.service';
+import { SvgRigService } from '../services/svg-rig.service';
 import { CharacterBffService, PlatformResult } from '../services/character-bff.service';
+import { svgToPngBlob } from '../util/svg-export.util';
 import { PartManifest } from '../models/vn-manifest';
 
 /**
@@ -21,7 +22,7 @@ export class ExportPanelComponent {
   readonly pack = input.required<PartManifest>();
 
   protected readonly state = inject(CharacterStateService);
-  private readonly shots = inject(CharacterShotService);
+  private readonly rig = inject(SvgRigService);
   private readonly bff = inject(CharacterBffService);
 
   readonly status = signal('');
@@ -38,13 +39,18 @@ export class ExportPanelComponent {
     void this.bff.canOpenOwncast().then((ok) => this.canGoLive.set(ok));
   }
 
-  /** What the preview shows, expression included. */
   private async composePng(): Promise<Blob> {
-    const def = this.state.shownCharacter();
+    const def = this.state.character();
     if (!def) {
       throw new Error('no character');
     }
-    return this.shots.shot(def, this.pack(), this.state.activeExpressionSlots(), 'full');
+    // WYSIWYG: compose with the SAME active expression overrides the live preview
+    // uses — studio-canvas binds [expressionSlots]="state.activeExpressionSlots()".
+    // Omitting them here (the pre-fix bug) made the download / uploaded avatar drop
+    // the on-screen expression layers, so what the user saw was NOT what they
+    // exported. Passing them makes the exported PNG byte-identical to the preview.
+    const svg = await this.rig.compose(def, this.pack(), this.state.activeExpressionSlots());
+    return svgToPngBlob(svg, 512);
   }
 
   async download(): Promise<void> {

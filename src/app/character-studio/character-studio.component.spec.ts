@@ -3,7 +3,6 @@ import { AUTOSAVE_DEBOUNCE_MS, CharacterStudioComponent } from './character-stud
 import { AssetManifestService } from './services/asset-manifest.service';
 import { CharacterBffService } from './services/character-bff.service';
 import { CharacterStateService } from './services/character-state.service';
-import { LocalCopyService } from './services/local-copy.service';
 import { SvgRigService } from './services/svg-rig.service';
 import { PartManifest } from './models/vn-manifest';
 import { VnCharacter } from './models/vn-character';
@@ -102,10 +101,7 @@ describe('CharacterStudioComponent — character persistence wiring', () => {
     defaultExpression: 'neutral',
   };
 
-  afterEach(() => new LocalCopyService().clear());
-
   beforeEach(async () => {
-    new LocalCopyService().clear();
     await TestBed.configureTestingModule({ imports: [CharacterStudioComponent] }).compileComponents();
     assets = TestBed.inject(AssetManifestService);
     bff = TestBed.inject(CharacterBffService);
@@ -285,49 +281,8 @@ describe('CharacterStudioComponent — character persistence wiring', () => {
     expect(saveSpy).toHaveBeenCalledTimes(1);
   }));
 
-  it('keeps the character in this browser when the server refuses it, and finds it again', fakeAsync(() => {
-    saveSpy.and.rejectWith(new Error('saveDefinition 404'));
-    const component = create();
-    editAndSettle(() => state.setSlot('body', 'body_1'));
-    expect(component.saveState()).toBe('local');
-    fixture.detectChanges();
-    const indicator = fixture.nativeElement.querySelector('[data-testid="cs-autosave"]') as HTMLElement;
-    expect(indicator.textContent).toContain('Saved in this browser only.');
-    fixture.destroy();
-    loadActiveSpy.and.rejectWith(new Error('loadActive 404'));
-    create();
-    expect(state.character()!.slots['body']).toBe('body_1');
-    // Once the server takes it, the browser's copy is gone.
-    saveSpy.and.resolveTo();
-    editAndSettle(() => state.setPalette('fur', '#00ff00'));
-    expect(TestBed.inject(LocalCopyService).load()).toBeNull();
-  }));
-
-  it('prefers what the server holds to the copy in this browser', fakeAsync(() => {
-    TestBed.inject(LocalCopyService).save({ ...savedA, name: 'Older, local' });
-    loadActiveSpy.and.resolveTo(savedA);
-    create();
-    expect(state.character()!.name).toBe(savedA.name);
-  }));
-
-  it('shows one tab at a time without tearing the others down', fakeAsync(() => {
-    create();
-    const el = fixture.nativeElement as HTMLElement;
-    const hidden = (selector: string) => el.querySelector(selector)!.closest('[hidden]') !== null;
-    expect(hidden('hug-part-picker')).toBeFalse();
-    expect(hidden('hug-sticker-maker')).toBeTrue();
-    const list = el.querySelector('[role="tablist"]')!;
-    list.dispatchEvent(new KeyboardEvent('keydown', { key: 'End' }));
-    list.dispatchEvent(new KeyboardEvent('keydown', { key: 'ArrowLeft' }));
-    fixture.detectChanges();
-    expect(hidden('hug-part-picker')).toBeTrue();
-    expect(hidden('hug-sticker-maker')).toBeFalse();
-    expect(el.querySelector('[role="tabpanel"]')!.getAttribute('aria-labelledby')).toBe('cs-tab-stickers');
-  }));
-
   it('reports a failed autosave honestly and retries on the next edit', fakeAsync(() => {
     saveSpy.and.rejectWith(new Error('saveDefinition 500'));
-    spyOn(TestBed.inject(LocalCopyService), 'save').and.returnValue(false);
     const component = create();
     editAndSettle(() => state.setSlot('body', 'body_1'));
     expect(component.saveState()).toBe('error');

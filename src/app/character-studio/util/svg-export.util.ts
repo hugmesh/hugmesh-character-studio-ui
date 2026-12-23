@@ -9,9 +9,7 @@
  * raw user input.
  */
 export async function svgToPngBlob(svg: string, size = 512): Promise<Blob> {
-  // A size of its own: some browsers draw nothing for an SVG that has only a viewBox.
-  const sized = svg.replace(/^<svg /, `<svg width="${size}" height="${size}" `);
-  const url = `data:image/svg+xml;utf8,${encodeURIComponent(sized)}`;
+  const url = `data:image/svg+xml;utf8,${encodeURIComponent(svg)}`;
   const img = new Image();
   img.width = size;
   img.height = size;

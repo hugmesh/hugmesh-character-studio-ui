@@ -4,7 +4,7 @@ import { expect, Page } from '@playwright/test';
  * The data-testid contract the character-studio templates expose. Centralised so
  * a template rename localises to one place (mirrors login-ui's SELECTORS). Dynamic
  * ids (per slot / per part / per region / per expression) are built by the helpers
- * below from the active pack's real ids (the studio opens on srd-taxonomy-v1).
+ * below from the active pack's real ids (base-anthro-v1).
  */
 export const TESTIDS = {
   studio: '[data-testid="cs-studio"]',
@@ -33,23 +33,6 @@ export const TESTIDS = {
   aiStatus: '[data-testid="cs-ai-status"]',
   credits: '[data-testid="cs-credits"]',
 } as const;
-
-/** The studio shows one tab at a time; the others stay in the page, hidden. */
-export type Tab = 'face' | 'body' | 'colours' | 'expressions' | 'stickers' | 'more';
-
-const FACE_TAB_SLOTS = ['head', 'eyes', 'brows', 'mouth', 'ears', 'markings', 'hair', 'feature'];
-
-export async function openTab(page: Page, tab: Tab): Promise<void> {
-  const button = page.locator(`[data-testid="cs-tab-${tab}"]`);
-  await button.click();
-  await expect(button).toHaveAttribute('aria-selected', 'true');
-}
-
-/** Open the tab that holds a slot's parts. */
-export async function openSlot(page: Page, slot: string): Promise<void> {
-  await openTab(page, FACE_TAB_SLOTS.includes(slot) ? 'face' : 'body');
-  await expect(page.locator(slotFieldset(slot))).toBeVisible();
-}
 
 export const partPick = (slot: string, partId: string): string =>
   `[data-testid="cs-part-pick-${slot}-${partId}"]`;
@@ -111,13 +94,11 @@ export async function expectCanvasRestored(page: Page, expected: string): Promis
 
 /** Pick a specific part for a slot (part-picker toggle button). */
 export async function pickPart(page: Page, slot: string, partId: string): Promise<void> {
-  await openSlot(page, slot);
   await page.locator(partPick(slot, partId)).click();
 }
 
 /** Clear an optional slot via its "None" button. */
 export async function pickNone(page: Page, slot: string): Promise<void> {
-  await openSlot(page, slot);
   await page.locator(partNone(slot)).click();
 }
 
@@ -127,7 +108,6 @@ export async function pickNone(page: Page, slot: string): Promise<void> {
  * event the template binds `(input)="onColor(...)"` to.
  */
 export async function setColor(page: Page, region: string, hex: string): Promise<void> {
-  await openTab(page, 'colours');
   await page.locator(palette(region)).evaluate((el, value) => {
     const input = el as HTMLInputElement;
     input.value = value;
@@ -200,8 +180,6 @@ export async function pickEdgePartInEverySlot(page: Page, edge: 'first' | 'last'
   const slots = await fieldsets.count();
   expect(slots, 'the picker should render at least one slot fieldset').toBeGreaterThan(0);
   for (let i = 0; i < slots; i++) {
-    const slot = (await fieldsets.nth(i).getAttribute('data-testid'))!.replace('cs-slot-', '');
-    await openSlot(page, slot);
     const buttons = fieldsets.nth(i).locator('button[data-testid^="cs-part-pick-"]');
     const n = await buttons.count();
     expect(n, `slot #${i} should offer at least one part`).toBeGreaterThan(0);
@@ -248,7 +226,6 @@ export async function drawStroke(page: Page): Promise<void> {
   // (unlike locator.click()), so the surface — which sits well below the fold in the
   // single-column studio layout — must be scrolled into view first, or every pointer
   // event lands outside the viewport and no stroke ever commits.
-  await openTab(page, 'more');
   const surface = page.locator(TESTIDS.drawSurface);
   await surface.scrollIntoViewIfNeeded();
   const box = await surface.boundingBox();

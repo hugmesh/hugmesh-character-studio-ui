@@ -28,11 +28,8 @@ const MAX_PART_ID_LEN = 64;
 const MAX_DISPLAY_NAME_LEN = 48;
 /** Max tint regions per part (most shipped: 4; each becomes a CSS var). */
 const MAX_TINT_REGIONS_PER_PART = 6;
-/** Max expression presets per pack (shipped: 10; each renders a toggle button). */
+/** Max expression presets per pack (shipped: 4; each renders a toggle button). */
 const MAX_EXPRESSIONS_PER_PACK = 16;
-
-/** The expressions the mesh knows (user-bff `StickerExpression`). */
-const MESH_EXPRESSIONS = ['neutral', 'happy', 'sad', 'angry', 'surprised', 'embarrassed', 'thinking', 'wink', 'sleepy', 'smug'];
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const VN = join(__dirname, '..', 'src', 'assets', 'vn');
@@ -102,11 +99,6 @@ for (const entry of index.packs ?? []) {
     }
   }
   console.log('  ✓ all parts exist + tint svgClasses present');
-  for (const [slot, partId] of Object.entries(pack.starter ?? {})) {
-    if (!pack.slots.find((s) => s.slot === slot)?.parts.some((p) => p.id === partId)) {
-      fail(`starter: no part "${partId}" in slot "${slot}"`);
-    }
-  }
 
   // CC-BY: any pack shipping SRD-sourced parts MUST carry the verbatim SRD 5.1
   // attribution (CATALOG-DND-SRD.md §"Required attribution string" / ATTRIBUTION.txt).
@@ -158,12 +150,6 @@ for (const entry of index.packs ?? []) {
           fail(`expression "${ex.id}": slot "${slot}" override partId "${partId}" not found in pack`);
         }
       }
-    }
-    // Stickers are filed under these ten names, and people switch art sets: a
-    // pack with expressions ships them all.
-    const missing = MESH_EXPRESSIONS.filter((id) => !pack.expressions.some((e) => e.id === id));
-    if (missing.length > 0) {
-      fail(`pack has no expression for: ${missing.join(', ')}`);
     }
     console.log(`  ✓ ${pack.expressions.length} expression(s) valid`);
   }

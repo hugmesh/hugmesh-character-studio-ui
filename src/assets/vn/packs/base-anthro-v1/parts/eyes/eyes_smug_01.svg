@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-iris{fill:var(--region-iris,#3a78c2)}.region-line{fill:none;stroke:var(--region-line,#4a3526);stroke-width:14;stroke-linecap:round;stroke-linejoin:round}</style>
-  <!-- smug: slanted half-lids -->
-  <path class="region-iris" d="M 402 286 L 478 298 Q 474 332 440 334 Q 404 328 402 286 Z"/>
-  <path class="region-iris" d="M 622 286 L 546 298 Q 550 332 584 334 Q 620 328 622 286 Z"/>
-  <path class="region-line" d="M 482 298 L 398 284"/>
-  <path class="region-line" d="M 542 298 L 626 284"/>
-</svg>

@@ -1,21 +1,12 @@
 {
   "packId": "srd-taxonomy-v1",
   "version": "2.0.0",
-  "displayName": "SRD Chibi — All Species",
+  "displayName": "SRD Chibi \u2014 All Species",
   "licenseSpdx": "CC-BY-4.0",
   "attribution": "This work includes material taken from the System Reference Document 5.1 (\"SRD 5.1\") by Wizards of the Coast LLC and available at https://dnd.wizards.com/resources/systems-reference-document. The SRD 5.1 is licensed under the Creative Commons Attribution 4.0 International License available at https://creativecommons.org/licenses/by/4.0/legalcode.",
   "canvas": {
     "width": 1024,
     "height": 1024
-  },
-  "starter": {
-    "body": "body_canid_01",
-    "head": "head_canid_01",
-    "tail": "tail_bushy_01",
-    "clothing": "clothing_ranger_01",
-    "eyes": "eyes_round_01",
-    "brows": "brows_neutral_01",
-    "mouth": "mouth_smile_01"
   },
   "slots": [
     {
@@ -5187,7 +5178,7 @@
               "defaultPalette": "#3a78c2"
             },
             {
-              "region": "pupil",
+              "region": "detail",
               "svgClass": "region-detail",
               "defaultPalette": "#33303b"
             },
@@ -5239,7 +5230,7 @@
               "defaultPalette": "#3a78c2"
             },
             {
-              "region": "pupil",
+              "region": "detail",
               "svgClass": "region-detail",
               "defaultPalette": "#33303b"
             },
@@ -5293,7 +5284,7 @@
               "defaultPalette": "#a3cc3f"
             },
             {
-              "region": "pupil",
+              "region": "detail",
               "svgClass": "region-detail",
               "defaultPalette": "#33303b"
             },
@@ -5325,7 +5316,7 @@
               "defaultPalette": "#3a78c2"
             },
             {
-              "region": "pupil",
+              "region": "detail",
               "svgClass": "region-detail",
               "defaultPalette": "#33303b"
             },
@@ -5357,7 +5348,7 @@
               "defaultPalette": "#3a78c2"
             },
             {
-              "region": "pupil",
+              "region": "detail",
               "svgClass": "region-detail",
               "defaultPalette": "#33303b"
             },
@@ -5388,7 +5379,7 @@
               "defaultPalette": "#3a78c2"
             },
             {
-              "region": "pupil",
+              "region": "detail",
               "svgClass": "region-detail",
               "defaultPalette": "#33303b"
             },
@@ -5420,7 +5411,7 @@
               "defaultPalette": "#3a78c2"
             },
             {
-              "region": "pupil",
+              "region": "detail",
               "svgClass": "region-detail",
               "defaultPalette": "#33303b"
             },
@@ -5475,7 +5466,7 @@
               "defaultPalette": "#3a78c2"
             },
             {
-              "region": "pupil",
+              "region": "detail",
               "svgClass": "region-detail",
               "defaultPalette": "#33303b"
             }
@@ -5501,7 +5492,7 @@
               "defaultPalette": "#3a78c2"
             },
             {
-              "region": "pupil",
+              "region": "detail",
               "svgClass": "region-detail",
               "defaultPalette": "#33303b"
             },
@@ -5559,7 +5550,7 @@
               "defaultPalette": "#3a78c2"
             },
             {
-              "region": "pupil",
+              "region": "detail",
               "svgClass": "region-detail",
               "defaultPalette": "#33303b"
             },

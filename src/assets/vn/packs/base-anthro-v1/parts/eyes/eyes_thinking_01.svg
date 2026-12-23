@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-iris{fill:var(--region-iris,#3a78c2)}</style>
-  <!-- thinking: looking up and aside -->
-  <ellipse fill="#ffffff" cx="440" cy="302" rx="40" ry="38"/>
-  <ellipse fill="#ffffff" cx="584" cy="302" rx="40" ry="38"/>
-  <ellipse class="region-iris" cx="452" cy="290" rx="26" ry="26"/>
-  <ellipse class="region-iris" cx="596" cy="290" rx="26" ry="26"/>
-</svg>

@@ -2,9 +2,7 @@ import { Injectable } from '@angular/core';
 import { PartDef, PartManifest, SlotDef, TintRegion } from '../models/vn-manifest';
 import { SlotBlend, SlotTransform, VnCharacter, clampSlotTransform, isIdentityTransform } from '../models/vn-character';
 import { VISEME_OPEN_SCALE, Viseme } from '../lipsync/viseme';
-import { Box, boxCenter } from '../rig/rig-fit';
-import { resolveAssetsBase } from './assets-base';
-import { ArtBounds, PartGeometryService } from './part-geometry.service';
+import { Box } from '../rig/rig-fit';
 
 /** The slot whose layer lip-syncs. */
 export const MOUTH_SLOT = 'mouth';
@@ -14,17 +12,6 @@ export interface ComposeOptions {
   viseme?: Viseme;
   /** The chosen mouth's measured bounds on the canvas (PartGeometryService); null = unknown. */
   mouthBox?: Box | null;
-  /** The part of the canvas to show; absent = all of it. */
-  view?: Box | null;
-  /** Slots to leave out, e.g. the backdrop of a sticker. */
-  omit?: readonly string[];
-}
-
-/** One slot's art as chosen: what to draw, and a key that identifies it. */
-export interface SlotArt {
-  key: string;
-  inner: string;
-  regions: TintRegion[];
 }
 
 /** A finite number or 0 — nothing else ever reaches a transform attribute. */
@@ -34,6 +21,7 @@ function num(v: unknown): number {
 function f(v: number): string {
   return String(Math.round(num(v) * 100) / 100);
 }
+import { resolveAssetsBase } from './assets-base';
 
 /**
  * The SVG-DOM compositor (v2). Composes a character's chosen part SVGs into ONE
@@ -69,70 +57,6 @@ function clampBlendT(t: number): number {
   return Number.isFinite(t) ? Math.max(0, Math.min(1, t)) : 0;
 }
 
-/**
- * Each region's colour by its class: the user's choice, else the part's default.
- * The class becomes a selector and a property name and the colour a declaration
- * value, so anything that could break out of either is dropped.
- */
-function coloursOf(regions: TintRegion[] | undefined, palette: Record<string, string>): Map<string, string> {
-  const colours = new Map<string, string>();
-  for (const tr of regions ?? []) {
-    const hex = [palette[tr.region], tr.defaultPalette].find(c => c !== undefined && SAFE_HEX.test(c));
-    if (SAFE_SVG_CLASS.test(tr.svgClass) && hex) {
-      colours.set(tr.svgClass, hex);
-    }
-  }
-  return colours;
-}
-
-function svgDocument(view: Box, vars: Map<string, string>, body: string): string {
-  const varDecls = [...vars].map(([cls, hex]) => `--${cls}:${hex}`).join(';');
-  const ruleDecls = [...vars.keys()].map(cls => `.${cls}{fill:var(--${cls})}`).join('');
-  return (
-    `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${f(view.x)} ${f(view.y)} ${f(view.w)} ${f(view.h)}">` +
-    `<style>:root{${varDecls}}${ruleDecls}</style>${body}</svg>`
-  );
-}
-
-/**
- * Keep a layer's styling to that layer. All parts share a few class names, and
- * in one SVG a `<style>` or a colour reaches every other part: `.region-line` is
- * a wide stroke on brows and a fill on some mouths, `.region-detail` is a pupil
- * here and antlers there. `shared` holds the first colour each class was given;
- * a layer that wants another one carries it itself.
- */
-function isolateLayer(
-  layer: string, index: number, colours: Map<string, string>, shared: Map<string, string>,
-): string {
-  const own: string[] = [];
-  for (const [cls, hex] of colours) {
-    if ((shared.get(cls) ?? hex) !== hex) {
-      own.push(`--${cls}:${hex}`);
-    } else {
-      shared.set(cls, hex);
-    }
-  }
-  const styled = layer.includes('<style');
-  if (!styled && own.length === 0) {
-    return layer;
-  }
-  const body = layer.replace(/<style[^>]*>[^<]*<\/style>/g,
-    css => css.replace(/\.(region-[\w-]+)(?=\s*[{,])/g, `.l${index} .$1`));
-  return `<g class="l${index}"${own.length ? ` style="${own.join(';')}"` : ''}>${body}</g>`;
-}
-
-/** Draw a left/right pair as two halves, moved apart and tilted as mirror images. */
-function spreadPair(inner: string, pair: [Box, Box], gap: number, slant: number, w: number, h: number): string {
-  return pair.map((box, side) => {
-    const out = side === 0 ? -1 : 1;
-    const { x, y } = boxCenter(box);
-    const left = side === 0 ? -w : w / 2;
-    return `<g transform="translate(${f(out * gap)} 0) rotate(${f(-out * slant)} ${f(x)} ${f(y)})">` +
-      `<svg x="${f(left)}" y="${f(-h)}" width="${f(w * 1.5)}" height="${f(h * 3)}"` +
-      ` viewBox="${f(left)} ${f(-h)} ${f(w * 1.5)} ${f(h * 3)}">${inner}</svg></g>`;
-  }).join('');
-}
-
 @Injectable({ providedIn: 'root' })
 export class SvgRigService {
   // Absolute, anchored on this chunk's own URL — a bare 'assets/vn/' resolves
@@ -140,8 +64,6 @@ export class SvgRigService {
   // ./assets-base.
   private readonly assetsBase = resolveAssetsBase();
   private readonly cache = new Map<string, string>();
-
-  constructor(private readonly geometry: PartGeometryService = new PartGeometryService()) {}
 
   /**
    * Build the composite SVG document string for a character.
@@ -168,22 +90,46 @@ export class SvgRigService {
     expressionSlots: Record<string, string> = {},
     opts: ComposeOptions = {},
   ): Promise<string> {
-    const slots = pack.slots.filter(s => !opts.omit?.includes(s.slot)).sort((a, b) => a.zOrder - b.zOrder);
+    const slots = [...pack.slots].sort((a, b) => a.zOrder - b.zOrder);
     const layers: string[] = [];
     const vars = new Map<string, string>();
+
+    const addRegions = (regions: TintRegion[] | undefined) => {
+      for (const tr of regions ?? []) {
+        // The class becomes both a `.<cls>` selector and a `--<cls>` property
+        // name; an unsafe identifier could break out of the rule, so skip it
+        // (an un-selectable class recolors nothing — safe to drop).
+        if (!SAFE_SVG_CLASS.test(tr.svgClass)) {
+          continue;
+        }
+        // The colour becomes a `--<cls>:<value>` declaration value. Prefer the
+        // user palette, fall back to the part default, and reject anything that
+        // is not a bare hex colour (so a value can't terminate the declaration
+        // or inject `url(...)`/`expression(...)`/a new rule). If neither is a
+        // valid hex, drop the region rather than emit an injectable value.
+        const candidate = def.palette[tr.region] ?? tr.defaultPalette;
+        const safeHex = SAFE_HEX.test(candidate)
+          ? candidate
+          : SAFE_HEX.test(tr.defaultPalette)
+            ? tr.defaultPalette
+            : null;
+        if (safeHex === null) {
+          continue;
+        }
+        vars.set(tr.svgClass, safeHex);
+      }
+    };
 
     for (const slot of slots) {
       // Every layer of this slot passes through the rig/viseme wrapper.
       let synthesizeViseme = false;
-      const bounds = await this.boundsFor(slot, def, pack, expressionSlots);
-      const push = (markup: string, regions: TintRegion[] | undefined) => {
-        const layer = isolateLayer(markup, layers.length, coloursOf(regions, def.palette), vars);
-        layers.push(this.wrapSlot(slot, layer, def, pack, opts, synthesizeViseme, bounds));
-      };
+      const push = (markup: string) =>
+        layers.push(this.wrapSlot(slot, markup, def, pack, opts, synthesizeViseme));
       const userPart = def.userParts?.[slot.slot];
       if (userPart) {
         synthesizeViseme = this.wantsViseme(slot, opts);
-        push(`<g>${this.svgInner(userPart.svgInline)}</g>`, userPart.tintRegions);
+        push(`<g>${this.svgInner(userPart.svgInline)}</g>`);
+        addRegions(userPart.tintRegions);
         continue;
       }
       const isExpressionSwap = slot.slot in expressionSlots;
@@ -210,7 +156,8 @@ export class SvgRigService {
         const t = clampBlendT(blend.t);
         if (t >= 1) {
           const inner = await this.partFile(`${this.assetsBase}packs/${def.packId}/${toPart.file}`);
-          push(`<g>${inner}</g>`, toPart.tintRegions);
+          push(`<g>${inner}</g>`);
+          addRegions(toPart.tintRegions);
           continue;
         }
         if (t > 0) {
@@ -218,68 +165,27 @@ export class SvgRigService {
             this.partFile(`${this.assetsBase}packs/${def.packId}/${part.file}`),
             this.partFile(`${this.assetsBase}packs/${def.packId}/${toPart.file}`),
           ]);
-          push(`<g style="opacity:${(1 - t).toFixed(4)}">${fromInner}</g>`, part.tintRegions);
-          push(`<g style="opacity:${t.toFixed(4)}">${toInner}</g>`, toPart.tintRegions);
+          push(`<g style="opacity:${(1 - t).toFixed(4)}">${fromInner}</g>`);
+          push(`<g style="opacity:${t.toFixed(4)}">${toInner}</g>`);
+          addRegions(part.tintRegions);
+          addRegions(toPart.tintRegions);
           continue;
         }
         // t clamped to 0 — falls through to the plain single-part render below.
       }
       const inner = await this.partFile(`${this.assetsBase}packs/${def.packId}/${part.file}`);
-      push(`<g>${inner}</g>`, part.tintRegions);
+      push(`<g>${inner}</g>`);
+      addRegions(part.tintRegions);
     }
 
-    const view = opts.view ?? { x: 0, y: 0, w: pack.canvas.width, h: pack.canvas.height };
-    return svgDocument(view, vars, layers.join(''));
-  }
-
-  /** One part on its own, cropped to its art and in the character's colours. */
-  async thumbnail(pack: PartManifest, part: PartDef, palette: Record<string, string>): Promise<string> {
-    const inner = await this.partMarkup(pack, part);
-    const box = await this.geometry.bboxOf(`${pack.packId}:${part.id}`, inner, pack.canvas);
-    const vars = coloursOf(part.tintRegions, palette);
-    let view: Box = { x: 0, y: 0, w: pack.canvas.width, h: pack.canvas.height };
-    if (box) {
-      const side = Math.max(box.w, box.h) * 1.16;
-      const c = boxCenter(box);
-      view = { x: c.x - side / 2, y: c.y - side / 2, w: side, h: side };
-    }
-    return `data:image/svg+xml;utf8,${encodeURIComponent(svgDocument(view, vars, inner))}`;
-  }
-
-  /** What a slot draws for this character and expression, or null when empty. */
-  async artOf(
-    slotId: string, def: VnCharacter, pack: PartManifest, expressionSlots: Record<string, string> = {},
-  ): Promise<SlotArt | null> {
-    const user = def.userParts?.[slotId];
-    if (user) {
-      return { key: `user:${user.svgInline}`, inner: this.svgInner(user.svgInline), regions: user.tintRegions };
-    }
-    const partId = expressionSlots[slotId] ?? def.slots[slotId];
-    const part = partId ? pack.slots.find(s => s.slot === slotId)?.parts.find(p => p.id === partId) : undefined;
-    return part
-      ? { key: `${pack.packId}:${part.id}`, inner: await this.partMarkup(pack, part), regions: part.tintRegions ?? [] }
-      : null;
-  }
-
-  /** Where a slot's art sits before any adjustment. */
-  async boundsOf(
-    slotId: string, def: VnCharacter, pack: PartManifest, expressionSlots: Record<string, string> = {},
-  ): Promise<ArtBounds | null> {
-    const art = await this.artOf(slotId, def, pack, expressionSlots);
-    return art && this.geometry.boundsOf(art.key, art.inner, pack.canvas);
-  }
-
-  /** The bounds a slot's adjustment turns about; not measured when it only moves. */
-  private async boundsFor(
-    slot: SlotDef, def: VnCharacter, pack: PartManifest, expressionSlots: Record<string, string>,
-  ): Promise<ArtBounds | null> {
-    const raw = def.slotTransforms?.[slot.slot];
-    if (!raw) {
-      return null;
-    }
-    const { dx, dy, ...shape } = clampSlotTransform(raw);
-    return isIdentityTransform({ dx: 0, dy: 0, ...shape }) ? null
-      : this.boundsOf(slot.slot, def, pack, expressionSlots);
+    const varDecls = [...vars].map(([cls, hex]) => `--${cls}:${hex}`).join(';');
+    const ruleDecls = [...vars.keys()].map(cls => `.${cls}{fill:var(--${cls})}`).join('');
+    const w = pack.canvas.width;
+    const h = pack.canvas.height;
+    return (
+      `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}">` +
+      `<style>:root{${varDecls}}${ruleDecls}</style>${layers.join('')}</svg>`
+    );
   }
 
   /** Compose to a data: URL ready for an <img src> / canvas rasterization. */
@@ -293,6 +199,7 @@ export class SvgRigService {
     return `data:image/svg+xml;utf8,${encodeURIComponent(svg)}`;
   }
 
+  /** Fetch a pack part SVG and return its `<svg>` inner markup (cached). */
   /** The mouth slot lip-syncs when a non-closed viseme is asked for. */
   private wantsViseme(slot: SlotDef, opts: ComposeOptions): boolean {
     return slot.slot === MOUTH_SLOT && !!opts.viseme && opts.viseme !== 'closed';
@@ -315,7 +222,6 @@ export class SvgRigService {
     pack: PartManifest,
     opts: ComposeOptions,
     synthesizeViseme: boolean,
-    bounds: ArtBounds | null,
   ): string {
     const w = num(pack.canvas.width), h = num(pack.canvas.height);
     let inner = markup;
@@ -337,17 +243,10 @@ export class SvgRigService {
     const raw = def.slotTransforms?.[slot.slot];
     if (raw && !isIdentityTransform(raw)) {
       const t: SlotTransform = clampSlotTransform(raw);
-      // Turn and grow about the middle of the art itself: every part is drawn
-      // on the full canvas, so about the slot anchor a bigger eye would drift.
-      const { x: px, y: py } = bounds ? boxCenter(bounds.box)
-        : { x: num(slot.anchor.x) * w, y: num(slot.anchor.y) * h };
-      if (bounds?.pair && (t.gap || t.slant)) {
-        inner = spreadPair(inner, bounds.pair, t.gap ?? 0, t.slant ?? 0, w, h);
-      }
-      const size = t.tall ? `${f(t.scale)} ${f(t.scale * t.tall)}` : f(t.scale);
+      const px = num(slot.anchor.x) * w, py = num(slot.anchor.y) * h;
       inner =
         `<g data-rig="${slot.slot}" transform="translate(${f(t.dx)} ${f(t.dy)}) translate(${f(px)} ${f(py)})` +
-        ` rotate(${f(t.rot)}) scale(${size}) translate(${f(-px)} ${f(-py)})">${inner}</g>`;
+        ` rotate(${f(t.rot)}) scale(${f(t.scale)}) translate(${f(-px)} ${f(-py)})">${inner}</g>`;
     }
     return inner;
   }
@@ -357,7 +256,6 @@ export class SvgRigService {
     return this.partFile(`${this.assetsBase}packs/${pack.packId}/${part.file}`);
   }
 
-  /** Fetch a pack part SVG and return its `<svg>` inner markup (cached). */
   private async partFile(url: string): Promise<string> {
     const hit = this.cache.get(url);
     if (hit !== undefined) {

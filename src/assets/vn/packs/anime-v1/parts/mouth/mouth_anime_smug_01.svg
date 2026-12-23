@@ -1,5 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-line{fill:none;stroke:var(--region-line,#3b3441);stroke-width:14;stroke-linecap:round;stroke-linejoin:round}</style>
-  <!-- Smug anime mouth: a flat line hooked up at one side -->
-  <path class="region-line" d="M474 442 Q520 452 548 432 Q554 427 558 420"/>
-</svg>

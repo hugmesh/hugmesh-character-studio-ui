@@ -7,16 +7,6 @@
     "width": 1024,
     "height": 1024
   },
-  "starter": {
-    "body": "body_anime_a_01",
-    "head": "head_anime_round_01",
-    "tail": "tail_neko_01",
-    "ears": "ears_neko_01",
-    "hair": "hair_bob_01",
-    "eyes": "eyes_tareme_01",
-    "brows": "brows_anime_neutral_01",
-    "mouth": "mouth_anime_neutral_01"
-  },
   "slots": [
     {
       "slot": "tail",
@@ -999,56 +989,6 @@
             "x": 0,
             "y": 0
           }
-        },
-        {
-          "id": "brows_anime_surprised_01",
-          "displayName": "Surprised Anime Brows",
-          "file": "parts/brows/brows_anime_surprised_01.svg",
-          "compatibleHeads": [
-            "*"
-          ],
-          "tags": [
-            "brows",
-            "anime",
-            "surprised"
-          ],
-          "tintRegions": [
-            {
-              "region": "line",
-              "svgClass": "region-line",
-              "defaultPalette": "#3b3441"
-            }
-          ],
-          "anchorOverride": null,
-          "offset": {
-            "x": 0,
-            "y": 0
-          }
-        },
-        {
-          "id": "brows_anime_quirk_01",
-          "displayName": "Raised Anime Brow",
-          "file": "parts/brows/brows_anime_quirk_01.svg",
-          "compatibleHeads": [
-            "*"
-          ],
-          "tags": [
-            "brows",
-            "anime",
-            "quirk"
-          ],
-          "tintRegions": [
-            {
-              "region": "line",
-              "svgClass": "region-line",
-              "defaultPalette": "#3b3441"
-            }
-          ],
-          "anchorOverride": null,
-          "offset": {
-            "x": 0,
-            "y": 0
-          }
         }
       ]
     },
@@ -1084,7 +1024,7 @@
               "defaultPalette": "#7b68c9"
             },
             {
-              "region": "pupil",
+              "region": "detail",
               "svgClass": "region-detail",
               "defaultPalette": "#2b2438"
             },
@@ -1123,7 +1063,7 @@
               "defaultPalette": "#3f8fbf"
             },
             {
-              "region": "pupil",
+              "region": "detail",
               "svgClass": "region-detail",
               "defaultPalette": "#2b2438"
             },
@@ -1162,7 +1102,7 @@
               "defaultPalette": "#d9a441"
             },
             {
-              "region": "pupil",
+              "region": "detail",
               "svgClass": "region-detail",
               "defaultPalette": "#2b2438"
             },
@@ -1201,7 +1141,7 @@
               "defaultPalette": "#5ec4b8"
             },
             {
-              "region": "pupil",
+              "region": "detail",
               "svgClass": "region-detail",
               "defaultPalette": "#2b2438"
             },
@@ -1269,7 +1209,7 @@
               "defaultPalette": "#6f9fd8"
             },
             {
-              "region": "pupil",
+              "region": "detail",
               "svgClass": "region-detail",
               "defaultPalette": "#2b2438"
             },
@@ -1313,7 +1253,7 @@
               "defaultPalette": "#b3452e"
             },
             {
-              "region": "pupil",
+              "region": "detail",
               "svgClass": "region-detail",
               "defaultPalette": "#2b2438"
             },
@@ -1351,187 +1291,7 @@
               "defaultPalette": "#7b68c9"
             },
             {
-              "region": "pupil",
-              "svgClass": "region-detail",
-              "defaultPalette": "#2b2438"
-            },
-            {
-              "region": "line",
-              "svgClass": "region-line",
-              "defaultPalette": "#3b3441"
-            }
-          ],
-          "anchorOverride": null,
-          "offset": {
-            "x": 0,
-            "y": 0
-          }
-        },
-        {
-          "id": "eyes_anime_surprised_01",
-          "displayName": "Surprised Anime Eyes",
-          "file": "parts/eyes/eyes_anime_surprised_01.svg",
-          "category": "eyes",
-          "compatibleHeads": [
-            "*"
-          ],
-          "tags": [
-            "eyes",
-            "anime",
-            "surprised"
-          ],
-          "tintRegions": [
-            {
-              "region": "iris",
-              "svgClass": "region-iris",
-              "defaultPalette": "#7b68c9"
-            },
-            {
-              "region": "pupil",
-              "svgClass": "region-detail",
-              "defaultPalette": "#2b2438"
-            },
-            {
-              "region": "line",
-              "svgClass": "region-line",
-              "defaultPalette": "#3b3441"
-            }
-          ],
-          "anchorOverride": null,
-          "offset": {
-            "x": 0,
-            "y": 0
-          }
-        },
-        {
-          "id": "eyes_anime_embarrassed_01",
-          "displayName": "Embarrassed Anime Eyes",
-          "file": "parts/eyes/eyes_anime_embarrassed_01.svg",
-          "category": "eyes",
-          "compatibleHeads": [
-            "*"
-          ],
-          "tags": [
-            "eyes",
-            "anime",
-            "embarrassed"
-          ],
-          "tintRegions": [
-            {
-              "region": "iris",
-              "svgClass": "region-iris",
-              "defaultPalette": "#7b68c9"
-            },
-            {
-              "region": "pupil",
-              "svgClass": "region-detail",
-              "defaultPalette": "#2b2438"
-            },
-            {
-              "region": "line",
-              "svgClass": "region-line",
-              "defaultPalette": "#3b3441"
-            }
-          ],
-          "anchorOverride": null,
-          "offset": {
-            "x": 0,
-            "y": 0
-          }
-        },
-        {
-          "id": "eyes_anime_thinking_01",
-          "displayName": "Thinking Anime Eyes",
-          "file": "parts/eyes/eyes_anime_thinking_01.svg",
-          "category": "eyes",
-          "compatibleHeads": [
-            "*"
-          ],
-          "tags": [
-            "eyes",
-            "anime",
-            "thinking"
-          ],
-          "tintRegions": [
-            {
-              "region": "iris",
-              "svgClass": "region-iris",
-              "defaultPalette": "#7b68c9"
-            },
-            {
-              "region": "pupil",
-              "svgClass": "region-detail",
-              "defaultPalette": "#2b2438"
-            },
-            {
-              "region": "line",
-              "svgClass": "region-line",
-              "defaultPalette": "#3b3441"
-            }
-          ],
-          "anchorOverride": null,
-          "offset": {
-            "x": 0,
-            "y": 0
-          }
-        },
-        {
-          "id": "eyes_anime_sleepy_01",
-          "displayName": "Sleepy Anime Eyes",
-          "file": "parts/eyes/eyes_anime_sleepy_01.svg",
-          "category": "eyes",
-          "compatibleHeads": [
-            "*"
-          ],
-          "tags": [
-            "eyes",
-            "anime",
-            "sleepy"
-          ],
-          "tintRegions": [
-            {
-              "region": "iris",
-              "svgClass": "region-iris",
-              "defaultPalette": "#7b68c9"
-            },
-            {
-              "region": "pupil",
-              "svgClass": "region-detail",
-              "defaultPalette": "#2b2438"
-            },
-            {
-              "region": "line",
-              "svgClass": "region-line",
-              "defaultPalette": "#3b3441"
-            }
-          ],
-          "anchorOverride": null,
-          "offset": {
-            "x": 0,
-            "y": 0
-          }
-        },
-        {
-          "id": "eyes_anime_smug_01",
-          "displayName": "Smug Anime Eyes",
-          "file": "parts/eyes/eyes_anime_smug_01.svg",
-          "category": "eyes",
-          "compatibleHeads": [
-            "*"
-          ],
-          "tags": [
-            "eyes",
-            "anime",
-            "smug"
-          ],
-          "tintRegions": [
-            {
-              "region": "iris",
-              "svgClass": "region-iris",
-              "defaultPalette": "#7b68c9"
-            },
-            {
-              "region": "pupil",
+              "region": "detail",
               "svgClass": "region-detail",
               "defaultPalette": "#2b2438"
             },
@@ -1660,166 +1420,6 @@
             "clenched"
           ],
           "tintRegions": [
-            {
-              "region": "line",
-              "svgClass": "region-line",
-              "defaultPalette": "#3b3441"
-            }
-          ],
-          "anchorOverride": null,
-          "offset": {
-            "x": 0,
-            "y": 0
-          }
-        },
-        {
-          "id": "mouth_anime_surprised_01",
-          "displayName": "Surprised Anime Mouth",
-          "file": "parts/mouth/mouth_anime_surprised_01.svg",
-          "compatibleHeads": [
-            "*"
-          ],
-          "tags": [
-            "mouth",
-            "anime",
-            "surprised"
-          ],
-          "tintRegions": [
-            {
-              "region": "detail",
-              "svgClass": "region-detail",
-              "defaultPalette": "#2b2438"
-            },
-            {
-              "region": "line",
-              "svgClass": "region-line",
-              "defaultPalette": "#3b3441"
-            }
-          ],
-          "anchorOverride": null,
-          "offset": {
-            "x": 0,
-            "y": 0
-          }
-        },
-        {
-          "id": "mouth_anime_smile_01",
-          "displayName": "Smiling Anime Mouth",
-          "file": "parts/mouth/mouth_anime_smile_01.svg",
-          "compatibleHeads": [
-            "*"
-          ],
-          "tags": [
-            "mouth",
-            "anime",
-            "smile"
-          ],
-          "tintRegions": [
-            {
-              "region": "line",
-              "svgClass": "region-line",
-              "defaultPalette": "#3b3441"
-            }
-          ],
-          "anchorOverride": null,
-          "offset": {
-            "x": 0,
-            "y": 0
-          }
-        },
-        {
-          "id": "mouth_anime_embarrassed_01",
-          "displayName": "Wavy Anime Mouth",
-          "file": "parts/mouth/mouth_anime_embarrassed_01.svg",
-          "compatibleHeads": [
-            "*"
-          ],
-          "tags": [
-            "mouth",
-            "anime",
-            "embarrassed"
-          ],
-          "tintRegions": [
-            {
-              "region": "line",
-              "svgClass": "region-line",
-              "defaultPalette": "#3b3441"
-            }
-          ],
-          "anchorOverride": null,
-          "offset": {
-            "x": 0,
-            "y": 0
-          }
-        },
-        {
-          "id": "mouth_anime_smug_01",
-          "displayName": "Smirking Anime Mouth",
-          "file": "parts/mouth/mouth_anime_smug_01.svg",
-          "compatibleHeads": [
-            "*"
-          ],
-          "tags": [
-            "mouth",
-            "anime",
-            "smug"
-          ],
-          "tintRegions": [
-            {
-              "region": "line",
-              "svgClass": "region-line",
-              "defaultPalette": "#3b3441"
-            }
-          ],
-          "anchorOverride": null,
-          "offset": {
-            "x": 0,
-            "y": 0
-          }
-        },
-        {
-          "id": "mouth_anime_thinking_01",
-          "displayName": "Pursed Anime Mouth",
-          "file": "parts/mouth/mouth_anime_thinking_01.svg",
-          "compatibleHeads": [
-            "*"
-          ],
-          "tags": [
-            "mouth",
-            "anime",
-            "thinking"
-          ],
-          "tintRegions": [
-            {
-              "region": "line",
-              "svgClass": "region-line",
-              "defaultPalette": "#3b3441"
-            }
-          ],
-          "anchorOverride": null,
-          "offset": {
-            "x": 0,
-            "y": 0
-          }
-        },
-        {
-          "id": "mouth_anime_sleepy_01",
-          "displayName": "Drowsy Anime Mouth",
-          "file": "parts/mouth/mouth_anime_sleepy_01.svg",
-          "compatibleHeads": [
-            "*"
-          ],
-          "tags": [
-            "mouth",
-            "anime",
-            "sleepy"
-          ],
-          "tintRegions": [
-            {
-              "region": "detail",
-              "svgClass": "region-detail",
-              "defaultPalette": "#2b2438"
-            },
             {
               "region": "line",
               "svgClass": "region-line",
@@ -2313,30 +1913,6 @@
     {
       "id": "angry",
       "path": "expressions/angry.json"
-    },
-    {
-      "id": "surprised",
-      "path": "expressions/surprised.json"
-    },
-    {
-      "id": "embarrassed",
-      "path": "expressions/embarrassed.json"
-    },
-    {
-      "id": "thinking",
-      "path": "expressions/thinking.json"
-    },
-    {
-      "id": "wink",
-      "path": "expressions/wink.json"
-    },
-    {
-      "id": "sleepy",
-      "path": "expressions/sleepy.json"
-    },
-    {
-      "id": "smug",
-      "path": "expressions/smug.json"
     }
   ]
 }

@@ -7,15 +7,6 @@
     "width": 1024,
     "height": 1024
   },
-  "starter": {
-    "body": "body_canid_lean_01",
-    "head": "head_wolf_01",
-    "tail": "tail_wolf_bushy_01",
-    "eyes": "eyes_round_01",
-    "brows": "brows_neutral_01",
-    "mouth": "mouth_neutral_01",
-    "accessory": "accessory_bandana_01"
-  },
   "slots": [
     {
       "slot": "tail",
@@ -6096,54 +6087,6 @@
             "x": 0,
             "y": 0
           }
-        },
-        {
-          "id": "brows_surprised_01",
-          "displayName": "Surprised Brows",
-          "file": "parts/brows/brows_surprised_01.svg",
-          "compatibleHeads": [
-            "*"
-          ],
-          "tags": [
-            "brows",
-            "surprised"
-          ],
-          "tintRegions": [
-            {
-              "region": "line",
-              "svgClass": "region-line",
-              "defaultPalette": "#4a3526"
-            }
-          ],
-          "anchorOverride": null,
-          "offset": {
-            "x": 0,
-            "y": 0
-          }
-        },
-        {
-          "id": "brows_quirk_01",
-          "displayName": "Raised Brow",
-          "file": "parts/brows/brows_quirk_01.svg",
-          "compatibleHeads": [
-            "*"
-          ],
-          "tags": [
-            "brows",
-            "quirk"
-          ],
-          "tintRegions": [
-            {
-              "region": "line",
-              "svgClass": "region-line",
-              "defaultPalette": "#4a3526"
-            }
-          ],
-          "anchorOverride": null,
-          "offset": {
-            "x": 0,
-            "y": 0
-          }
         }
       ]
     },
@@ -6178,7 +6121,7 @@
               "defaultPalette": "#3a78c2"
             },
             {
-              "region": "pupil",
+              "region": "detail",
               "svgClass": "region-detail",
               "defaultPalette": "#33303b"
             }
@@ -6212,7 +6155,7 @@
               "defaultPalette": "#c9a13b"
             },
             {
-              "region": "pupil",
+              "region": "detail",
               "svgClass": "region-detail",
               "defaultPalette": "#33303b"
             }
@@ -6246,7 +6189,7 @@
               "defaultPalette": "#6ec1e4"
             },
             {
-              "region": "pupil",
+              "region": "detail",
               "svgClass": "region-detail",
               "defaultPalette": "#33303b"
             }
@@ -6307,7 +6250,7 @@
               "defaultPalette": "#3a78c2"
             },
             {
-              "region": "pupil",
+              "region": "detail",
               "svgClass": "region-detail",
               "defaultPalette": "#33303b"
             },
@@ -6345,212 +6288,7 @@
               "defaultPalette": "#3a78c2"
             },
             {
-              "region": "pupil",
-              "svgClass": "region-detail",
-              "defaultPalette": "#33303b"
-            },
-            {
-              "region": "line",
-              "svgClass": "region-line",
-              "defaultPalette": "#4a3526"
-            }
-          ],
-          "anchorOverride": null,
-          "offset": {
-            "x": 0,
-            "y": 0
-          }
-        },
-        {
-          "id": "eyes_surprised_01",
-          "displayName": "Surprised Eyes",
-          "file": "parts/eyes/eyes_surprised_01.svg",
-          "category": "eyes",
-          "compatibleHeads": [
-            "*"
-          ],
-          "tags": [
-            "eyes",
-            "surprised"
-          ],
-          "tintRegions": [
-            {
-              "region": "iris",
-              "svgClass": "region-iris",
-              "defaultPalette": "#3a78c2"
-            },
-            {
-              "region": "pupil",
-              "svgClass": "region-detail",
-              "defaultPalette": "#33303b"
-            }
-          ],
-          "anchorOverride": null,
-          "offset": {
-            "x": 0,
-            "y": 0
-          }
-        },
-        {
-          "id": "eyes_embarrassed_01",
-          "displayName": "Embarrassed Eyes",
-          "file": "parts/eyes/eyes_embarrassed_01.svg",
-          "category": "eyes",
-          "compatibleHeads": [
-            "*"
-          ],
-          "tags": [
-            "eyes",
-            "embarrassed"
-          ],
-          "tintRegions": [
-            {
-              "region": "iris",
-              "svgClass": "region-iris",
-              "defaultPalette": "#3a78c2"
-            },
-            {
-              "region": "pupil",
-              "svgClass": "region-detail",
-              "defaultPalette": "#33303b"
-            },
-            {
-              "region": "line",
-              "svgClass": "region-line",
-              "defaultPalette": "#4a3526"
-            }
-          ],
-          "anchorOverride": null,
-          "offset": {
-            "x": 0,
-            "y": 0
-          }
-        },
-        {
-          "id": "eyes_thinking_01",
-          "displayName": "Thinking Eyes",
-          "file": "parts/eyes/eyes_thinking_01.svg",
-          "category": "eyes",
-          "compatibleHeads": [
-            "*"
-          ],
-          "tags": [
-            "eyes",
-            "thinking"
-          ],
-          "tintRegions": [
-            {
-              "region": "iris",
-              "svgClass": "region-iris",
-              "defaultPalette": "#3a78c2"
-            },
-            {
-              "region": "pupil",
-              "svgClass": "region-detail",
-              "defaultPalette": "#33303b"
-            },
-            {
-              "region": "line",
-              "svgClass": "region-line",
-              "defaultPalette": "#4a3526"
-            }
-          ],
-          "anchorOverride": null,
-          "offset": {
-            "x": 0,
-            "y": 0
-          }
-        },
-        {
-          "id": "eyes_wink_01",
-          "displayName": "Winking Eyes",
-          "file": "parts/eyes/eyes_wink_01.svg",
-          "category": "eyes",
-          "compatibleHeads": [
-            "*"
-          ],
-          "tags": [
-            "eyes",
-            "wink"
-          ],
-          "tintRegions": [
-            {
-              "region": "iris",
-              "svgClass": "region-iris",
-              "defaultPalette": "#3a78c2"
-            },
-            {
-              "region": "pupil",
-              "svgClass": "region-detail",
-              "defaultPalette": "#33303b"
-            },
-            {
-              "region": "line",
-              "svgClass": "region-line",
-              "defaultPalette": "#4a3526"
-            }
-          ],
-          "anchorOverride": null,
-          "offset": {
-            "x": 0,
-            "y": 0
-          }
-        },
-        {
-          "id": "eyes_sleepy_01",
-          "displayName": "Sleepy Eyes",
-          "file": "parts/eyes/eyes_sleepy_01.svg",
-          "category": "eyes",
-          "compatibleHeads": [
-            "*"
-          ],
-          "tags": [
-            "eyes",
-            "sleepy"
-          ],
-          "tintRegions": [
-            {
-              "region": "iris",
-              "svgClass": "region-iris",
-              "defaultPalette": "#3a78c2"
-            },
-            {
-              "region": "pupil",
-              "svgClass": "region-detail",
-              "defaultPalette": "#33303b"
-            },
-            {
-              "region": "line",
-              "svgClass": "region-line",
-              "defaultPalette": "#4a3526"
-            }
-          ],
-          "anchorOverride": null,
-          "offset": {
-            "x": 0,
-            "y": 0
-          }
-        },
-        {
-          "id": "eyes_smug_01",
-          "displayName": "Smug Eyes",
-          "file": "parts/eyes/eyes_smug_01.svg",
-          "category": "eyes",
-          "compatibleHeads": [
-            "*"
-          ],
-          "tags": [
-            "eyes",
-            "smug"
-          ],
-          "tintRegions": [
-            {
-              "region": "iris",
-              "svgClass": "region-iris",
-              "defaultPalette": "#3a78c2"
-            },
-            {
-              "region": "pupil",
+              "region": "detail",
               "svgClass": "region-detail",
               "defaultPalette": "#33303b"
             },
@@ -6676,126 +6414,6 @@
             "fangs",
             "gritted",
             "expression"
-          ],
-          "tintRegions": [
-            {
-              "region": "line",
-              "svgClass": "region-line",
-              "defaultPalette": "#4a3526"
-            }
-          ],
-          "anchorOverride": null,
-          "offset": {
-            "x": 0,
-            "y": 0
-          }
-        },
-        {
-          "id": "mouth_surprised_01",
-          "displayName": "Surprised Mouth",
-          "file": "parts/mouth/mouth_surprised_01.svg",
-          "compatibleHeads": [
-            "*"
-          ],
-          "tags": [
-            "mouth",
-            "surprised"
-          ],
-          "tintRegions": [
-            {
-              "region": "line",
-              "svgClass": "region-line",
-              "defaultPalette": "#4a3526"
-            }
-          ],
-          "anchorOverride": null,
-          "offset": {
-            "x": 0,
-            "y": 0
-          }
-        },
-        {
-          "id": "mouth_smile_01",
-          "displayName": "Smiling Mouth",
-          "file": "parts/mouth/mouth_smile_01.svg",
-          "compatibleHeads": [
-            "*"
-          ],
-          "tags": [
-            "mouth",
-            "smile"
-          ],
-          "tintRegions": [
-            {
-              "region": "line",
-              "svgClass": "region-line",
-              "defaultPalette": "#4a3526"
-            }
-          ],
-          "anchorOverride": null,
-          "offset": {
-            "x": 0,
-            "y": 0
-          }
-        },
-        {
-          "id": "mouth_embarrassed_01",
-          "displayName": "Wavy Mouth",
-          "file": "parts/mouth/mouth_embarrassed_01.svg",
-          "compatibleHeads": [
-            "*"
-          ],
-          "tags": [
-            "mouth",
-            "embarrassed"
-          ],
-          "tintRegions": [
-            {
-              "region": "line",
-              "svgClass": "region-line",
-              "defaultPalette": "#4a3526"
-            }
-          ],
-          "anchorOverride": null,
-          "offset": {
-            "x": 0,
-            "y": 0
-          }
-        },
-        {
-          "id": "mouth_smug_01",
-          "displayName": "Smirking Mouth",
-          "file": "parts/mouth/mouth_smug_01.svg",
-          "compatibleHeads": [
-            "*"
-          ],
-          "tags": [
-            "mouth",
-            "smug"
-          ],
-          "tintRegions": [
-            {
-              "region": "line",
-              "svgClass": "region-line",
-              "defaultPalette": "#4a3526"
-            }
-          ],
-          "anchorOverride": null,
-          "offset": {
-            "x": 0,
-            "y": 0
-          }
-        },
-        {
-          "id": "mouth_thinking_01",
-          "displayName": "Pursed Mouth",
-          "file": "parts/mouth/mouth_thinking_01.svg",
-          "compatibleHeads": [
-            "*"
-          ],
-          "tags": [
-            "mouth",
-            "thinking"
           ],
           "tintRegions": [
             {
@@ -7169,30 +6787,6 @@
     {
       "id": "angry",
       "path": "expressions/angry.json"
-    },
-    {
-      "id": "surprised",
-      "path": "expressions/surprised.json"
-    },
-    {
-      "id": "embarrassed",
-      "path": "expressions/embarrassed.json"
-    },
-    {
-      "id": "thinking",
-      "path": "expressions/thinking.json"
-    },
-    {
-      "id": "wink",
-      "path": "expressions/wink.json"
-    },
-    {
-      "id": "sleepy",
-      "path": "expressions/sleepy.json"
-    },
-    {
-      "id": "smug",
-      "path": "expressions/smug.json"
     }
   ]
 }

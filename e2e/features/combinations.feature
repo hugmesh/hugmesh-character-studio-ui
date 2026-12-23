@@ -58,7 +58,7 @@ Feature: Boundary part combinations, hybrid mode and slot filtering
   # mode is exactly the control that reveals those cross-species parts.
   Scenario: an optional slot emptied by the compatibility filter is revealed by hybrid mode
     Given the character studio is loaded
-    When I switch to the "srd-taxonomy-v1" pack expecting 11 slots
+    When I switch to the "srd-taxonomy-v1" pack expecting 4 slots
     Then the "feature" slot offers no parts
     When I toggle hybrid mode
     Then the "feature" slot offers at least 2 parts

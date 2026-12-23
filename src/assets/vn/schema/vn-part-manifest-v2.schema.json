@@ -22,11 +22,6 @@
         "height": { "type": "integer", "minimum": 1 }
       }
     },
-    "starter": {
-      "type": "object",
-      "description": "OPTIONAL — the character a new user starts from: slot → partId. An optional slot it does not name starts empty. Without it, every slot starts with its first part.",
-      "additionalProperties": { "type": "string" }
-    },
     "slots": { "type": "array", "minItems": 1, "items": { "$ref": "#/definitions/slot" } },
     "expressionSlots": {
       "type": "array",

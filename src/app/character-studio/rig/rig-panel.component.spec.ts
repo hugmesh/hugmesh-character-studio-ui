@@ -50,9 +50,8 @@ describe('RigPanelComponent', () => {
   it('"Fit the face" measures head and features and applies the proposed nudges', async () => {
     const { fixture, state } = create();
     spyOn(TestBed.inject(SvgRigService), 'partMarkup').and.resolveTo('<rect/>');
-    spyOn(TestBed.inject(PartGeometryService), 'boundsOf').and.callFake((key: string) => Promise.resolve({
-      box: key.endsWith(':h') ? { x: 250, y: 100, w: 500, h: 600 } : { x: 200, y: 300, w: 100, h: 50 }, pair: null,
-    }));
+    spyOn(TestBed.inject(PartGeometryService), 'bboxOf').and.callFake((key: string) =>
+      Promise.resolve(key.endsWith(':h') ? { x: 250, y: 100, w: 500, h: 600 } : { x: 200, y: 300, w: 100, h: 50 }));
     const n = await fixture.componentInstance.fitFace();
     expect(n).toBe(1);
     const eyes = state.slotTransform('eyes')!;

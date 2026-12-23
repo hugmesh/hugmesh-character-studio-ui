@@ -2,12 +2,6 @@ import { Component, OnDestroy, computed, effect, inject, input, signal } from '@
 import { CharacterStateService } from '../services/character-state.service';
 import { PartDef, PartManifest, SlotDef } from '../models/vn-manifest';
 import { SlotBlend } from '../models/vn-character';
-import { FaceChange, FaceSlidersComponent } from '../face/face-sliders.component';
-import { PartThumbComponent } from '../face/part-thumb.component';
-
-/** The slots of the Face tab, in the order they are offered. Every other slot is the body's. */
-export const FACE_TAB_SLOTS: readonly string[] =
-  ['head', 'eyes', 'brows', 'mouth', 'hair', 'ears', 'feature', 'markings'];
 
 /**
  * A slot whose part count reaches this many gets a client-side text filter
@@ -41,14 +35,12 @@ const FILTER_DEBOUNCE_MS = 150;
 @Component({
   selector: 'hug-part-picker',
   standalone: true,
-  imports: [FaceSlidersComponent, PartThumbComponent],
+  imports: [],
   templateUrl: './part-picker.component.html',
   styleUrl: './part-picker.component.scss',
 })
 export class PartPickerComponent implements OnDestroy {
   readonly pack = input.required<PartManifest>();
-  /** Which slots to show. The rest stay in the page, hidden, with their filters. */
-  readonly group = input<'all' | 'face' | 'body'>('all');
 
   private readonly state = inject(CharacterStateService);
   readonly character = this.state.character;
@@ -79,19 +71,6 @@ export class PartPickerComponent implements OnDestroy {
   readonly slots = computed<SlotDef[]>(() =>
     [...this.pack().slots].sort((a, b) => a.zOrder - b.zOrder),
   );
-
-  /** The same slots, face first, as the page lists them. */
-  readonly listed = computed<SlotDef[]>(() => {
-    const rank = (s: SlotDef) => {
-      const i = FACE_TAB_SLOTS.indexOf(s.slot);
-      return i < 0 ? FACE_TAB_SLOTS.length + (s.slot === 'body' ? 0 : 1) : i;
-    };
-    return [...this.slots()].sort((a, b) => rank(a) - rank(b));
-  });
-
-  isShown(slot: SlotDef): boolean {
-    return this.group() === 'all' || (this.group() === 'face') === FACE_TAB_SLOTS.includes(slot.slot);
-  }
 
   /** The chosen base/head archetype (drives feature compatibility filtering). */
   readonly activeHead = computed<string | null>(() => {
@@ -184,12 +163,6 @@ export class PartPickerComponent implements OnDestroy {
   /** The currently-selected partId for a slot (or null). */
   selected(slot: string): string | null {
     return this.character()?.slots[slot] ?? null;
-  }
-
-  readonly moves = computed(() => this.character()?.slotTransforms ?? {});
-
-  onMove({ slot, transform }: FaceChange): void {
-    this.state.setSlotTransform(slot, transform);
   }
 
   pick(slot: string, partId: string | null): void {

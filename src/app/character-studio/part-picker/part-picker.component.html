@@ -8,8 +8,8 @@
     aria-label="Hybrid mode: show every part for every species"
     (click)="toggleHybrid()"
   >Hybrid mode: {{ hybridMode() ? 'on' : 'off' }}</button>
-  @for (slot of listed(); track slot.slot) {
-    <fieldset class="slot" [hidden]="!isShown(slot)" [attr.data-testid]="'cs-slot-' + slot.slot">
+  @for (slot of slots(); track slot.slot) {
+    <fieldset class="slot" [attr.data-testid]="'cs-slot-' + slot.slot">
       <legend>{{ slot.slot }}{{ slot.required ? '' : ' (optional)' }}</legend>
       @if (slot.parts.length >= filterMinParts) {
         <input
@@ -49,12 +49,9 @@
             [attr.aria-pressed]="selected(slot.slot) === part.id"
             [title]="part.displayName"
             (click)="pick(slot.slot, part.id)"
-          ><hug-part-thumb [pack]="pack()" [part]="part" /><span class="label">{{ part.displayName }}</span></button>
+          >{{ part.displayName }}</button>
         }
       </div>
-      @if (selected(slot.slot) || character()?.userParts?.[slot.slot]) {
-        <hug-face-sliders [slots]="[slot.slot]" [titled]="false" [values]="moves()" (changed)="onMove($event)" />
-      }
       @if (isBlendable(slot)) {
         <div class="blend" [attr.data-testid]="'cs-blend-' + slot.slot">
           <label class="blend-target">

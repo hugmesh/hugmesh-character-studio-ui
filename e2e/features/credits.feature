@@ -16,8 +16,7 @@ Feature: Sourced packs show their attribution to end users
 
   Scenario: the SRD-sourced pack renders its attribution while an unsourced pack shows none
     Given the character studio is loaded
-    When I switch to the "menagerie-v1" pack expecting 12 slots
     Then no credits section is shown
-    When I switch to the "srd-taxonomy-v1" pack expecting 11 slots
+    When I switch to the "srd-taxonomy-v1" pack expecting 4 slots
     Then the credits show "System Reference Document 5.1"
     And the credits show "Creative Commons Attribution 4.0"

@@ -21,8 +21,6 @@ import {
   partFilter,
   slotFieldset,
   canvasSrc,
-  openSlot,
-  openTab,
   switchPack,
   offeredPartCounts,
   requiredOfferedPartCounts,
@@ -93,7 +91,6 @@ When('I note the offered part counts per slot', async ({ page }) => {
 });
 
 When('I toggle hybrid mode', async ({ page }) => {
-  await openTab(page, 'face');
   const toggle = page.locator(TESTIDS.hybridToggle);
   const pressed = await toggle.getAttribute('aria-pressed');
   await toggle.click();
@@ -122,7 +119,6 @@ Then('the total number of offered parts strictly increases', async ({ page }) =>
 // ─── per-slot text filter ───────────────────────────────────────────
 
 When('I filter the {string} slot parts with {string}', async ({ page }, slot: string, q: string) => {
-  await openSlot(page, slot);
   await page.locator(partFilter(slot)).fill(q);
   // the filter commits after a 150 ms debounce; the Then assertions poll
 });

@@ -1,4 +1,3 @@
-import { ArtBounds, PartGeometryService } from './part-geometry.service';
 import { SvgRigService } from './svg-rig.service';
 import { PartManifest } from '../models/vn-manifest';
 import { VnCharacter } from '../models/vn-character';
@@ -11,8 +10,6 @@ import { VnCharacter } from '../models/vn-character';
  */
 describe('SvgRigService rig transforms and visemes', () => {
   let svc: SvgRigService;
-  let geometry: PartGeometryService;
-  let bounds: ArtBounds | null;
   const pack = (mouthVariants: boolean): PartManifest => ({
     packId: 'p', version: '1', displayName: 'P', canvas: { width: 100, height: 200 },
     slots: [
@@ -35,10 +32,7 @@ describe('SvgRigService rig transforms and visemes', () => {
   });
 
   beforeEach(() => {
-    geometry = new PartGeometryService();
-    spyOn(geometry, 'boundsOf').and.callFake(() => Promise.resolve(bounds));
-    bounds = null;
-    svc = new SvgRigService(geometry);
+    svc = new SvgRigService();
     spyOn<any>(svc, 'partFile').and.callFake((url: string) => Promise.resolve(`<path data-file="${url.split('/').pop()}" d="M0 0h1v1z"/>`));
   });
 
@@ -50,48 +44,7 @@ describe('SvgRigService rig transforms and visemes', () => {
     expect(plain).not.toContain('data-viseme');
   });
 
-  it('grows and turns a layer about the middle of its art, so a bigger eye stays where it is', async () => {
-    bounds = { box: { x: 20, y: 40, w: 40, h: 20 }, pair: null };
-    const svg = await svc.compose(character({ slotTransforms: { head: { dx: 0, dy: 0, scale: 1.5, rot: 0, tall: 2 } } }), pack(false));
-    expect(svg).toContain('translate(0 0) translate(40 50) rotate(0) scale(1.5 3) translate(-40 -50)');
-  });
-
-  it('does not measure a layer that is only moved', async () => {
-    await svc.compose(character({ slotTransforms: { head: { dx: 4, dy: 0, scale: 1, rot: 0 } } }), pack(false));
-    expect(geometry.boundsOf).not.toHaveBeenCalled();
-  });
-
-  it('moves the halves of a pair apart and tilts them as mirror images; one piece stays whole', async () => {
-    const spread = character({ slotTransforms: { head: { dx: 0, dy: 0, scale: 1, rot: 0, gap: 5, slant: 10 } } });
-    bounds = { box: { x: 20, y: 40, w: 60, h: 20 }, pair: [{ x: 20, y: 40, w: 20, h: 20 }, { x: 60, y: 40, w: 20, h: 20 }] };
-    const svg = await svc.compose(spread, pack(false));
-    expect(svg).toContain('<g transform="translate(-5 0) rotate(10 30 50)">');
-    expect(svg).toContain('<g transform="translate(5 0) rotate(-10 70 50)">');
-    expect(svg.match(/data-file="h.svg"/g)?.length).toBe(2);
-    bounds = { ...bounds, pair: null };
-    expect((await svc.compose(spread, pack(false))).match(/data-file="h.svg"/g)?.length).toBe(1);
-  });
-
-  it('keeps a part\'s own styles and colours off the other parts', async () => {
-    const styled = pack(false);
-    styled.slots[0].parts[0].tintRegions = [{ region: 'pupil', svgClass: 'region-detail', defaultPalette: '#111111' }];
-    styled.slots[1].parts[0].tintRegions = [{ region: 'detail', svgClass: 'region-detail', defaultPalette: '#eeeeee' }];
-    (svc as any).partFile.and.callFake((url: string) =>
-      Promise.resolve(`<style>.region-detail{stroke-width:${url.endsWith('h.svg') ? 22 : 3}}</style>`));
-    const svg = await svc.compose(character(), styled);
-    expect(svg).toContain(':root{--region-detail:#111111}');
-    expect(svg).toContain('<g class="l0"><g><style>.l0 .region-detail{stroke-width:22}</style>');
-    expect(svg).toContain('<g class="l1" style="--region-detail:#eeeeee"><g><style>.l1 .region-detail{stroke-width:3}</style>');
-  });
-
-  it('shows part of the canvas and leaves slots out when asked', async () => {
-    const svg = await svc.compose(character(), pack(false), {}, { view: { x: 10, y: 20, w: 30, h: 40 }, omit: ['head'] });
-    expect(svg).toContain('viewBox="10 20 30 40"');
-    expect(svg).not.toContain('h.svg');
-    expect(svg).toContain('m.svg');
-  });
-
-  it('falls back to the slot anchor when the art was not measured', async () => {
+  it('wraps a transformed slot in one clamped, anchor-relative <g transform>', async () => {
     const svg = await svc.compose(character({ slotTransforms: { head: { dx: 10, dy: -5, scale: 1.25, rot: 10 } } }), pack(false));
     // anchor (0.5, 0.5) on a 100×200 canvas = (50, 100)
     expect(svg).toContain('<g data-rig="head" transform="translate(10 -5) translate(50 100) rotate(10) scale(1.25) translate(-50 -100)">');

@@ -27,15 +27,17 @@ describe('ExportPanelComponent — export fidelity + status mapping', () => {
   let rig: SvgRigService;
   let bff: CharacterBffService;
 
-  // A "happy" expression that swaps the eyes: with it on show, an export that
-  // forgets the expression differs from the preview.
+  // A pack whose eyes slot has TWO parts, with an always-active "neutral"
+  // expression that pins eyes to the SECOND part — so the preset overrides the
+  // base default-eyes pick and activeExpressionSlots() is non-empty. That is the
+  // exact condition under which the shipped bug diverged preview from export.
   const pack: PartManifest = {
     packId: 'test-pack',
     version: '1',
     displayName: 'Test',
     canvas: { width: 100, height: 100 },
     expressionSlots: ['eyes'],
-    expressions: [{ id: 'happy', path: 'expressions/happy.json' }],
+    expressions: [{ id: 'neutral', path: 'expressions/neutral.json' }],
     slots: [
       {
         slot: 'body',
@@ -51,12 +53,12 @@ describe('ExportPanelComponent — export fidelity + status mapping', () => {
         anchor: { x: 0, y: 0 },
         parts: [
           { id: 'eyes_base', displayName: 'Base eyes', file: 'eyes_base.svg' },
-          { id: 'eyes_happy', displayName: 'Happy eyes', file: 'eyes_happy.svg' },
+          { id: 'eyes_neutral', displayName: 'Neutral eyes', file: 'eyes_neutral.svg' },
         ],
       },
     ],
   };
-  const happy: ExpressionPreset = { id: 'happy', slots: { eyes: 'eyes_happy' } };
+  const neutral: ExpressionPreset = { id: 'neutral', slots: { eyes: 'eyes_neutral' } };
   // A tiny valid SVG so the (unmocked) rasterizer can produce a blob when a test
   // needs composePng to succeed all the way to the BFF call.
   const STUB_SVG = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"></svg>';
@@ -66,20 +68,19 @@ describe('ExportPanelComponent — export fidelity + status mapping', () => {
     state = TestBed.inject(CharacterStateService);
     rig = TestBed.inject(SvgRigService);
     bff = TestBed.inject(CharacterBffService);
-    state.init(pack, undefined, [happy]);
-    state.setExpression('happy');
+    state.init(pack, undefined, [neutral]);
     fixture = TestBed.createComponent(ExportPanelComponent);
     fixture.componentRef.setInput('pack', pack);
     component = fixture.componentInstance;
     fixture.detectChanges();
   });
 
-  it('exports the moves of the user\'s own expression too', async () => {
-    state.showLook({ slots: {}, transforms: { eyes: { dx: 7, dy: 0, scale: 1, rot: 0 } } });
-    const composeSpy = spyOn(rig, 'compose').and.rejectWith(new Error('stop-before-raster'));
-    await component.download();
-    expect(composeSpy.calls.mostRecent().args[0].slotTransforms).toEqual({ eyes: { dx: 7, dy: 0, scale: 1, rot: 0 } });
-    expect(state.character()!.slotTransforms).toBeUndefined();
+  it('the always-active neutral preset overrides the base eyes pick (bug precondition)', () => {
+    // The default character picks the FIRST eyes part…
+    expect(state.character()!.slots['eyes']).toBe('eyes_base');
+    // …but the active expression overrides eyes to the neutral-pinned part, so the
+    // preview composes with eyes_neutral while the base pick stays eyes_base.
+    expect(state.activeExpressionSlots()).toEqual({ eyes: 'eyes_neutral' });
   });
 
   it('download() composes with the active expression slots (WYSIWYG — would-have-caught)', async () => {
@@ -88,13 +89,13 @@ describe('ExportPanelComponent — export fidelity + status mapping', () => {
     // arg, dropping the on-screen expression layers from the export.
     const composeSpy = spyOn(rig, 'compose').and.rejectWith(new Error('stop-before-raster'));
     await component.download();
-    expect(composeSpy).toHaveBeenCalledOnceWith(state.character()!, pack, { eyes: 'eyes_happy' });
+    expect(composeSpy).toHaveBeenCalledOnceWith(state.character()!, pack, { eyes: 'eyes_neutral' });
   });
 
   it('setAsAvatar() composes with the active expression slots (WYSIWYG — would-have-caught)', async () => {
     const composeSpy = spyOn(rig, 'compose').and.rejectWith(new Error('stop-before-raster'));
     await component.setAsAvatar();
-    expect(composeSpy).toHaveBeenCalledOnceWith(state.character()!, pack, { eyes: 'eyes_happy' });
+    expect(composeSpy).toHaveBeenCalledOnceWith(state.character()!, pack, { eyes: 'eyes_neutral' });
   });
 
   it('maps a successful avatar write to the success status', async () => {

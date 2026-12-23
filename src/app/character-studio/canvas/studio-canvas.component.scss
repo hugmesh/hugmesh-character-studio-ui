@@ -1,14 +1,13 @@
 @use '../../../styles/tokens' as t;
 
 :host {
-  display: block;
+  display: inline-block;
 }
 
 .rig {
   display: block;
-  width: 100%;
-  height: auto;
-  aspect-ratio: 1;
+  width: 256px;
+  height: 256px;
   object-fit: contain;
   /* checker backdrop so a transparent rig reads clearly */
   background-color: #1a1a22;
@@ -28,7 +27,7 @@
 // letterboxes the square rig inside the shrunken box instead of overflowing.
 @media (max-width: #{t.$bp-md - 1px}) {
   .rig {
-    aspect-ratio: auto;
-    height: min(22rem, 36vh);
+    width: min(256px, 100%);
+    height: min(256px, 34vh);
   }
 }

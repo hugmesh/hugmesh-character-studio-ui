@@ -17,7 +17,7 @@
         "category": "eyes", "compatibleHeads": ["*"],
         "tintRegions": [
           {"region": "iris", "svgClass": "region-iris", "defaultPalette": "#3a78c2"},
-          {"region": "pupil", "svgClass": "region-detail", "defaultPalette": "#33303b"},
+          {"region": "detail", "svgClass": "region-detail", "defaultPalette": "#33303b"},
           {"region": "line", "svgClass": "region-line", "defaultPalette": "#5a4450"} ],
         "source": "SRD 5.1", "tags": ["expression", "neutral", "default"] } },
     { "slot": "eyes",
@@ -31,7 +31,7 @@
         "category": "eyes", "compatibleHeads": ["*"],
         "tintRegions": [
           {"region": "iris", "svgClass": "region-iris", "defaultPalette": "#3a78c2"},
-          {"region": "pupil", "svgClass": "region-detail", "defaultPalette": "#33303b"},
+          {"region": "detail", "svgClass": "region-detail", "defaultPalette": "#33303b"},
           {"region": "line", "svgClass": "region-line", "defaultPalette": "#5a4450"} ],
         "source": "SRD 5.1", "tags": ["expression", "sad"] } },
     { "slot": "eyes",
@@ -39,7 +39,7 @@
         "category": "eyes", "compatibleHeads": ["*"],
         "tintRegions": [
           {"region": "iris", "svgClass": "region-iris", "defaultPalette": "#3a78c2"},
-          {"region": "pupil", "svgClass": "region-detail", "defaultPalette": "#33303b"},
+          {"region": "detail", "svgClass": "region-detail", "defaultPalette": "#33303b"},
           {"region": "line", "svgClass": "region-line", "defaultPalette": "#5a4450"} ],
         "source": "SRD 5.1", "tags": ["expression", "angry"] } },
     { "slot": "eyes",
@@ -47,14 +47,14 @@
         "category": "eyes", "compatibleHeads": ["*"],
         "tintRegions": [
           {"region": "iris", "svgClass": "region-iris", "defaultPalette": "#3a78c2"},
-          {"region": "pupil", "svgClass": "region-detail", "defaultPalette": "#33303b"} ],
+          {"region": "detail", "svgClass": "region-detail", "defaultPalette": "#33303b"} ],
         "source": "SRD 5.1", "tags": ["expression", "surprised"] } },
     { "slot": "eyes",
       "part": { "id": "eyes_embarrassed_01", "displayName": "Embarrassed Eyes", "file": "parts/eyes/eyes_embarrassed_01.svg",
         "category": "eyes", "compatibleHeads": ["*"],
         "tintRegions": [
           {"region": "iris", "svgClass": "region-iris", "defaultPalette": "#3a78c2"},
-          {"region": "pupil", "svgClass": "region-detail", "defaultPalette": "#33303b"},
+          {"region": "detail", "svgClass": "region-detail", "defaultPalette": "#33303b"},
           {"region": "line", "svgClass": "region-line", "defaultPalette": "#5a4450"} ],
         "source": "SRD 5.1", "tags": ["expression", "embarrassed", "averted"] } },
     { "slot": "eyes",
@@ -62,7 +62,7 @@
         "category": "eyes", "compatibleHeads": ["*"],
         "tintRegions": [
           {"region": "iris", "svgClass": "region-iris", "defaultPalette": "#3a78c2"},
-          {"region": "pupil", "svgClass": "region-detail", "defaultPalette": "#33303b"},
+          {"region": "detail", "svgClass": "region-detail", "defaultPalette": "#33303b"},
           {"region": "line", "svgClass": "region-line", "defaultPalette": "#5a4450"} ],
         "source": "SRD 5.1", "tags": ["expression", "thinking"] } },
     { "slot": "eyes",
@@ -70,7 +70,7 @@
         "category": "eyes", "compatibleHeads": ["*"],
         "tintRegions": [
           {"region": "iris", "svgClass": "region-iris", "defaultPalette": "#3a78c2"},
-          {"region": "pupil", "svgClass": "region-detail", "defaultPalette": "#33303b"},
+          {"region": "detail", "svgClass": "region-detail", "defaultPalette": "#33303b"},
           {"region": "line", "svgClass": "region-line", "defaultPalette": "#5a4450"} ],
         "source": "SRD 5.1", "tags": ["expression", "wink"] } },
     { "slot": "eyes",
@@ -78,7 +78,7 @@
         "category": "eyes", "compatibleHeads": ["*"],
         "tintRegions": [
           {"region": "iris", "svgClass": "region-iris", "defaultPalette": "#3a78c2"},
-          {"region": "pupil", "svgClass": "region-detail", "defaultPalette": "#33303b"},
+          {"region": "detail", "svgClass": "region-detail", "defaultPalette": "#33303b"},
           {"region": "line", "svgClass": "region-line", "defaultPalette": "#5a4450"} ],
         "source": "SRD 5.1", "tags": ["expression", "sleepy", "half-lid"] } },
     { "slot": "eyes",
@@ -86,7 +86,7 @@
         "category": "eyes", "compatibleHeads": ["*"],
         "tintRegions": [
           {"region": "iris", "svgClass": "region-iris", "defaultPalette": "#3a78c2"},
-          {"region": "pupil", "svgClass": "region-detail", "defaultPalette": "#33303b"},
+          {"region": "detail", "svgClass": "region-detail", "defaultPalette": "#33303b"},
           {"region": "line", "svgClass": "region-line", "defaultPalette": "#5a4450"} ],
         "source": "SRD 5.1", "tags": ["expression", "smug", "half-lid"] } },
     { "slot": "eyes",
@@ -94,7 +94,7 @@
         "category": "eyes", "compatibleHeads": ["reptile"],
         "tintRegions": [
           {"region": "iris", "svgClass": "region-iris", "defaultPalette": "#a3cc3f"},
-          {"region": "pupil", "svgClass": "region-detail", "defaultPalette": "#33303b"},
+          {"region": "detail", "svgClass": "region-detail", "defaultPalette": "#33303b"},
           {"region": "line", "svgClass": "region-line", "defaultPalette": "#5a4450"} ],
         "source": "SRD 5.1", "tags": ["reptile", "dragon", "slit-pupil"] } },
     { "slot": "eyes",

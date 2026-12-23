@@ -9,13 +9,12 @@ import { PaletteComponent } from './palette/palette.component';
 import { DrawComponent } from './draw/draw.component';
 import { ExportPanelComponent } from './export/export-panel.component';
 import { AiAssistComponent } from './ai-assist/ai-assist.component';
-import { ExpressionMakerComponent } from './expressions/expression-maker.component';
-import { StickerMakerComponent } from './stickers/sticker-maker.component';
+import { ExpressionPreviewComponent } from './expression-preview/expression-preview.component';
 import { LipSyncPanelComponent } from './lipsync/lip-sync-panel.component';
 import { LipSyncService } from './lipsync/lip-sync.service';
 import { RigPanelComponent } from './rig/rig-panel.component';
 import { Box } from './rig/rig-fit';
-import { LocalCopyService } from './services/local-copy.service';
+import { PartGeometryService } from './services/part-geometry.service';
 import { MOUTH_SLOT, SvgRigService } from './services/svg-rig.service';
 import { ExpressionPreset, PartManifest } from './models/vn-manifest';
 import { VnCharacter } from './models/vn-character';
@@ -30,9 +29,7 @@ import { randomizeCharacter } from './util/randomize';
 export const AUTOSAVE_DEBOUNCE_MS = 800;
 
 /** Autosave lifecycle surfaced in the aria-live indicator (`cs-autosave`). */
-export type SaveState = 'idle' | 'saved' | 'local' | 'error';
-
-export type StudioTab = 'face' | 'body' | 'colours' | 'expressions' | 'stickers' | 'more';
+export type SaveState = 'idle' | 'saved' | 'error';
 
 /**
  * Root of the VN character-studio creator (Phase B0). Loads the asset library
@@ -63,8 +60,7 @@ export type StudioTab = 'face' | 'body' | 'colours' | 'expressions' | 'stickers'
     DrawComponent,
     ExportPanelComponent,
     AiAssistComponent,
-    ExpressionMakerComponent,
-    StickerMakerComponent,
+    ExpressionPreviewComponent,
     LipSyncPanelComponent,
     RigPanelComponent,
   ],
@@ -78,16 +74,7 @@ export class CharacterStudioComponent implements OnInit, OnDestroy {
 
   protected readonly lipsync = inject(LipSyncService);
   private readonly rig = inject(SvgRigService);
-  private readonly localCopy = inject(LocalCopyService);
-  readonly tabs: readonly { id: StudioTab; label: string }[] = [
-    { id: 'face', label: 'Face' },
-    { id: 'body', label: 'Body & outfit' },
-    { id: 'colours', label: 'Colours' },
-    { id: 'expressions', label: 'Expressions' },
-    { id: 'stickers', label: 'Stickers' },
-    { id: 'more', label: 'More' },
-  ];
-  readonly tab = signal<StudioTab>('face');
+  private readonly geometry = inject(PartGeometryService);
   readonly status = signal('Loading character assets…');
   /**
    * The chosen mouth's measured bounds on the pack canvas — what the lip-sync
@@ -199,13 +186,13 @@ export class CharacterStudioComponent implements OnInit, OnDestroy {
     effect(() => {
       const pack = this.pack();
       const c = this.state.character();
-      const expression = this.state.activeExpressionSlots();
-      if (!pack || !c || c.packId !== pack.packId) {
+      const mouthId = this.state.activeExpressionSlots()[MOUTH_SLOT] ?? c?.slots[MOUTH_SLOT];
+      const user = c?.userParts?.[MOUTH_SLOT];
+      if (!pack || !c || (!mouthId && !user)) {
         this.mouthBox.set(null);
         return;
       }
-      this.rig.boundsOf(MOUTH_SLOT, c, pack, expression).then(
-        bounds => this.mouthBox.set(bounds?.box ?? null), () => this.mouthBox.set(null));
+      void this.measureMouth(pack, mouthId ?? null, user?.svgInline ?? null).then(box => this.mouthBox.set(box));
     });
 
     // Debounced autosave (issue #1): every state mutation lands here via the
@@ -384,18 +371,12 @@ export class CharacterStudioComponent implements OnInit, OnDestroy {
       this.lastPersisted = serialized;
       // This pack now owns the save — switching away is a browse from here on.
       this.persistedPackId.set(def.packId);
-      this.localCopy.clear();
       this.saveState.set('saved');
       return true;
     } catch {
-      // Keep lastPersisted stale so the next edit retries. Meanwhile this
-      // browser holds the character, and the aria-live indicator says which.
-      if (this.localCopy.save(def)) {
-        this.persistedPackId.set(def.packId);
-        this.saveState.set('local');
-      } else {
-        this.saveState.set('error');
-      }
+      // Keep lastPersisted stale so the next edit retries; the aria-live
+      // indicator says the edits are local-only rather than silently lying.
+      this.saveState.set('error');
       return false;
     }
   }
@@ -425,6 +406,22 @@ export class CharacterStudioComponent implements OnInit, OnDestroy {
   /** Flush a pending (debounced, not-yet-fired) save on navigation away. */
   ngOnDestroy(): void {
     this.flushPendingSave();
+  }
+
+  private async measureMouth(pack: PartManifest, partId: string | null, userSvg: string | null): Promise<Box | null> {
+    if (userSvg) {
+      return this.geometry.bboxOf(`user:${pack.packId}:${MOUTH_SLOT}:${userSvg.length}`, userSvg, pack.canvas);
+    }
+    const part = pack.slots.find(s => s.slot === MOUTH_SLOT)?.parts.find(p => p.id === partId);
+    if (!part) {
+      return null;
+    }
+    try {
+      const markup = await this.rig.partMarkup(pack, part);
+      return await this.geometry.bboxOf(`${pack.packId}:${part.id}`, markup, pack.canvas);
+    } catch {
+      return null;
+    }
   }
 
   /**
@@ -474,8 +471,6 @@ export class CharacterStudioComponent implements OnInit, OnDestroy {
     } catch {
       saved = null;
     }
-    // Nothing on the server: this browser may hold what could not be saved there.
-    saved ??= this.localCopy.load();
     if (!saved) {
       return;
     }
@@ -573,19 +568,6 @@ export class CharacterStudioComponent implements OnInit, OnDestroy {
     }
     this.persistedPackId.set(def.packId);
     void this.saveNow();
-  }
-
-  /** Arrow keys, Home and End move along the tabs, as in any tab list. */
-  onTabKey(ev: KeyboardEvent): void {
-    const at = this.tabs.findIndex(t => t.id === this.tab());
-    const last = this.tabs.length - 1;
-    const to = { ArrowRight: at === last ? 0 : at + 1, ArrowLeft: at === 0 ? last : at - 1, Home: 0, End: last }[ev.key];
-    if (to === undefined) {
-      return;
-    }
-    ev.preventDefault();
-    this.tab.set(this.tabs[to].id);
-    (ev.currentTarget as HTMLElement).querySelectorAll<HTMLElement>('[role="tab"]')[to].focus();
   }
 
   /** "Surprise me" — replace the character with a random-but-valid one. */

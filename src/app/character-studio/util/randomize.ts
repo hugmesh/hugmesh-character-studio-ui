@@ -40,9 +40,6 @@ export const CURATED_COLORS: readonly string[] = [
   '#dc4b3e',
 ];
 
-/** Eyes, brows and mouths drawn for one expression (or one speech sound), not as a resting face. */
-const EXPRESSIVE = /_(happy|sad|angry|surprised|embarrassed|thinking|wink|sleepy|smug|talk)_/;
-
 /** Chance an OPTIONAL slot gets a part at all (else it stays empty). */
 const OPTIONAL_PART_PROBABILITY = 0.6;
 
@@ -107,12 +104,6 @@ export function randomizeCharacter(pack: PartManifest, rng: () => number): VnCha
     // empty (which would make the character unexportable forever).
     if (slot.required && candidates.length === 0) {
       candidates = slot.parts;
-    }
-
-    // The neutral face should not be crying or shouting; expressions do that.
-    const resting = candidates.filter(p => !EXPRESSIVE.test(p.id));
-    if (['eyes', 'brows', 'mouth'].includes(slot.slot) && resting.length > 0) {
-      candidates = resting;
     }
 
     const include = slot.required || rng() < OPTIONAL_PART_PROBABILITY;
