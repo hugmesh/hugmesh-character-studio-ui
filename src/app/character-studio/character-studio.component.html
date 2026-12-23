@@ -1,10 +1,8 @@
 <section class="character-studio" aria-labelledby="cs-title">
   <h1 id="cs-title">Character Studio</h1>
   <p class="lede">
-    Build a layered anthro/furry character and set it as your avatar. Choose a
-    part to update the live preview, recolour it, and preview an expression. When
-    you're happy, download a PNG or set it as your avatar — the avatar upload is
-    moderated server-side.
+    Pick a face, body and outfit, move the eyes, brows and mouth where you want
+    them, make expressions and stickers, then use the result as your avatar.
   </p>
 
   <!-- Status/error region (export 422, asset-load errors land here in later steps). -->
@@ -14,7 +12,8 @@
   <p class="autosave" role="status" aria-live="polite" data-testid="cs-autosave">
     @switch (saveState()) {
       @case ('saved') { Saved. }
-      @case ('error') { Autosave failed — your latest edits are only on this device. }
+      @case ('local') { Saved in this browser only. }
+      @case ('error') { Autosave failed — your latest edits are gone when you close this page. }
     }
   </p>
   @if (error()) {
@@ -52,29 +51,49 @@
       </p>
     }
     @if (state.character(); as c) {
-      <hug-ai-assist [pack]="p" />
       <div class="studio" data-testid="cs-studio">
-        <div class="preview">
-          <hug-studio-canvas
-            [pack]="p"
-            [character]="c"
-            [expressionSlots]="state.activeExpressionSlots()"
-            [viseme]="lipsync.viseme()"
-            [mouthBox]="mouthBox()"
-            [ariaLabel]="canvasAlt()"
-          />
-          <p class="validity" aria-live="polite" data-testid="cs-validity">
-            {{ state.isValid() ? 'Ready to export' : 'Fill all required slots' }}
-          </p>
+        <div class="side">
+          <div class="preview">
+            <hug-studio-canvas
+              [pack]="p"
+              [character]="state.shownCharacter() ?? c"
+              [expressionSlots]="state.activeExpressionSlots()"
+              [viseme]="lipsync.viseme()"
+              [mouthBox]="mouthBox()"
+              [ariaLabel]="canvasAlt()"
+            />
+            <p class="validity" aria-live="polite" data-testid="cs-validity">
+              {{ state.isValid() ? 'Ready to export' : 'Fill all required slots' }}
+            </p>
+          </div>
           <hug-export-panel [pack]="p" />
         </div>
         <div class="controls">
-          <hug-part-picker [pack]="p" />
-          <hug-palette [pack]="p" />
-          <hug-expression-preview />
-          <hug-lip-sync-panel />
-          <hug-rig-panel [pack]="p" />
-          <hug-draw [pack]="p" />
+          <div class="tabs" role="tablist" aria-label="Character settings" (keydown)="onTabKey($event)">
+            @for (t of tabs; track t.id) {
+              <button type="button" role="tab" [id]="'cs-tab-' + t.id" [attr.data-testid]="'cs-tab-' + t.id"
+                      aria-controls="cs-panel" [attr.aria-selected]="tab() === t.id"
+                      [attr.tabindex]="tab() === t.id ? 0 : -1" (click)="tab.set(t.id)">{{ t.label }}</button>
+            }
+          </div>
+          <!-- One panel for every tab. Its parts stay in the page and are only
+               hidden, so a half-made expression or sticker sheet survives a look
+               at another tab. -->
+          <div class="panel" id="cs-panel" role="tabpanel" [attr.aria-labelledby]="'cs-tab-' + tab()">
+            <hug-part-picker [hidden]="tab() !== 'face' && tab() !== 'body'" [pack]="p"
+                             [group]="tab() === 'body' ? 'body' : 'face'" />
+            <hug-palette [hidden]="tab() !== 'colours'" [pack]="p" />
+            <div [hidden]="tab() !== 'expressions'">
+              <hug-expression-maker [pack]="p" />
+              <hug-lip-sync-panel />
+            </div>
+            <hug-sticker-maker [hidden]="tab() !== 'stickers'" [pack]="p" />
+            <div [hidden]="tab() !== 'more'">
+              <hug-ai-assist [pack]="p" />
+              <hug-draw [pack]="p" />
+              <hug-rig-panel [pack]="p" />
+            </div>
+          </div>
         </div>
       </div>
     }

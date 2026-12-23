@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <style>.region-iris{fill:var(--region-iris,#3a78c2)}.region-line{fill:none;stroke:var(--region-line,#4a3526);stroke-width:14;stroke-linecap:round;stroke-linejoin:round}</style>
+  <!-- wink: one eye open, one a happy arc -->
+  <ellipse class="region-iris" cx="440" cy="300" rx="38" ry="38"/>
+  <path class="region-line" d="M546 312 q38 -44 76 0"/>
+</svg>

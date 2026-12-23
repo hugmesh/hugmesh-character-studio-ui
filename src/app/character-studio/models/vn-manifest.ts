@@ -107,6 +107,8 @@ export interface PartManifest {
    */
   attribution?: string;
   canvas: { width: number; height: number };
+  /** OPTIONAL — the character to start from (slot → partId); an optional slot it leaves out starts empty. */
+  starter?: Record<string, string>;
   slots: SlotDef[];
   /**
    * OPTIONAL — slots an expression may override (e.g. `["eyes","brows","mouth"]`).

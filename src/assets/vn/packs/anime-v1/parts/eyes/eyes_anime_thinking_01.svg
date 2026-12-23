@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <style>.region-iris{fill:var(--region-iris,#7b68c9)}.region-detail{fill:var(--region-detail,#2b2438)}.region-line{fill:none;stroke:var(--region-line,#3b3441);stroke-width:18;stroke-linecap:round;stroke-linejoin:round}</style>
+  <!-- Thinking anime eyes: irises drift up and to one side under a level lid -->
+  <ellipse fill="#ffffff" cx="440" cy="310" rx="46" ry="50"/>
+  <ellipse fill="#ffffff" cx="584" cy="310" rx="46" ry="50"/>
+  <ellipse class="region-iris" cx="453" cy="298" rx="30" ry="38"/>
+  <ellipse class="region-iris" cx="597" cy="298" rx="30" ry="38"/>
+  <ellipse class="region-detail" cx="457" cy="294" rx="12" ry="18"/>
+  <ellipse class="region-detail" cx="601" cy="294" rx="12" ry="18"/>
+  <ellipse fill="#ffffff" cx="446" cy="282" rx="8" ry="8"/>
+  <ellipse fill="#ffffff" cx="590" cy="282" rx="8" ry="8"/>
+  <ellipse fill="#ffffff" cx="464" cy="316" rx="4" ry="4"/>
+  <ellipse fill="#ffffff" cx="608" cy="316" rx="4" ry="4"/>
+  <path class="region-line" d="M 486 264 Q 436 246 394 276 L 386 286"/>
+  <path class="region-line" d="M 538 264 Q 588 246 630 276 L 638 286"/>
+  <path class="region-line" d="M 410 360 Q 436 370 462 360"/>
+  <path class="region-line" d="M 614 360 Q 588 370 562 360"/>
+</svg>

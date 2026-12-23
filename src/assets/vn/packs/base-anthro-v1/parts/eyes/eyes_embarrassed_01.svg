@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <style>.region-iris{fill:var(--region-iris,#3a78c2)}</style>
+  <!-- embarrassed: looking aside over a blush -->
+  <ellipse fill="#f08c9c" cx="396" cy="386" rx="28" ry="13" opacity="0.55"/>
+  <ellipse fill="#f08c9c" cx="628" cy="386" rx="28" ry="13" opacity="0.55"/>
+  <ellipse fill="#ffffff" cx="440" cy="304" rx="40" ry="34"/>
+  <ellipse fill="#ffffff" cx="584" cy="304" rx="40" ry="34"/>
+  <ellipse class="region-iris" cx="453" cy="306" rx="26" ry="28"/>
+  <ellipse class="region-iris" cx="597" cy="306" rx="26" ry="28"/>
+</svg>

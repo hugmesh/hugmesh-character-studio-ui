@@ -47,12 +47,15 @@ export class StudioCanvasComponent {
   readonly src = computed<SafeUrl>(() => this.sanitizer.bypassSecurityTrustUrl(this.url()));
 
   constructor() {
+    let latest = 0;
     effect(() => {
       const def = this.character();
       const pack = this.pack();
       const expr = this.expressionSlots();
       const opts = { viseme: this.viseme(), mouthBox: this.mouthBox() };
-      void this.rig.composeDataUrl(def, pack, expr, opts).then(u => this.url.set(u));
+      // A drawing that has to fetch a part can finish after the one that replaced it.
+      const run = ++latest;
+      void this.rig.composeDataUrl(def, pack, expr, opts).then(u => run === latest && this.url.set(u));
     });
   }
 }

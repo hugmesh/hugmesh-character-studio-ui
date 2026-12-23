@@ -25,6 +25,6 @@ Feature: Pack switching loads every enabled asset pack
     Examples:
       | packId          | slots |
       | base-anthro-v1  | 5     |
-      | srd-taxonomy-v1 | 4     |
+      | srd-taxonomy-v1 | 11    |
       | menagerie-v1    | 12    |
       | anime-v1        | 12    |

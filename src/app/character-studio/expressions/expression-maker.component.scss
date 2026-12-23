@@ -1,0 +1,39 @@
+@use '../../../styles/maker';
+
+:host {
+  display: block;
+
+  @include maker.controls;
+}
+
+.custom {
+  display: grid;
+  gap: 0.4rem;
+  margin: 0 0 0.75rem;
+  padding: 0;
+  list-style: none;
+
+  li { display: flex; align-items: center; gap: 0.4rem; }
+  .chip { flex: 1; text-align: start; overflow: hidden; text-overflow: ellipsis; }
+}
+
+.maker {
+  border-top: 1px solid maker.$border;
+  padding-top: 0.25rem;
+
+  h4 { text-transform: capitalize; }
+}
+
+.strip {
+  display: flex;
+  gap: 0.4rem;
+  overflow-x: auto;
+  padding: 5px;
+}
+
+.tile {
+  flex: none;
+  padding: 4px;
+
+  &[aria-pressed='true'] { border-color: maker.$accent-text; outline: 2px solid maker.$accent-text; }
+}

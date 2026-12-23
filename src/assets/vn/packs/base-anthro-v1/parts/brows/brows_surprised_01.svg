@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <style>.region-line{fill:none;stroke:var(--region-line,#4a3526);stroke-width:14;stroke-linecap:round;stroke-linejoin:round}</style>
+  <!-- surprised: raised high -->
+  <path class="region-line" d="M404 224 q36 -28 72 -4"/>
+  <path class="region-line" d="M548 220 q36 -24 72 4"/>
+</svg>

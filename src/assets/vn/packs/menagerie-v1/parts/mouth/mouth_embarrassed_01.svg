@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <style>.region-line{fill:none;stroke:var(--region-line,#4a3526);stroke-width:14;stroke-linecap:round;stroke-linejoin:round}</style>
+  <!-- Embarrassed mouth: a flustered wavy line -->
+  <path class="region-line" d="M464 440 Q476 428 488 440 Q500 452 512 440 Q524 428 536 440 Q548 452 560 440"/>
+</svg>

@@ -2,13 +2,13 @@
   <legend>Colours</legend>
   @for (region of regions(); track region) {
     <label class="swatch">
-      <span class="name">{{ region }}</span>
+      <span class="name">{{ labelOf(region) }}</span>
       <input
         type="color"
         [attr.data-testid]="'cs-palette-' + region"
         [value]="colorOf(region)"
         (input)="onColor(region, $event)"
-        [attr.aria-label]="region + ' colour'"
+        [attr.aria-label]="labelOf(region) + ' colour'"
       />
     </label>
   }
