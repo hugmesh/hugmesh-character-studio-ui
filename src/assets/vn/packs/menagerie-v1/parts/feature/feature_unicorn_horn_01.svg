@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-detail{fill:var(--region-detail,#e5d3a7)}.region-accent{fill:var(--region-accent,#f7f1df)}.region-fur{fill:var(--region-fur,#f0ebf6)}</style>
+  <style>.region-detail{fill:var(--region-detail,#e6d3a3)}.region-accent{fill:var(--region-accent,#f8f1dd)}.region-fur{fill:var(--region-fur,#f0ebf7)}</style>
   <!-- Unicorn horn: slender spiral horn rising from the center of the brow, with pale twist bands, an edge highlight, and a soft fur burr at the base. -->
-  <path class="region-detail" d="M513.7 52.3Q524.4 140.5 539.5 234.6Q542 250 529.1 256.1Q512 261.9 494.9 256.1Q482 250 484.5 234.6Q499.6 140.5 510.3 52.3Q512 38 513.7 52.3Z"/>
-  <path class="region-accent" d="M490.9 215.4L535.1 230.6Q539 232 539.7 236.1L540.3 239.9Q541 244 537.1 242.7L488.9 227.3Q485 226 485.7 221.9L486.3 218.1Q487 214 490.9 215.4Z"/>
-  <path class="region-accent" d="M497.8 169.7L529.2 184.3Q533 186 533.7 190.1L534.3 193.9Q535 198 531.2 196.4L495.8 181.6Q492 180 492.7 175.9L493.3 172.1Q494 168 497.8 169.7Z"/>
-  <path class="region-accent" d="M503.5 124.2L522.5 135.8Q526 138 526.7 142.1L527.3 145.9Q528 150 524.4 148.1L501.6 135.9Q498 134 498.7 129.9L499.3 126.1Q500 122 503.5 124.2Z"/>
-  <path class="region-accent" d="M509.1 84.7L516.9 91.3Q520 94 520.7 98.1L521.3 101.9Q522 106 518.6 103.7L507.4 96.3Q504 94 504.7 89.9L505.3 86.1Q506 82 509.1 84.7Z"/>
-  <path class="region-accent" d="M483 245.6Q512 260.4 541 245.6Q544 244 544.7 247.4L545.3 250.6Q546 254 542.9 255.5Q512 270.5 481.1 255.5Q478 254 478.7 250.6L479.3 247.4Q480 244 483 245.6Z"/>
-  <path class="region-accent" d="M505.8 64.3Q498 149.3 488.4 221.2Q488 224 490.7 225.4L493.3 226.6Q496 228 496.4 225.1Q506 149.4 511.8 66.2Q512 64 510 63.3L508 62.7Q506 62 505.8 64.3Z"/>
+  <path class="region-detail" d="M512 38 Q524 140 542 250 Q512 268 482 250 Q500 140 512 38 Z"/>
+  <path class="region-accent" d="M487 214 L539 232 L541 244 L485 226 Z"/>
+  <path class="region-accent" d="M494 168 L533 186 L535 198 L492 180 Z"/>
+  <path class="region-accent" d="M500 122 L526 138 L528 150 L498 134 Z"/>
+  <path class="region-accent" d="M506 82 L520 94 L522 106 L504 94 Z"/>
+  <path class="region-accent" d="M480 244 Q512 262 544 244 L546 254 Q512 272 478 254 Z"/>
+  <path class="region-accent" d="M506 62 Q498 150 488 224 L496 228 Q506 150 512 64 Z"/>
   <ellipse class="region-fur" cx="512" cy="258" rx="44" ry="16"/>
-  <path class="region-fur" d="M464.7 251Q450.5 248.7 440.3 253Q430 260 442.3 265.9Q453.7 269.4 467.1 267.1Q472 266 471.3 261.2L470.7 256.8Q470 252 464.7 251Z"/>
-  <path class="region-fur" d="M559.3 251Q573.5 248.7 583.7 253Q594 260 581.7 265.9Q570.3 269.4 556.9 267.1Q552 266 552.7 261.2L553.3 256.8Q554 252 559.3 251Z"/>
+  <path class="region-fur" d="M470 252 q-26 -6 -40 8 q18 12 42 6 z"/>
+  <path class="region-fur" d="M554 252 q26 -6 40 8 q-18 12 -42 6 z"/>
 </svg>

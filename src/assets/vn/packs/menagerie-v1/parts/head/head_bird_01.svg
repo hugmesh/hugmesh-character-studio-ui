@@ -1,17 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-fur{fill:var(--region-fur,#f2c560)}.region-accent{fill:var(--region-accent,#f9f0de)}.region-detail{fill:var(--region-detail,#e99a4d)}</style>
+  <style>.region-fur{fill:var(--region-fur,#f2c14e)}.region-accent{fill:var(--region-accent,#faf0dc)}.region-detail{fill:var(--region-detail,#e8933a)}</style>
   <!-- Songbird head: small round skull with crown tuft and cheek fluff, cream face patch, short conical beak. -->
   <circle class="region-fur" cx="512" cy="330" r="192"/>
-  <path class="region-fur" d="M481.6 130.3Q486.8 113.2 496.7 101.3Q506 92 509.2 106.4Q510.2 115.6 508.4 124.5Q504 138 514.5 127Q521.3 121 528.9 117.1Q542 112 538.6 127.3Q532.5 145.8 518 156Q504.7 158.7 491.4 153.4Q478 146 481.6 130.3Z"/>
-  <path class="region-fur" d="M416.1 159.9Q410.1 145.8 410.2 132.9Q412 120 423.4 127.7Q431.7 135 436.8 146.1Q440 154 433.2 158.8L426.8 163.2Q420 168 416.1 159.9Z"/>
-  <path class="region-fur" d="M607.9 159.9Q613.9 145.8 613.8 132.9Q612 120 600.6 127.7Q592.3 135 587.2 146.1Q584 154 590.8 158.8L597.2 163.2Q604 168 607.9 159.9Z"/>
-  <path class="region-fur" d="M313.6 376.6Q297.5 383.5 287.4 396.3Q280 408 294.9 411Q304.7 411.8 313.6 409.4Q326 404 317.8 417Q312.9 426.4 310.4 436.1Q308 450 322.3 444.9Q335 439 343.8 429.2Q352 418 345.1 404.7L334.9 385.3Q328 372 313.6 376.6Z"/>
-  <path class="region-fur" d="M710.4 376.6Q726.5 383.5 736.6 396.3Q744 408 729.1 411Q719.3 411.8 710.4 409.4Q698 404 706.2 417Q711.1 426.4 713.6 436.1Q716 450 701.7 444.9Q689 439 680.2 429.2Q672 418 678.9 404.7L689.1 385.3Q696 372 710.4 376.6Z"/>
+  <path class="region-fur" d="M478 146 q6 -36 28 -54 q8 24 -2 46 q16 -20 38 -26 q-4 30 -24 44 q-20 4 -40 -10 z"/>
+  <path class="region-fur" d="M420 168 q-14 -26 -8 -48 q20 10 28 34 z"/>
+  <path class="region-fur" d="M604 168 q14 -26 8 -48 q-20 10 -28 34 z"/>
+  <path class="region-fur" d="M328 372 q-34 8 -48 36 q26 8 46 -4 q-16 22 -18 46 q30 -8 44 -32 z"/>
+  <path class="region-fur" d="M696 372 q34 8 48 36 q-26 8 -46 -4 q16 22 18 46 q-30 -8 -44 -32 z"/>
   <ellipse class="region-accent" cx="512" cy="352" rx="130" ry="116"/>
-  <path class="region-accent" d="M426.5 243.5Q464 229.7 504.4 233.2Q512 234 510.6 241.5L509.4 248.5Q508 256 500.2 255.1Q464.2 251.8 432.3 263.5Q426 266 424 259.2L422 252.8Q420 246 426.5 243.5Z"/>
-  <path class="region-accent" d="M597.5 243.5Q560 229.7 519.6 233.2Q512 234 513.4 241.5L514.6 248.5Q516 256 523.8 255.1Q559.8 251.8 591.7 263.5Q598 266 600 259.2L602 252.8Q604 246 597.5 243.5Z"/>
-  <path class="region-detail" d="M471 396L553 396Q568 396 561.4 409.8Q548 433.9 526 448Q512 458 498 448Q476 433.9 462.6 409.8Q456 396 471 396Z"/>
-  <path class="region-detail" d="M494.1 455.1Q512 462.9 529.9 455.1Q542 448 537.2 459.2Q529.6 469.3 512 472Q494.4 469.3 486.8 459.2Q482 448 494.1 455.1Z"/>
-  <ellipse fill="#f2a0b3" opacity="0.55" cx="374" cy="404" rx="32" ry="18"/>
-  <ellipse fill="#f2a0b3" opacity="0.55" cx="650" cy="404" rx="32" ry="18"/>
+  <path class="region-accent" d="M420 246 q44 -18 92 -12 l-4 22 q-44 -6 -82 10 z"/>
+  <path class="region-accent" d="M604 246 q-44 -18 -92 -12 l4 22 q44 -6 82 10 z"/>
+  <path class="region-detail" d="M456 396 h112 q-14 34 -42 52 q-14 10 -28 0 q-28 -18 -42 -52 z"/>
+  <path class="region-detail" d="M482 448 q30 22 60 0 q-4 20 -30 24 q-26 -4 -30 -24 z"/>
 </svg>

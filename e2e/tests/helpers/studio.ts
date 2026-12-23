@@ -35,7 +35,7 @@ export const TESTIDS = {
 } as const;
 
 /** The studio shows one tab at a time; the others stay in the page, hidden. */
-export type Tab = 'face' | 'body' | 'colours' | 'expressions' | 'moves' | 'stickers' | 'more';
+export type Tab = 'face' | 'body' | 'colours' | 'expressions' | 'stickers' | 'more';
 
 const FACE_TAB_SLOTS = ['head', 'eyes', 'brows', 'mouth', 'ears', 'markings', 'hair', 'feature'];
 

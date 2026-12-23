@@ -1,17 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-fur{fill:var(--region-fur,#d3bda7)}.region-accent{fill:var(--region-accent,#f3e8db)}.region-detail{fill:var(--region-detail,#da8496)}</style>
+  <style>.region-fur{fill:var(--region-fur,#c9b29a)}.region-accent{fill:var(--region-accent,#f0e4d6)}.region-detail{fill:var(--region-detail,#d4788c)}</style>
   <!-- Lapine body: pear torso with big rounded haunches, cream belly and chest tuft, oversized feet with pink pads -->
-  <path class="region-fur" d="M512 402Q416 402 390 498Q357.2 564.4 363 634Q371.2 710.5 512 717.5Q652.8 710.5 661 634Q666.8 564.4 634 498Q608 402 512 402Z"/>
-  <ellipse class="region-accent" cx="512" cy="576.5" rx="90.2" ry="104.5"/>
-  <path class="region-fur" d="M418.8 571.9C456.5 579.3 476.6 618.6 463.7 659.6C450.8 700.7 409.7 727.9 372 720.4C337.4 713 319.1 673.7 330.9 632.7C342.7 591.7 381.3 564.4 418.8 571.9Z"/>
-  <path class="region-fur" d="M605.2 571.9C642.7 564.4 681.3 591.7 693.1 632.7C704.9 673.7 686.6 713 652 720.4C614.3 727.9 573.2 700.7 560.3 659.6C547.4 618.6 567.5 579.3 605.2 571.9Z"/>
-  <ellipse class="region-fur" cx="441.6" cy="707.1" rx="68.2" ry="26.1"/>
-  <ellipse class="region-fur" cx="582.4" cy="707.1" rx="68.2" ry="26.1"/>
-  <path class="region-accent" d="M483 463.7Q512 452.3 541 463.7Q554 470 548.4 483.3Q536.8 503.5 512 503.5Q487.2 503.5 475.6 483.3Q470 470 483 463.7Z"/>
-  <circle class="region-detail" cx="441.6" cy="710.5" r="21.1"/>
-  <circle class="region-detail" cx="582.4" cy="710.5" r="21.1"/>
-  <circle class="region-detail" cx="402" cy="700.1" r="8.9"/>
-  <circle class="region-detail" cx="481.2" cy="700.1" r="8.9"/>
-  <circle class="region-detail" cx="542.8" cy="700.1" r="8.9"/>
-  <circle class="region-detail" cx="622" cy="700.1" r="8.9"/>
+  <path class="region-fur" d="M512 402 q-96 0 -122 96 q-20 76 -14 156 q8 88 136 96 q128 -8 136 -96 q6 -80 -14 -156 q-26 -96 -122 -96 z"/>
+  <ellipse class="region-accent" cx="512" cy="590" rx="82" ry="118"/>
+  <ellipse class="region-fur" cx="406" cy="668" rx="64" ry="88" transform="rotate(14 406 668)"/>
+  <ellipse class="region-fur" cx="618" cy="668" rx="64" ry="88" transform="rotate(-14 618 668)"/>
+  <ellipse class="region-fur" cx="448" cy="738" rx="62" ry="30"/>
+  <ellipse class="region-fur" cx="576" cy="738" rx="62" ry="30"/>
+  <path class="region-accent" d="M470 470 q42 -24 84 0 q-10 34 -42 34 q-32 0 -42 -34 z"/>
+  <ellipse class="region-detail" cx="448" cy="742" rx="28" ry="13"/>
+  <ellipse class="region-detail" cx="576" cy="742" rx="28" ry="13"/>
+  <circle class="region-detail" cx="412" cy="730" r="9"/>
+  <circle class="region-detail" cx="484" cy="730" r="9"/>
+  <circle class="region-detail" cx="540" cy="730" r="9"/>
+  <circle class="region-detail" cx="612" cy="730" r="9"/>
 </svg>

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-line{fill:none;stroke:var(--region-line,#5a4450);stroke-width:17;stroke-linecap:round;stroke-linejoin:round}</style>
-  <!-- Quirk brows -->
-  <path class="region-line" d="M408 254Q442 242 476 254"/>
-  <path class="region-line" d="M616 228Q582 202 548 232"/>
+  <style>.region-line{fill:none;stroke:var(--region-line,#4a3526);stroke-width:14;stroke-linecap:round;stroke-linejoin:round}</style>
+  <!-- one level, one raised -->
+  <path class="region-line" d="M404 252 h72"/>
+  <path class="region-line" d="M548 228 q36 -24 72 -4"/>
 </svg>

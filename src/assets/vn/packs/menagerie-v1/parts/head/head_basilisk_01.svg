@@ -1,22 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-fur{fill:var(--region-fur,#8faf6f)}.region-accent{fill:var(--region-accent,#e2ecb3)}.region-detail{fill:var(--region-detail,#d7b958)}.region-line{fill:var(--region-line,#54404c)}</style>
+  <style>.region-fur{fill:var(--region-fur,#6e8f4a)}.region-accent{fill:var(--region-accent,#dbe6a8)}.region-detail{fill:var(--region-detail,#d9b84a)}.region-line{fill:var(--region-line,#3a4d26)}</style>
   <!-- Basilisk head: jagged flared serpent hood with pale inner face and eyespots, smooth skull topped by a small golden crown crest, stern brow scutes -->
-  <path class="region-fur" d="M512 118Q354.5 133.4 278.2 270.5Q272 282 284.2 286.8L295.8 291.2Q308 296 300.4 306.9Q257.7 372 272.7 444.3Q276 458 290.3 454.6L303.7 451.4Q318 448 320.5 461.1Q339.1 543.6 430 590Q470 610 512 614Q554 610 594 590Q684.9 543.6 703.5 461.1Q706 448 720.3 451.4L733.7 454.6Q748 458 751.3 444.3Q766.3 372 723.6 306.9Q716 296 728.2 291.2L739.8 286.8Q752 282 745.8 270.5Q669.5 133.4 512 118Z"/>
-  <path class="region-accent" d="M512 154Q380 168 318 292Q282 380 320 456Q356 546 458 578Q486 588 512 590Q538 588 566 578Q668 546 704 456Q742 380 706 292Q644 168 512 154Z"/>
+  <path class="region-fur" d="M512 118 Q348 134 272 282 L308 296 Q252 372 276 458 L318 448 Q332 540 430 590 Q470 610 512 614 Q554 610 594 590 Q692 540 706 448 L748 458 Q772 372 716 296 L752 282 Q676 134 512 118 Z"/>
+  <path class="region-accent" d="M512 154 Q380 168 318 292 Q282 380 320 456 Q356 546 458 578 Q486 588 512 590 Q538 588 566 578 Q668 546 704 456 Q742 380 706 292 Q644 168 512 154 Z"/>
   <circle class="region-detail" cx="326" cy="400" r="22"/>
   <circle class="region-accent" cx="326" cy="400" r="10"/>
   <circle class="region-detail" cx="698" cy="400" r="22"/>
   <circle class="region-accent" cx="698" cy="400" r="10"/>
   <circle class="region-fur" cx="512" cy="330" r="200"/>
-  <path class="region-detail" d="M446 201L446 167Q446 152 456 163.2L468 176.8Q478 188 485.2 174.8L504.8 139.2Q512 126 519.2 139.2L538.8 174.8Q546 188 556 176.8L568 163.2Q578 152 578 167L578 201Q578 216 563.8 211.8Q512 198.2 460.2 211.8Q446 216 446 201Z"/>
+  <path class="region-detail" d="M446 216 L446 152 L478 188 L512 126 L546 188 L578 152 L578 216 Q512 194 446 216 Z"/>
   <circle class="region-accent" cx="478" cy="196" r="7"/>
   <circle class="region-accent" cx="546" cy="196" r="7"/>
-  <path class="region-line" d="M488 236L512 226L536 236L530 248L512 240L494 248L488 236Z"/>
-  <path class="region-detail" d="M408.3 266.4L467.7 251.6Q474 250 476 256.1L478 261.9Q480 268 473.7 269.6L414.3 284.4Q408 286 406 279.9L404 274.1Q402 268 408.3 266.4Z"/>
-  <path class="region-detail" d="M615.7 266.4L556.3 251.6Q550 250 548 256.1L546 261.9Q544 268 550.3 269.6L609.7 284.4Q616 286 618 279.9L620 274.1Q622 268 615.7 266.4Z"/>
-  <path class="region-accent" d="M447.8 388.5Q512 365.5 576.2 388.5Q590 394 590.3 407.1Q588.4 462.3 526.9 488.4Q512 494 497.1 488.4Q435.6 462.3 433.7 407.1Q434 394 447.8 388.5Z"/>
-  <circle class="region-line" cx="482" cy="420" r="8"/>
-  <circle class="region-line" cx="542" cy="420" r="8"/>
-  <ellipse fill="#f2a0b3" opacity="0.55" cx="374" cy="404" rx="32" ry="18"/>
-  <ellipse fill="#f2a0b3" opacity="0.55" cx="650" cy="404" rx="32" ry="18"/>
+  <path class="region-line" d="M488 236 L512 226 L536 236 L530 248 L512 240 L494 248 Z"/>
+  <path class="region-detail" d="M402 268 L474 250 L480 268 L408 286 Z"/>
+  <path class="region-detail" d="M622 268 L550 250 L544 268 L616 286 Z"/>
+  <path class="region-accent" d="M434 394 Q512 360 590 394 Q596 466 512 494 Q428 466 434 394 Z"/>
+  <ellipse class="region-line" cx="482" cy="420" rx="6" ry="10"/>
+  <ellipse class="region-line" cx="542" cy="420" rx="6" ry="10"/>
 </svg>

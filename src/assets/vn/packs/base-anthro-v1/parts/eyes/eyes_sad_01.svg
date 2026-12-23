@@ -1,16 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-iris{fill:var(--region-iris,#4f7fd0)}.region-pupil{fill:var(--region-pupil,#2c2440)}.region-line{fill:none;stroke:var(--region-line,#5a4450);stroke-width:14;stroke-linecap:round;stroke-linejoin:round}</style>
-  <!-- Sad eyes -->
-  <path class="region-iris" d="M450.1 295.3A50 60.7 6 1 1 437.9 416.7A50 60.7 6 1 1 450.1 295.3Z"/>
-  <ellipse class="region-pupil" cx="446" cy="360" rx="21" ry="23.5"/>
-  <circle fill="#ffffff" cx="429" cy="329.3" r="15.5"/>
-  <circle fill="#ffffff" cx="462" cy="383.9" r="6.5"/>
-  <path fill="#fff3a0" d="M429 376.4Q429 386.4 439 386.4Q429 386.4 429 396.4Q429 386.4 419 386.4Q429 386.4 429 376.4Z"/>
-  <path class="region-line" d="M389 344Q436 283.3 499 292.6"/>
-  <path class="region-iris" d="M573.9 295.3A50 60.7 -6 1 1 586.1 416.7A50 60.7 -6 1 1 573.9 295.3Z"/>
-  <ellipse class="region-pupil" cx="578" cy="360" rx="21" ry="23.5"/>
-  <circle fill="#ffffff" cx="565" cy="329.3" r="15.5"/>
-  <circle fill="#ffffff" cx="598" cy="383.9" r="6.5"/>
-  <path fill="#fff3a0" d="M565 376.4Q565 386.4 575 386.4Q565 386.4 565 396.4Q565 386.4 555 386.4Q565 386.4 565 376.4Z"/>
-  <path class="region-line" d="M635 344Q588 283.3 525 292.6"/>
+  <style>.region-iris{fill:var(--region-iris,#3a78c2)}</style>
+  <!-- sad: half-lidded round eyes with a droop line (placeholder) -->
+  <circle class="region-iris" cx="440" cy="310" r="34"/>
+  <circle class="region-iris" cx="584" cy="310" r="34"/>
+  <path class="region-iris" d="M404 286 q36 -18 72 0" fill="none" stroke="var(--region-iris,#3a78c2)" stroke-width="10" stroke-linecap="round"/>
+  <path class="region-iris" d="M548 286 q36 -18 72 0" fill="none" stroke="var(--region-iris,#3a78c2)" stroke-width="10" stroke-linecap="round"/>
 </svg>

@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-fur{fill:var(--region-fur,#d3ae83)}.region-detail{fill:var(--region-detail,#483c45)}</style>
+  <style>.region-fur{fill:var(--region-fur,#c19a6b)}.region-detail{fill:var(--region-detail,#33261f)}</style>
   <!-- Hyena tail: short bushy brush hanging behind the hip, ragged tuft-notched edges, heavy dark tip like a paintbrush -->
-  <path class="region-fur" d="M656.8 661.9Q676.1 653 698 651.5Q713 651.4 708.1 665.6Q706 674 705.9 682.4Q707 696.6 693.8 691.2Q676.5 683.8 658.2 675.4Q644 668.8 656.8 661.9Z"/>
-  <path class="region-fur" d="M652.2 647.8Q709.6 629.2 761 646.2Q809 667 813 719.2Q815 771.4 775 802.8Q735 827.1 695 811.5Q659 794.1 650.6 754Q641.2 708 638.2 667.1Q637.4 653.1 652.2 647.8Z"/>
-  <path class="region-fur" d="M724.4 622.3L737.2 613.1Q747 606.1 749 618L751 629.1Q753 640.9 741.4 637.9L726.6 634Q713 630.5 724.4 622.3Z"/>
-  <path class="region-fur" d="M795.2 649.4L811.2 644.5Q823 640.9 819.6 652.8L816.4 663.9Q813 675.7 803.2 668.3L793.2 660.8Q783 653.1 795.2 649.4Z"/>
-  <path class="region-fur" d="M671.8 795.2L680.8 808.3Q689 820.2 674.9 817.2L651.3 812.2Q639.6 809.7 648.2 801.4L656.4 793.6Q665 785.4 671.8 795.2Z"/>
-  <path class="region-detail" d="M662.1 773.8Q680.1 801.7 713 813.2Q755 823.6 783 801Q803.7 783.1 810.4 755.2Q813 740.1 801.9 750Q773.6 772.6 737 778.4Q698.8 782.7 667.4 767.8Q655 761 662.1 773.8Z"/>
-  <path class="region-detail" d="M719.8 823.3L728.8 834.5Q737 844.5 724.2 842.6L701.6 839.2Q691 837.6 698.5 829.9L705.5 822.6Q713 814.9 719.8 823.3Z"/>
-  <path class="region-detail" d="M786 803L798.8 807.3Q811 811.5 806.6 799.3L801 784.1Q797 773.2 789.5 782.1L782.5 790.4Q775 799.3 786 803Z"/>
+  <path class="region-fur" d="M632 694 Q662 672 700 674 Q690 700 694 726 Q664 712 632 694 Z"/>
+  <path class="region-fur" d="M626 676 Q690 646 748 668 Q796 692 800 752 Q802 812 762 848 Q722 876 682 858 Q646 838 638 792 Q628 730 626 676 Z"/>
+  <path class="region-fur" d="M700 650 L734 622 L740 662 Z"/>
+  <path class="region-fur" d="M770 676 L810 662 L800 702 Z"/>
+  <path class="region-fur" d="M652 828 L676 868 L628 856 Z"/>
+  <path class="region-detail" d="M642 800 Q660 844 700 860 Q742 872 770 846 Q796 820 800 776 Q768 812 724 820 Q678 826 642 800 Z"/>
+  <path class="region-detail" d="M700 862 L724 896 L678 888 Z"/>
+  <path class="region-detail" d="M762 844 L798 858 L784 814 Z"/>
 </svg>

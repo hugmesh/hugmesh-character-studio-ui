@@ -1,16 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-iris{fill:var(--region-iris,#4f7fd0)}.region-pupil{fill:var(--region-pupil,#2c2440)}.region-line{fill:none;stroke:var(--region-line,#5a4450);stroke-width:14;stroke-linecap:round;stroke-linejoin:round}</style>
-  <!-- Thinking eyes -->
-  <path class="region-iris" d="M457.9 282.6A46 59.4 6 1 1 446.1 401.4A46 59.4 6 1 1 457.9 282.6Z"/>
-  <ellipse class="region-pupil" cx="462" cy="346" rx="19.3" ry="23"/>
-  <circle fill="#ffffff" cx="438.2" cy="315.9" r="14.3"/>
-  <circle fill="#ffffff" cx="468.6" cy="369.3" r="6"/>
-  <path fill="#fff3a0" d="M438.2 362.5Q438.2 371.7 447.4 371.7Q438.2 371.7 438.2 380.9Q438.2 371.7 429 371.7Q438.2 371.7 438.2 362.5Z"/>
-  <path class="region-line" d="M389 291.2Q436 274.1 499 291.2"/>
-  <path class="region-iris" d="M582.1 282.6A46 59.4 -6 1 1 593.9 401.4A46 59.4 -6 1 1 582.1 282.6Z"/>
-  <ellipse class="region-pupil" cx="594" cy="346" rx="19.3" ry="23"/>
-  <circle fill="#ffffff" cx="574.2" cy="315.9" r="14.3"/>
-  <circle fill="#ffffff" cx="604.6" cy="369.3" r="6"/>
-  <path fill="#fff3a0" d="M574.2 362.5Q574.2 371.7 583.4 371.7Q574.2 371.7 574.2 380.9Q574.2 371.7 565 371.7Q574.2 371.7 574.2 362.5Z"/>
-  <path class="region-line" d="M635 291.2Q588 274.1 525 291.2"/>
+  <style>.region-iris{fill:var(--region-iris,#3a78c2)}</style>
+  <!-- thinking: looking up and aside -->
+  <ellipse fill="#ffffff" cx="440" cy="302" rx="40" ry="38"/>
+  <ellipse fill="#ffffff" cx="584" cy="302" rx="40" ry="38"/>
+  <ellipse class="region-iris" cx="452" cy="290" rx="26" ry="26"/>
+  <ellipse class="region-iris" cx="596" cy="290" rx="26" ry="26"/>
 </svg>

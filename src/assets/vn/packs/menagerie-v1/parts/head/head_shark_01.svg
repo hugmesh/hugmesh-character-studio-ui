@@ -1,18 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-fur{fill:var(--region-fur,#8ea2b4)}.region-accent{fill:var(--region-accent,#e9eef2)}.region-detail{fill:none;stroke:var(--region-detail,#4d4f63);stroke-width:11;stroke-linecap:round}</style>
+  <style>.region-fur{fill:var(--region-fur,#6b7f92)}.region-accent{fill:var(--region-accent,#e8eef2)}.region-detail{fill:none;stroke:var(--region-detail,#2f3a45);stroke-width:11;stroke-linecap:round}</style>
   <!-- Shark head: blunt wide snout with pale countershaded under-jaw, angled nostril slits, three gill slits per cheek -->
   <circle class="region-fur" cx="512" cy="330" r="200"/>
-  <path class="region-fur" d="M346.6 371.1Q340.3 473.5 428 522Q470 546 512 548Q554 546 596 522Q683.7 473.5 677.4 371.1Q676 356 670.1 365.2Q630.5 420.6 512 428Q393.5 420.6 353.9 365.2Q348 356 346.6 371.1Z"/>
+  <path class="region-fur" d="M348 356 Q334 470 428 522 Q470 546 512 548 Q554 546 596 522 Q690 470 676 356 Q640 420 512 428 Q384 420 348 356 Z"/>
   <ellipse class="region-fur" cx="512" cy="470" rx="150" ry="84"/>
   <ellipse class="region-accent" cx="512" cy="500" rx="112" ry="48"/>
-  <path class="region-detail" d="M468 414L488 428"/>
-  <path class="region-detail" d="M556 414L536 428"/>
-  <path class="region-detail" d="M366 344Q350 380 364 414"/>
-  <path class="region-detail" d="M398 362Q384 394 396 424"/>
-  <path class="region-detail" d="M430 376Q418 404 428 430"/>
-  <path class="region-detail" d="M658 344Q674 380 660 414"/>
-  <path class="region-detail" d="M626 362Q640 394 628 424"/>
-  <path class="region-detail" d="M594 376Q606 404 596 430"/>
-  <ellipse fill="#f2a0b3" opacity="0.55" cx="374" cy="404" rx="32" ry="18"/>
-  <ellipse fill="#f2a0b3" opacity="0.55" cx="650" cy="404" rx="32" ry="18"/>
+  <path class="region-detail" d="M468 414 l20 14"/>
+  <path class="region-detail" d="M556 414 l-20 14"/>
+  <path class="region-detail" d="M366 344 q-16 36 -2 70"/>
+  <path class="region-detail" d="M398 362 q-14 32 -2 62"/>
+  <path class="region-detail" d="M430 376 q-12 28 -2 54"/>
+  <path class="region-detail" d="M658 344 q16 36 2 70"/>
+  <path class="region-detail" d="M626 362 q14 32 2 62"/>
+  <path class="region-detail" d="M594 376 q12 28 2 54"/>
 </svg>

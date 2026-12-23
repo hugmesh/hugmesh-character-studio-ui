@@ -1,15 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-fur{fill:var(--region-fur,#d3c8b5)}.region-accent{fill:var(--region-accent,#f1e9d8)}.region-detail{fill:var(--region-detail,#706356)}</style>
+  <style>.region-fur{fill:var(--region-fur,#cfc3ae)}.region-accent{fill:var(--region-accent,#efe6d4)}.region-detail{fill:var(--region-detail,#55483a)}</style>
   <!-- Goat head: long horizontal droop ears, narrow muzzle, small pointed chin beard, poll tuft on the crown -->
-  <g class="ear-l"><path class="region-fur" d="M332.6 211.6Q251.8 201 187.9 238.5Q176 246 186.9 253.2Q248.5 290.5 336 271.8Q352 268 357.5 255.2Q361.6 240.4 355.3 226.1Q348 214 332.6 211.6Z"/></g>
-  <g class="ear-r"><path class="region-fur" d="M691.4 211.6Q772.2 201 836.1 238.5Q848 246 837.1 253.2Q775.5 290.5 688 271.8Q672 268 666.5 255.2Q662.4 240.4 668.7 226.1Q676 214 691.4 211.6Z"/></g>
-  <path class="region-detail" d="M333.9 227.1Q271.9 222.5 220.8 242.5Q208 248 220.2 253.3Q270.1 272.4 333.8 258.4Q344 256 344 246.5L344 237.5Q344 228 333.9 227.1Z"/>
-  <path class="region-detail" d="M690.1 227.1Q752.1 222.5 803.2 242.5Q816 248 803.8 253.3Q753.9 272.4 690.2 258.4Q680 256 680 246.5L680 237.5Q680 228 690.1 227.1Z"/>
+  <path class="region-fur" d="M348 214 Q250 196 176 246 Q246 296 352 268 Q368 240 348 214 Z"/>
+  <path class="region-fur" d="M676 214 Q774 196 848 246 Q778 296 672 268 Q656 240 676 214 Z"/>
+  <path class="region-detail" d="M344 228 Q268 220 208 248 Q266 276 344 256 Z"/>
+  <path class="region-detail" d="M680 228 Q756 220 816 248 Q758 276 680 256 Z"/>
   <circle class="region-fur" cx="512" cy="330" r="200"/>
-  <path class="region-fur" d="M488 130.4Q498.2 113.1 505.7 103.4Q512 96 518.3 103.4Q525.8 113.1 536 130.4Q546 148 532.4 142.9Q512 137.1 491.6 142.9Q478 148 488 130.4Z"/>
-  <path class="region-accent" d="M466.5 368.6Q512 359.4 557.5 368.6Q572 372 574.2 386.8L581.8 437.2Q584 452 576.6 465.5Q553.1 502.9 512 508Q470.9 502.9 447.4 465.5Q440 452 442.2 437.2L449.8 386.8Q452 372 466.5 368.6Z"/>
-  <path class="region-detail" d="M501.8 387.9Q512 386.1 522.2 387.9Q536 392 534.7 404.1Q532.2 411.9 524.9 418Q512 426 499.1 418Q491.8 411.9 489.3 404.1Q488 392 501.8 387.9Z"/>
-  <path class="region-accent" d="M502.6 503.5Q512 502.5 521.4 503.5Q536 506 532.7 520.6L524 560Q512 574 500 560L491.3 520.6Q488 506 502.6 503.5Z"/>
-  <ellipse fill="#f2a0b3" opacity="0.55" cx="374" cy="404" rx="32" ry="18"/>
-  <ellipse fill="#f2a0b3" opacity="0.55" cx="650" cy="404" rx="32" ry="18"/>
+  <path class="region-fur" d="M478 148 Q500 108 512 96 Q524 108 546 148 Q512 132 478 148 Z"/>
+  <path class="region-accent" d="M452 372 Q512 356 572 372 L584 452 Q560 502 512 508 Q464 502 440 452 Z"/>
+  <path class="region-detail" d="M488 392 Q512 382 536 392 Q538 414 512 426 Q486 414 488 392 Z"/>
+  <path class="region-accent" d="M488 506 Q512 500 536 506 L524 560 Q512 574 500 560 Z"/>
 </svg>

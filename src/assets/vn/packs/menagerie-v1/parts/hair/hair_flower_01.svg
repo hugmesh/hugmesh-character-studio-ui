@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-fur{fill:var(--region-fur,#f6b0c0)}.region-accent{fill:var(--region-accent,#fde086)}.region-detail{fill:var(--region-detail,#6f9a5d)}</style>
+  <style>.region-fur{fill:var(--region-fur,#f2a7b8)}.region-accent{fill:var(--region-accent,#f7d774)}.region-detail{fill:var(--region-detail,#5c8a48)}</style>
   <!-- Flower crown: green vine band arcing over the skull with five rosette blooms (petal circle clusters) and accent centers, small leaves tucked between blooms -->
-  <path class="region-detail" d="M338.6 207.5Q400.1 136.7 512 118Q623.9 136.7 685.4 207.5Q694 218 684.2 209.5Q619.6 156.7 512 140Q404.4 156.7 339.8 209.5Q330 218 338.6 207.5Z"/>
-  <path class="region-detail" d="M466.7 130.5Q454.1 116.8 451.9 103.8Q452 92 461.9 103.3Q470.7 114.8 476 128Q476 132 473.4 133.3Q470 134 466.7 130.5Z"/>
-  <path class="region-detail" d="M557.3 130.5Q569.9 116.8 572.1 103.8Q572 92 562.1 103.3Q553.3 114.8 548 128Q548 132 550.6 133.3Q554 134 557.3 130.5Z"/>
-  <path class="region-detail" d="M388 176Q372.7 163.5 368 150Q366 138 377.3 148Q387.4 158.1 394 170Q394 178 388 176Z"/>
-  <path class="region-detail" d="M636 176Q651.3 163.5 656 150Q658 138 646.7 148Q636.6 158.1 630 170Q630 178 636 176Z"/>
+  <path class="region-detail" d="M330 218 Q392 138 512 118 Q632 138 694 218 Q628 158 512 140 Q396 158 330 218 Z"/>
+  <path class="region-detail" d="M470 134 Q448 112 452 92 Q468 108 476 128 Q476 134 470 134 Z"/>
+  <path class="region-detail" d="M554 134 Q576 112 572 92 Q556 108 548 128 Q548 134 554 134 Z"/>
+  <path class="region-detail" d="M388 176 Q366 158 366 138 Q384 152 394 170 Q394 178 388 176 Z"/>
+  <path class="region-detail" d="M636 176 Q658 158 658 138 Q640 152 630 170 Q630 178 636 176 Z"/>
   <circle class="region-fur" cx="512" cy="103" r="15"/>
   <circle class="region-fur" cx="530" cy="116" r="15"/>
   <circle class="region-fur" cx="523" cy="138" r="15"/>

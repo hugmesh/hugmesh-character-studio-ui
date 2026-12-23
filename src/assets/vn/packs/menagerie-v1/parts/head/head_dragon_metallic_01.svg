@@ -1,15 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-fur{fill:var(--region-fur,#a8aebb)}.region-accent{fill:var(--region-accent,#e3eaf1)}.region-detail{fill:var(--region-detail,#606673)}</style>
+  <style>.region-fur{fill:var(--region-fur,#8f95a3)}.region-accent{fill:var(--region-accent,#dfe6ee)}.region-detail{fill:var(--region-detail,#454b59)}</style>
   <!-- Metallic dragon head: riveted crown and brow plates, jaw armor ridges, twin diagonal sheen slashes; palette swap yields gold/silver/copper -->
   <circle class="region-fur" cx="512" cy="330" r="200"/>
-  <path class="region-fur" d="M431.6 387.9Q414.8 435.4 432 468Q446 494 476 502L548 502Q578 494 592 468Q609.2 435.4 592.4 387.9Q586 372 572.1 366.9Q512 347.1 451.9 366.9Q438 372 431.6 387.9Z"/>
-  <path class="region-accent" d="M411.5 229.4L580.5 170.6Q588 168 592.1 174.8L595.9 181.2Q600 188 592.5 190.6L423.5 249.4Q416 252 411.9 245.2L408.1 238.8Q404 232 411.5 229.4Z"/>
-  <path class="region-accent" d="M604.9 204.8L661.4 184.4Q668 182 671.4 188.1L674.6 193.9Q678 200 671.7 203L614.6 230Q606 234 602.6 225.2L599.4 216.8Q596 208 604.9 204.8Z"/>
-  <path class="region-detail" d="M462.6 168L561.4 168Q576 168 570.6 181.6L565.4 194.4Q560 208 545.4 208L478.6 208Q464 208 458.6 194.4L453.4 181.6Q448 168 462.6 168Z"/>
-  <path class="region-detail" d="M379.3 249.2L461.3 228.7Q472 226 474 236.9L476 247.1Q478 258 467.3 260.8L391.2 281Q380 284 375.9 273.1L372.1 262.9Q368 252 379.3 249.2Z"/>
-  <path class="region-detail" d="M644.7 249.2L562.7 228.7Q552 226 550 236.9L548 247.1Q546 258 556.7 260.8L632.8 281Q644 284 648.1 273.1L651.9 262.9Q656 252 644.7 249.2Z"/>
-  <path class="region-detail" d="M343.2 406L383.1 424.1Q396 430 391.9 443.6L388.1 456.4Q384 470 371.1 464.2L335.2 448Q322 442 324.7 427.7L327.3 414.3Q330 400 343.2 406Z"/>
-  <path class="region-detail" d="M680.8 406L640.9 424.1Q628 430 632.1 443.6L635.9 456.4Q640 470 652.9 464.2L688.8 448Q702 442 699.3 427.7L696.7 414.3Q694 400 680.8 406Z"/>
+  <path class="region-fur" d="M438 372 q-26 58 -6 96 q14 26 44 34 h72 q30 -8 44 -34 q20 -38 -6 -96 q-74 -30 -148 0 z"/>
+  <path class="region-accent" d="M404 232 L588 168 L600 188 L416 252 Z"/>
+  <path class="region-accent" d="M596 208 L668 182 L678 200 L606 234 Z"/>
+  <path class="region-detail" d="M448 168 L576 168 L560 208 L464 208 Z"/>
+  <path class="region-detail" d="M368 252 L472 226 L478 258 L380 284 Z"/>
+  <path class="region-detail" d="M656 252 L552 226 L546 258 L644 284 Z"/>
+  <path class="region-detail" d="M330 400 L396 430 L384 470 L322 442 Z"/>
+  <path class="region-detail" d="M694 400 L628 430 L640 470 L702 442 Z"/>
   <circle class="region-detail" cx="452" cy="152" r="7"/>
   <circle class="region-detail" cx="572" cy="152" r="7"/>
   <circle class="region-detail" cx="384" cy="304" r="7"/>
@@ -17,8 +17,6 @@
   <circle class="region-detail" cx="470" cy="372" r="7"/>
   <circle class="region-detail" cx="554" cy="372" r="7"/>
   <circle class="region-detail" cx="512" cy="486" r="7"/>
-  <circle class="region-detail" cx="480" cy="424" r="13"/>
-  <circle class="region-detail" cx="544" cy="424" r="13"/>
-  <ellipse fill="#f2a0b3" opacity="0.55" cx="374" cy="404" rx="32" ry="18"/>
-  <ellipse fill="#f2a0b3" opacity="0.55" cx="650" cy="404" rx="32" ry="18"/>
+  <ellipse class="region-detail" cx="480" cy="424" rx="10" ry="16"/>
+  <ellipse class="region-detail" cx="544" cy="424" rx="10" ry="16"/>
 </svg>

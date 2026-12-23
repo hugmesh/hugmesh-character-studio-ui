@@ -9,39 +9,30 @@
  * raw user input.
  */
 export async function svgToPngBlob(svg: string, size = 512): Promise<Blob> {
-  return canvasToPng(await svgToCanvas(svg, size, size));
-}
-
-export async function canvasToPng(canvas: HTMLCanvasElement): Promise<Blob> {
-  return await new Promise<Blob>((resolve, reject) =>
-    canvas.toBlob(
-      b => (b ? resolve(b) : reject(new Error('canvas.toBlob returned null'))),
-      'image/png',
-    ),
-  );
-}
-
-/** Draw a composed character SVG onto a canvas of its own. */
-export async function svgToCanvas(svg: string, width: number, height: number): Promise<HTMLCanvasElement> {
   // A size of its own: some browsers draw nothing for an SVG that has only a viewBox.
-  const sized = svg.replace(/^<svg /, `<svg width="${width}" height="${height}" `);
+  const sized = svg.replace(/^<svg /, `<svg width="${size}" height="${size}" `);
   const url = `data:image/svg+xml;utf8,${encodeURIComponent(sized)}`;
   const img = new Image();
-  img.width = width;
-  img.height = height;
+  img.width = size;
+  img.height = size;
   await new Promise<void>((resolve, reject) => {
     img.onload = () => resolve();
     img.onerror = () => reject(new Error('SVG failed to load for rasterization'));
     img.src = url;
   });
   const canvas = document.createElement('canvas');
-  canvas.width = width;
-  canvas.height = height;
+  canvas.width = size;
+  canvas.height = size;
   const ctx = canvas.getContext('2d');
   if (!ctx) {
     throw new Error('2D canvas context unavailable');
   }
-  ctx.clearRect(0, 0, width, height);
-  ctx.drawImage(img, 0, 0, width, height);
-  return canvas;
+  ctx.clearRect(0, 0, size, size);
+  ctx.drawImage(img, 0, 0, size, size);
+  return await new Promise<Blob>((resolve, reject) =>
+    canvas.toBlob(
+      b => (b ? resolve(b) : reject(new Error('canvas.toBlob returned null'))),
+      'image/png',
+    ),
+  );
 }

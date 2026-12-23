@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-fur{fill:var(--region-fur,#9687b8)}.region-detail{fill:var(--region-detail,#efc25c)}.region-line{fill:none;stroke:var(--region-line,#54404c);stroke-width:13;stroke-linecap:round}</style>
+  <style>.region-fur{fill:var(--region-fur,#6a5a8c)}.region-detail{fill:var(--region-detail,#f2c14e)}.region-line{fill:none;stroke:var(--region-line,#3d3355);stroke-width:13;stroke-linecap:round}</style>
   <!-- Salamander head: soft rounded smiley face with golden cheek-dot clusters and crown spots, curled smile corners -->
   <circle class="region-fur" cx="512" cy="330" r="200"/>
   <ellipse class="region-fur" cx="512" cy="402" rx="180" ry="110"/>
@@ -11,11 +11,9 @@
   <circle class="region-detail" cx="652" cy="412" r="16"/>
   <circle class="region-detail" cx="676" cy="374" r="11"/>
   <circle class="region-detail" cx="628" cy="448" r="10"/>
-  <path class="region-line" d="M402 426Q512 500 622 426"/>
-  <path class="region-line" d="M402 426Q390 420 388 408"/>
-  <path class="region-line" d="M622 426Q634 420 636 408"/>
-  <path class="region-line" d="M490 382L496 386"/>
-  <path class="region-line" d="M534 386L540 382"/>
-  <ellipse fill="#f2a0b3" opacity="0.55" cx="374" cy="404" rx="32" ry="18"/>
-  <ellipse fill="#f2a0b3" opacity="0.55" cx="650" cy="404" rx="32" ry="18"/>
+  <path class="region-line" d="M402 426 q110 74 220 0"/>
+  <path class="region-line" d="M402 426 q-12 -6 -14 -18"/>
+  <path class="region-line" d="M622 426 q12 -6 14 -18"/>
+  <path class="region-line" d="M490 382 l6 4"/>
+  <path class="region-line" d="M534 386 l6 -4"/>
 </svg>

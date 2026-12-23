@@ -1,16 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-iris{fill:var(--region-iris,#3f7fd0)}.region-pupil{fill:var(--region-pupil,#2c2440)}.region-line{fill:none;stroke:var(--region-line,#54404c);stroke-width:14;stroke-linecap:round;stroke-linejoin:round}</style>
-  <!-- Thinking eyes, set above the muzzle -->
-  <path class="region-iris" d="M449.4 258A42.3 54 6 1 1 438.6 366A42.3 54 6 1 1 449.4 258Z"/>
-  <ellipse class="region-pupil" cx="454" cy="316" rx="17.8" ry="20.9"/>
-  <circle fill="#ffffff" cx="431.3" cy="288.2" r="13.1"/>
-  <circle fill="#ffffff" cx="459.2" cy="336.8" r="5.5"/>
-  <path fill="#fff3a0" d="M431.3 330.5Q431.3 339 439.8 339Q431.3 339 431.3 347.5Q431.3 339 422.8 339Q431.3 339 431.3 330.5Z"/>
-  <path class="region-line" d="M385 266.4Q428 250.8 487 266.4"/>
-  <path class="region-iris" d="M590.6 258A42.3 54 -6 1 1 601.4 366A42.3 54 -6 1 1 590.6 258Z"/>
-  <ellipse class="region-pupil" cx="602" cy="316" rx="17.8" ry="20.9"/>
-  <circle fill="#ffffff" cx="583.3" cy="288.2" r="13.1"/>
-  <circle fill="#ffffff" cx="611.2" cy="336.8" r="5.5"/>
-  <path fill="#fff3a0" d="M583.3 330.5Q583.3 339 591.8 339Q583.3 339 583.3 347.5Q583.3 339 574.8 339Q583.3 339 583.3 330.5Z"/>
-  <path class="region-line" d="M639 266.4Q596 250.8 537 266.4"/>
+  <style>.region-iris{fill:var(--region-iris,#3a78c2)}.region-detail{fill:var(--region-detail,#33303b)}.region-line{fill:none;stroke:var(--region-line,#4a3526);stroke-width:14;stroke-linecap:round;stroke-linejoin:round}</style>
+  <!-- Thinking eyes: pupils up and to one side under a level lid -->
+  <ellipse class="region-iris" cx="440" cy="302" rx="40" ry="38"/>
+  <ellipse class="region-iris" cx="584" cy="302" rx="40" ry="38"/>
+  <ellipse class="region-detail" cx="455" cy="288" rx="15" ry="15"/>
+  <ellipse class="region-detail" cx="599" cy="288" rx="15" ry="15"/>
+  <ellipse fill="#ffffff" cx="446" cy="280" rx="7" ry="7"/>
+  <ellipse fill="#ffffff" cx="590" cy="280" rx="7" ry="7"/>
+  <ellipse fill="#ffffff" cx="428" cy="320" rx="4" ry="4"/>
+  <ellipse fill="#ffffff" cx="572" cy="320" rx="4" ry="4"/>
+  <path class="region-line" d="M 484 264 Q 440 254 396 268"/>
+  <path class="region-line" d="M 540 264 Q 584 254 628 268"/>
 </svg>

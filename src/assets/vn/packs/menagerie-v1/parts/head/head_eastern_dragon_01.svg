@@ -1,22 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-fur{fill:var(--region-fur,#72ba9f)}.region-accent{fill:var(--region-accent,#f5e5b8)}.region-detail{fill:var(--region-detail,#cab48a)}.region-line{fill:var(--region-line,#54404c)}</style>
+  <style>.region-fur{fill:var(--region-fur,#4f9e82)}.region-accent{fill:var(--region-accent,#f0dfae)}.region-detail{fill:var(--region-detail,#c9b183)}.region-line{fill:var(--region-line,#2e5b4c)}</style>
   <!-- Eastern dragon head: flowing flame-like mane crest, branched antler nubs, broad blunt snout with nostril flares, long trailing whiskers and a chin tuft -->
-  <g class="ear-l"><path class="region-detail" d="M422.3 199.8Q404.7 157.2 414.1 110.3Q416 102 424.2 104L431.8 106Q440 108 438.5 116.2Q432.6 155.3 448.1 191.7Q452 200 443.2 202.7L434.8 205.3Q426 208 422.3 199.8Z"/><path class="region-detail" d="M408.1 141.1L389.5 125.6Q378 116 384 129.8L394.9 154.9Q398 162 403.4 156.6L408.6 151.4Q414 146 408.1 141.1Z"/></g>
-  <g class="ear-r"><path class="region-detail" d="M601.7 199.8Q619.3 157.2 609.9 110.3Q608 102 599.8 104L592.2 106Q584 108 585.5 116.2Q591.4 155.3 575.9 191.7Q572 200 580.8 202.7L589.2 205.3Q598 208 601.7 199.8Z"/><path class="region-detail" d="M615.9 141.1L634.5 125.6Q646 116 640 129.8L629.1 154.9Q626 162 620.6 156.6L615.4 151.4Q610 146 615.9 141.1Z"/></g>
-  <path class="region-accent" d="M512 118Q428.1 97.9 375.8 141.1Q366 150 382.7 148.5Q427.2 145.9 458.9 161.7Q470 168 455.1 173.3Q404.1 193.3 378.7 234.1Q372 246 386.8 238.8Q452.6 208.6 512 214Q571.4 208.6 637.2 238.8Q652 246 645.3 234.1Q619.9 193.3 568.9 173.3Q554 168 565.1 161.7Q596.8 145.9 641.3 148.5Q658 150 648.2 141.1Q595.9 97.9 512 118Z"/>
-  <path class="region-accent" d="M335.3 246.9Q272.3 283.9 250 357.3Q246 372 259.7 365.9L304.3 346.1Q318 340 309.8 352.5Q276.2 407.2 275.7 471.2Q276 486 287.6 476.4L334.4 437.6Q346 428 340.7 442.4Q326.8 485.6 337.7 526.5Q342 540 353.2 530L408.8 480Q420 470 412.1 455.7Q368.3 373.3 372 296L353.9 253.8Q348 240 335.3 246.9Z"/>
-  <path class="region-accent" d="M688.7 246.9Q751.7 283.9 774 357.3Q778 372 764.3 365.9L719.7 346.1Q706 340 714.2 352.5Q747.8 407.2 748.3 471.2Q748 486 736.4 476.4L689.6 437.6Q678 428 683.3 442.4Q697.2 485.6 686.3 526.5Q682 540 670.8 530L615.2 480Q604 470 611.9 455.7Q655.7 373.3 652 296L670.1 253.8Q676 240 688.7 246.9Z"/>
+  <path class="region-accent" d="M512 118 Q420 96 366 150 Q430 142 470 168 Q400 190 372 246 Q446 208 512 214 Q578 208 652 246 Q624 190 554 168 Q594 142 658 150 Q604 96 512 118 Z"/>
+  <path class="region-accent" d="M348 240 Q268 280 246 372 L318 340 Q272 406 276 486 L346 428 Q322 486 342 540 L420 470 Q368 380 372 296 Z"/>
+  <path class="region-accent" d="M676 240 Q756 280 778 372 L706 340 Q752 406 748 486 L678 428 Q702 486 682 540 L604 470 Q656 380 652 296 Z"/>
+  <path class="region-detail" d="M426 208 Q402 158 416 102 L440 108 Q430 156 452 200 Z"/>
+  <path class="region-detail" d="M414 146 L378 116 L398 162 Z"/>
+  <path class="region-detail" d="M598 208 Q622 158 608 102 L584 108 Q594 156 572 200 Z"/>
+  <path class="region-detail" d="M610 146 L646 116 L626 162 Z"/>
   <circle class="region-fur" cx="512" cy="330" r="200"/>
-  <path class="region-accent" d="M487.3 146.2Q512 137.8 536.7 146.2Q550 152 541.1 165.6Q528.1 180.9 512 178Q495.9 180.9 482.9 165.6Q474 152 487.3 146.2Z"/>
-  <path class="region-fur" d="M452 375.2Q512 356.8 572 375.2Q586 380 588.9 394.7L600 452Q596 502 512 510Q428 502 424 452L435.1 394.7Q438 380 452 375.2Z"/>
-  <path class="region-accent" d="M475.9 383.2Q512 372.8 548.1 383.2Q562 388 564.3 402.8L567.7 425.2Q570 440 556 444.7Q512 457.3 468 444.7Q454 440 456.3 425.2L459.7 402.8Q462 388 475.9 383.2Z"/>
+  <path class="region-accent" d="M474 152 Q512 132 550 152 Q534 182 512 178 Q490 182 474 152 Z"/>
+  <path class="region-fur" d="M438 380 Q512 352 586 380 L600 452 Q596 502 512 510 Q428 502 424 452 Z"/>
+  <path class="region-accent" d="M462 388 Q512 368 562 388 L570 440 Q512 462 454 440 Z"/>
   <ellipse class="region-detail" cx="468" cy="418" rx="16" ry="13"/>
   <ellipse class="region-detail" cx="556" cy="418" rx="16" ry="13"/>
-  <circle class="region-line" cx="468" cy="418" r="6.5"/>
-  <circle class="region-line" cx="556" cy="418" r="6.5"/>
-  <path class="region-line" d="M452 428Q356 420 300 470Q240 524 244 600Q238 528 296 480Q348 438 452 440L452 428Z"/>
-  <path class="region-line" d="M572 428Q668 420 724 470Q784 524 780 600Q786 528 728 480Q676 438 572 440L572 428Z"/>
-  <path class="region-accent" d="M494.6 516.9Q512 541.1 529.4 516.9Q536 506 530.5 494.3Q527.3 490.3 522.9 489.2Q512 490 501.1 489.2Q496.7 490.3 493.5 494.3Q488 506 494.6 516.9Z"/>
-  <ellipse fill="#f2a0b3" opacity="0.55" cx="374" cy="404" rx="32" ry="18"/>
-  <ellipse fill="#f2a0b3" opacity="0.55" cx="650" cy="404" rx="32" ry="18"/>
+  <ellipse class="region-line" cx="468" cy="418" rx="5" ry="8"/>
+  <ellipse class="region-line" cx="556" cy="418" rx="5" ry="8"/>
+  <path class="region-line" d="M452 428 Q356 420 300 470 Q240 524 244 600 Q238 528 296 480 Q348 438 452 440 Z"/>
+  <path class="region-line" d="M572 428 Q668 420 724 470 Q784 524 780 600 Q786 528 728 480 Q676 438 572 440 Z"/>
+  <path class="region-accent" d="M488 506 Q512 552 536 506 Q530 484 512 490 Q494 484 488 506 Z"/>
 </svg>

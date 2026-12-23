@@ -50,8 +50,6 @@ export interface PartDef {
   tintRegions?: TintRegion[];
   anchorOverride?: Anchor | null;
   offset?: Offset;
-  /** Depth of this part when it is not its slot's: a face marking lies over the head, a body marking under it. */
-  zOrder?: number;
   // --- taxonomy / head↔feature compatibility (v2) ---
   category?: PartCategory;
   /** For base/head parts: the head archetype (canid, felid, avian, synth, ...). */
@@ -144,15 +142,6 @@ export interface ExpressionPreset {
   displayName?: string;
   /** expression slot → partId override (must exist as a part in that slot). */
   slots: Record<string, string>;
-}
-
-/** The pack's slots from back to front, for these chosen parts. */
-export function stackOrder(pack: PartManifest, chosen: (slot: string) => string | null | undefined): SlotDef[] {
-  const depth = (s: SlotDef) => {
-    const id = chosen(s.slot);
-    return (id && s.parts.find(p => p.id === id)?.zOrder) || s.zOrder;
-  };
-  return pack.slots.map(s => ({ s, z: depth(s) })).sort((a, b) => a.z - b.z).map(x => x.s);
 }
 
 /** One entry in the top-level `manifest.json` pack index. */

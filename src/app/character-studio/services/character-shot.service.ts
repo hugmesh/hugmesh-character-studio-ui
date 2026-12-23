@@ -1,10 +1,9 @@
 import { Injectable, inject } from '@angular/core';
 import { PartManifest } from '../models/vn-manifest';
 import { SlotTransform, VnCharacter, clampSlotTransform } from '../models/vn-character';
-import { DEFAULT_LIFE, LOOP_SECONDS } from '../rig/life';
 import { Box, boxCenter } from '../rig/rig-fit';
 import { FaceBox, FaceMap, writeFace } from '../util/face-map';
-import { svgToCanvas, svgToPngBlob } from '../util/svg-export.util';
+import { svgToPngBlob } from '../util/svg-export.util';
 import { MOUTH_SLOT, SvgRigService } from './svg-rig.service';
 
 /** `full` is the whole canvas with its backdrop; the others are cut-outs. */
@@ -13,9 +12,6 @@ export type Framing = 'full' | 'face' | 'bust' | 'body';
 const BACKDROP = 'backdrop';
 /** What a head on its own is made of, bottom layer first. */
 const HEAD_SLOTS = ['head', 'ears', 'feature', 'brows', 'eyes', 'mouth', 'hair', 'accessory'];
-/** Ten pictures a second is enough for breathing and hopping, and keeps a sticker small. */
-const FRAME_COUNT = 32;
-export const FRAME_MS = (LOOP_SECONDS * 1000) / FRAME_COUNT;
 /** An eye flatter than this is drawn shut, and a shut eye does not blink. */
 const OPEN_EYE = 0.55;
 
@@ -31,42 +27,16 @@ export class CharacterShotService {
   async shot(
     def: VnCharacter, pack: PartManifest, expressionSlots: Record<string, string>, framing: Framing, size = 512,
   ): Promise<Blob> {
-    const { view, omit } = await this.framed(def, pack, expressionSlots, framing);
+    if (framing === 'full') {
+      const png = await svgToPngBlob(await this.rig.compose(def, pack, expressionSlots), size);
+      return this.noted(png, def, pack, expressionSlots, whole(pack));
+    }
+    const view = framing === 'body' ? whole(pack) : await this.headView(def, pack, expressionSlots, framing);
+    const omit = framing === 'face'
+      ? pack.slots.map(s => s.slot).filter(s => !HEAD_SLOTS.includes(s))
+      : [BACKDROP];
     const png = await svgToPngBlob(await this.rig.compose(def, pack, expressionSlots, { view, omit }), size);
     return this.noted(png, def, pack, expressionSlots, view);
-  }
-
-  /**
-   * One round of its movements as separate pictures, `FRAME_MS` apart: played
-   * on repeat they loop without a jump.
-   */
-  async *frames(
-    def: VnCharacter, pack: PartManifest, expressionSlots: Record<string, string>, framing: Framing, size: number,
-  ): AsyncGenerator<HTMLCanvasElement> {
-    const { view, omit } = await this.framed(def, pack, expressionSlots, framing);
-    if (def.life?.hop && framing !== 'full') {
-      // Headroom for the hop.
-      const extra = view.w * 0.14;
-      Object.assign(view, { x: view.x - extra / 2, y: view.y - extra, w: view.w + extra, h: view.h + extra });
-    }
-    for (let i = 0; i < FRAME_COUNT; i++) {
-      const clock = { at: (i * LOOP_SECONDS) / FRAME_COUNT, frozen: true };
-      yield await svgToCanvas(await this.rig.compose(def, pack, expressionSlots, { view, omit, clock }), size, size);
-    }
-  }
-
-  private async framed(
-    def: VnCharacter, pack: PartManifest, slots: Record<string, string>, framing: Framing,
-  ): Promise<{ view: Box; omit: string[] }> {
-    switch (framing) {
-      case 'full': return { view: whole(pack), omit: [] };
-      case 'body': return { view: whole(pack), omit: [BACKDROP] };
-      case 'bust': return { view: await this.headView(def, pack, slots, framing), omit: [BACKDROP] };
-      case 'face': return {
-        view: await this.headView(def, pack, slots, framing),
-        omit: pack.slots.map(s => s.slot).filter(s => !HEAD_SLOTS.includes(s)),
-      };
-    }
   }
 
   /** A square around the head, or the head and shoulders. */
@@ -137,9 +107,7 @@ export class CharacterShotService {
     eyes: Box[], def: VnCharacter, pack: PartManifest, slots: Record<string, string>,
   ): Promise<string | null> {
     const side = 128;
-    const svg = await this.rig.compose(def, pack, slots, {
-      omit: ['eyes', 'brows', 'hair', 'accessory'], life: { ...DEFAULT_LIFE, finish: false },
-    });
+    const svg = await this.rig.compose(def, pack, slots, { omit: ['eyes', 'brows', 'hair', 'accessory'] });
     const image = await createImageBitmap(await svgToPngBlob(svg, side));
     const canvas = document.createElement('canvas');
     canvas.width = canvas.height = side;

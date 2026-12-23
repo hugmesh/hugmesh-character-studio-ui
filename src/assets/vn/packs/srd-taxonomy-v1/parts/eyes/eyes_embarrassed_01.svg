@@ -1,16 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-iris{fill:var(--region-iris,#3a78c2)}.region-pupil{fill:var(--region-pupil,#33303b)}.region-line{fill:none;stroke:var(--region-line,#5a4450);stroke-width:14;stroke-linecap:round;stroke-linejoin:round}</style>
-  <!-- Embarrassed eyes -->
-  <path class="region-iris" d="M465.1 289.3A46 60.7 6 1 1 452.9 410.7A46 60.7 6 1 1 465.1 289.3Z"/>
-  <ellipse class="region-pupil" cx="467" cy="354" rx="19.3" ry="23.5"/>
-  <circle fill="#ffffff" cx="445.2" cy="323.3" r="14.3"/>
-  <circle fill="#ffffff" cx="475.6" cy="377.9" r="6"/>
-  <path fill="#fff3a0" d="M445.2 371.2Q445.2 380.4 454.4 380.4Q445.2 380.4 445.2 389.6Q445.2 380.4 436 380.4Q445.2 380.4 445.2 371.2Z"/>
-  <path class="region-line" d="M407 414.7Q426 405.4 445 414.7Q464 423.9 483 414.7"/>
-  <path class="region-iris" d="M586.9 289.3A46 60.7 -6 1 1 599.1 410.7A46 60.7 -6 1 1 586.9 289.3Z"/>
-  <ellipse class="region-pupil" cx="597" cy="354" rx="19.3" ry="23.5"/>
-  <circle fill="#ffffff" cx="579.2" cy="323.3" r="14.3"/>
-  <circle fill="#ffffff" cx="609.6" cy="377.9" r="6"/>
-  <path fill="#fff3a0" d="M579.2 371.2Q579.2 380.4 588.4 380.4Q579.2 380.4 579.2 389.6Q579.2 380.4 570 380.4Q579.2 380.4 579.2 371.2Z"/>
-  <path class="region-line" d="M541 414.7Q560 405.4 579 414.7Q598 423.9 617 414.7"/>
+  <style>.region-iris{fill:var(--region-iris,#3a78c2)}.region-detail{fill:var(--region-detail,#33303b)}.region-line{fill:none;stroke:var(--region-line,#5a4450);stroke-width:14;stroke-linecap:round}</style>
+  <!-- Embarrassed eyes: both irises averted aside, wavy flustered lower lids -->
+  <ellipse class="region-iris" cx="464" cy="352" rx="48" ry="62"/>
+  <ellipse class="region-iris" cx="596" cy="352" rx="48" ry="62"/>
+  <circle class="region-detail" cx="476" cy="356" r="17"/>
+  <circle class="region-detail" cx="608" cy="356" r="17"/>
+  <circle fill="#ffffff" cx="452" cy="320" r="13"/>
+  <circle fill="#ffffff" cx="584" cy="320" r="13"/>
+  <circle fill="#ffffff" cx="490" cy="386" r="5"/>
+  <circle fill="#ffffff" cx="622" cy="386" r="5"/>
+  <path class="region-line" d="M402 412Q420 402 438 412Q456 422 474 412"/>
+  <path class="region-line" d="M534 412Q552 402 570 412Q588 422 606 412"/>
 </svg>

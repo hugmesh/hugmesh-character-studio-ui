@@ -1,16 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-accent{fill:var(--region-accent,#dacaff)}.region-detail{fill:none;stroke:var(--region-detail,#665c92);stroke-width:8;stroke-linecap:round;stroke-linejoin:round}</style>
+  <style>.region-accent{fill:var(--region-accent,#c9b8f0)}.region-detail{fill:none;stroke:var(--region-detail,#4b3f78);stroke-width:8;stroke-linecap:round;stroke-linejoin:round}</style>
   <!-- Crystal growth overlay: faceted gem clusters erupting at the left shoulder and right haunch -->
-  <path class="region-accent" d="M395.9 497.8L379.9 438.5Q376 424 385.7 435.4L423.5 480Q432 490 420.9 496.9L410.4 503.5Q399.3 510.4 395.9 497.8Z"/>
-  <path class="region-accent" d="M429.7 493.3L433.9 462.9Q436 448 443.7 460.9L460.9 489.9Q468 501.7 454.3 503.5L441.4 505.2Q427.8 507 429.7 493.3Z"/>
-  <path class="region-accent" d="M375.2 505.7L354.3 474.5Q346 462 358.7 470L397.7 494.7Q406 500 397.4 504.7L389.3 509.2Q380.6 513.9 375.2 505.7Z"/>
-  <path class="region-accent" d="M627.2 670.4L647.6 615Q652.8 600.9 657.5 615.2L672.3 659.8Q677 674 662.3 676.8L636.7 681.6Q622 684.4 627.2 670.4Z"/>
-  <path class="region-accent" d="M590.9 675.1L585.3 647Q582.4 632.2 593.2 642.7L621.4 670.1Q630.8 679.2 618.1 682.2L606.1 685Q593.4 687.9 590.9 675.1Z"/>
-  <path class="region-accent" d="M670.6 676.3L693.1 650.5Q703 639.2 699 653.7L691.3 681.5Q689 689.7 680.8 687.3L673.2 685.1Q665 682.7 670.6 676.3Z"/>
-  <path class="region-detail" d="M400 444L410 501.7"/>
-  <path class="region-detail" d="M438 462L446 500"/>
-  <path class="region-detail" d="M362 474L391.9 503.5"/>
-  <path class="region-detail" d="M648.4 618.3L646.2 675.7"/>
-  <path class="region-detail" d="M591.2 646.2L608.8 677.5"/>
-  <path class="region-detail" d="M695 649.6L681 681"/>
+  <path class="region-accent" d="M400 512 L376 424 L432 490 Z"/>
+  <path class="region-accent" d="M428 508 L436 448 L468 502 Z"/>
+  <path class="region-accent" d="M382 516 L346 462 L406 500 Z"/>
+  <path class="region-accent" d="M612 712 L640 616 L664 700 Z"/>
+  <path class="region-accent" d="M586 716 L576 652 L620 706 Z"/>
+  <path class="region-accent" d="M652 710 L690 660 L676 718 Z"/>
+  <path class="region-detail" d="M400 444 L410 502"/>
+  <path class="region-detail" d="M438 462 L446 500"/>
+  <path class="region-detail" d="M362 474 L392 504"/>
+  <path class="region-detail" d="M636 636 L634 702"/>
+  <path class="region-detail" d="M584 668 L600 704"/>
+  <path class="region-detail" d="M682 672 L668 708"/>
 </svg>

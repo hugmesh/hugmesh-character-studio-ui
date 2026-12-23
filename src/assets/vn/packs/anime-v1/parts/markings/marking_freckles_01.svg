@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-detail{fill:var(--region-detail,#cf8f6b)}</style>
-  <!-- Freckles across the nose and cheeks -->
-  <circle class="region-detail" cx="490" cy="404" r="5"/>
-  <circle class="region-detail" cx="468" cy="418" r="6"/>
-  <circle class="region-detail" cx="400" cy="430" r="6"/>
-  <circle class="region-detail" cx="376" cy="418" r="5"/>
-  <circle class="region-detail" cx="378" cy="440" r="5"/>
-  <circle class="region-detail" cx="534" cy="404" r="5"/>
-  <circle class="region-detail" cx="556" cy="418" r="6"/>
-  <circle class="region-detail" cx="624" cy="430" r="6"/>
-  <circle class="region-detail" cx="648" cy="418" r="5"/>
-  <circle class="region-detail" cx="646" cy="440" r="5"/>
+  <style>.region-detail{fill:var(--region-detail,#b5764f)}</style>
+  <!-- Freckles: scattered detail dots across the nose bridge and upper cheeks, below the eye line -->
+  <circle class="region-detail" cx="428" cy="362" r="6"/>
+  <circle class="region-detail" cx="452" cy="376" r="5"/>
+  <circle class="region-detail" cx="474" cy="360" r="6"/>
+  <circle class="region-detail" cx="496" cy="380" r="5"/>
+  <circle class="region-detail" cx="528" cy="380" r="5"/>
+  <circle class="region-detail" cx="550" cy="360" r="6"/>
+  <circle class="region-detail" cx="572" cy="376" r="5"/>
+  <circle class="region-detail" cx="596" cy="362" r="6"/>
+  <circle class="region-detail" cx="440" cy="392" r="4"/>
+  <circle class="region-detail" cx="584" cy="392" r="4"/>
 </svg>

@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-fur{fill:var(--region-fur,#76d5ae)}.region-accent{fill:var(--region-accent,#cdf8e5)}</style>
+  <style>.region-fur{fill:var(--region-fur,#5fc9a0)}.region-accent{fill:var(--region-accent,#c8f7e3)}</style>
   <!-- Goo tail: thick glossy blob tail curling up behind the hip with an accent core glow, two drip fingers hanging from the underside and a floating droplet off the tip -->
-  <path class="region-fur" d="M629.7 713.1C765.7 716.8 871.2 642.1 876 540C872 494 840 462 802 474C774.6 482.6 768 509.6 782.4 533.6Q791.3 545.2 789.4 557.8C775.9 622.5 714.8 660.5 622.3 663.4Q604.4 663.6 607.1 678.3L610.5 697.5Q613.2 712.3 629.7 713.1Z"/>
-  <path class="region-accent" d="M676.3 685.2C768 675.1 829.3 624 836.2 548.7C831.7 524.4 812.8 510.4 797.7 515.7C789 519.2 787.2 527.5 790.3 536.2Q798.2 548.7 795.8 562.9C783 618.2 731.8 647 671.2 655.4Q661 656.6 662.4 666.7L663.6 676.1Q665 686.2 676.3 685.2Z"/>
-  <path class="region-fur" d="M699.5 684Q693.6 720 699 741.9Q703 755.8 714 755.8Q726 755.8 728 738.4Q730.7 707.2 723 681.7Q721 675.7 714.2 675.7L707.8 675.7Q701 675.7 699.5 684Z"/>
-  <path class="region-fur" d="M801.8 626.2Q797.7 655.4 803 672.3Q806 683.6 816 683.6Q826 683.6 828 668.8Q829.8 644.4 823.8 624Q822 618.3 815.5 618.3L809.5 618.3Q803 618.3 801.8 626.2Z"/>
+  <path class="region-fur" d="M604 744 C 744 756 858 668 868 546 C 872 494 840 462 802 474 C 770 484 764 522 782 552 C 770 640 700 690 596 688 Z"/>
+  <path class="region-accent" d="M652 714 C 750 706 816 646 826 556 C 828 528 812 512 796 518 C 782 524 780 542 788 556 C 778 634 718 672 648 680 Z"/>
+  <path class="region-fur" d="M688 702 q-8 48 -2 76 q4 16 15 16 q12 0 14 -20 q3 -40 -7 -72 z"/>
+  <path class="region-fur" d="M790 636 q-6 40 0 62 q3 13 13 13 q10 0 12 -17 q2 -32 -6 -58 z"/>
   <circle class="region-fur" cx="896" cy="468" r="13"/>
   <circle class="region-accent" cx="892" cy="463" r="4"/>
-  <circle class="region-accent" cx="733" cy="639.2" r="8.4"/>
-  <circle class="region-accent" cx="803" cy="583.5" r="6.5"/>
+  <circle class="region-accent" cx="720" cy="660" r="9"/>
+  <circle class="region-accent" cx="790" cy="596" r="7"/>
   <circle class="region-accent" cx="846" cy="436" r="6"/>
-  <path class="region-accent" d="M802.6 492.6C811.9 489.2 821 490.7 822.9 495.8C824.8 500.9 819.1 507 810.1 509.9C801.2 512.9 791.9 511.6 789.5 507.1C787.2 502.6 793.2 496 802.6 492.6Z"/>
+  <ellipse class="region-accent" cx="806" cy="502" rx="18" ry="10" transform="rotate(-20 806 502)"/>
 </svg>

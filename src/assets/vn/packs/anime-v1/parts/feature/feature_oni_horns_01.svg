@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-detail{fill:var(--region-detail,#d6675e)}.region-accent{fill:var(--region-accent,#fdd075)}</style>
+  <style>.region-detail{fill:var(--region-detail,#c9524a)}.region-accent{fill:var(--region-accent,#f0c05a)}</style>
   <!-- Oni horns: short curved demon horns at the hairline with gold base bands -->
-  <path class="region-detail" d="M401.4 175.3Q393.9 119.7 424 72Q436 54 448 76Q467.1 122.9 466.6 171.4Q466 186 452.3 192.3Q434.3 198.6 417 194.5Q404 190 401.4 175.3Z"/>
-  <path class="region-accent" d="M403.7 194.5Q435.6 207 466 189.7Q472 186 474 192.8L476 199.2Q478 206 471.8 209.3Q435.6 227.1 397.9 212.5Q392 210 394 203.9L396 198.1Q398 192 403.7 194.5Z"/>
-  <path class="region-detail" d="M622.6 175.3Q630.1 119.7 600 72Q588 54 576 76Q556.9 122.9 557.4 171.4Q558 186 571.7 192.3Q589.7 198.6 607 194.5Q620 190 622.6 175.3Z"/>
-  <path class="region-accent" d="M620.3 194.5Q588.4 207 558 189.7Q552 186 550 192.8L548 199.2Q546 206 552.2 209.3Q588.4 227.1 626.1 212.5Q632 210 630 203.9L628 198.1Q626 192 620.3 194.5Z"/>
+  <path class="region-detail" d="M404 190 Q390 126 424 72 Q436 54 448 76 Q470 130 466 186 Q434 204 404 190 Z"/>
+  <path class="region-accent" d="M398 192 Q436 210 472 186 L478 206 Q436 230 392 210 Z"/>
+  <path class="region-detail" d="M620 190 Q634 126 600 72 Q588 54 576 76 Q554 130 558 186 Q590 204 620 190 Z"/>
+  <path class="region-accent" d="M626 192 Q588 210 552 186 L546 206 Q588 230 632 210 Z"/>
 </svg>

@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-fur{fill:var(--region-fur,#f6a459)}.region-accent{fill:var(--region-accent,#f6efe3)}.region-detail{fill:var(--region-detail,#4f414c)}</style>
+  <style>.region-fur{fill:var(--region-fur,#e8913a)}.region-accent{fill:var(--region-accent,#f7efe2)}.region-detail{fill:var(--region-detail,#3a2b26)}</style>
   <!-- Kitsune ears: tall fox ears with cream inner fur and signature dark tips -->
-  <path class="region-fur" d="M354.5 231Q333.2 115.4 379 44.1Q386 34 396.9 42.1Q465.1 95.7 498.9 192.6Q504 208 492.1 216.7Q438.5 253 372.9 249.3Q358 248 354.5 231Z"/>
-  <path class="region-accent" d="M391 199.2Q381.4 132.4 394.1 94Q398 84 408.4 94.5Q447.2 135.8 467.1 189.8Q472 204 458.7 211.3Q433.7 223.1 407.9 220.5Q394 218 391 199.2Z"/>
-  <path class="region-detail" d="M377.5 47.8Q358.2 81.8 356.1 114.7Q356 128 369.9 130.4Q398 133.6 426.1 122.4Q440 116 432 101.7Q413.7 69.8 394.5 44.7Q386 34 377.5 47.8Z"/>
-  <path class="region-fur" d="M669.5 231Q690.8 115.4 645 44.1Q638 34 627.1 42.1Q558.9 95.7 525.1 192.6Q520 208 531.9 216.7Q585.5 253 651.1 249.3Q666 248 669.5 231Z"/>
-  <path class="region-accent" d="M633 199.2Q642.6 132.4 629.9 94Q626 84 615.6 94.5Q576.8 135.8 556.9 189.8Q552 204 565.3 211.3Q590.3 223.1 616.1 220.5Q630 218 633 199.2Z"/>
-  <path class="region-detail" d="M646.5 47.8Q665.8 81.8 667.9 114.7Q668 128 654.1 130.4Q626 133.6 597.9 122.4Q584 116 592 101.7Q610.3 69.8 629.5 44.7Q638 34 646.5 47.8Z"/>
+  <path class="region-fur" d="M358 248 Q328 112 386 34 Q468 92 504 208 Q440 258 358 248 Z"/>
+  <path class="region-accent" d="M394 218 Q378 128 398 84 Q450 134 472 204 Q434 228 394 218 Z"/>
+  <path class="region-detail" d="M386 34 Q354 82 356 128 Q398 138 440 116 Q414 68 386 34 Z"/>
+  <path class="region-fur" d="M666 248 Q696 112 638 34 Q556 92 520 208 Q584 258 666 248 Z"/>
+  <path class="region-accent" d="M630 218 Q646 128 626 84 Q574 134 552 204 Q590 228 630 218 Z"/>
+  <path class="region-detail" d="M638 34 Q670 82 668 128 Q626 138 584 116 Q610 68 638 34 Z"/>
 </svg>

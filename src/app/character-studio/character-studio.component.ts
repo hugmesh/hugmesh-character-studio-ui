@@ -11,7 +11,6 @@ import { ExportPanelComponent } from './export/export-panel.component';
 import { AiAssistComponent } from './ai-assist/ai-assist.component';
 import { ExpressionMakerComponent } from './expressions/expression-maker.component';
 import { StickerMakerComponent } from './stickers/sticker-maker.component';
-import { MovesPanelComponent } from './moves/moves-panel.component';
 import { LipSyncPanelComponent } from './lipsync/lip-sync-panel.component';
 import { LipSyncService } from './lipsync/lip-sync.service';
 import { RigPanelComponent } from './rig/rig-panel.component';
@@ -33,7 +32,7 @@ export const AUTOSAVE_DEBOUNCE_MS = 800;
 /** Autosave lifecycle surfaced in the aria-live indicator (`cs-autosave`). */
 export type SaveState = 'idle' | 'saved' | 'local' | 'error';
 
-export type StudioTab = 'face' | 'body' | 'colours' | 'expressions' | 'moves' | 'stickers' | 'more';
+export type StudioTab = 'face' | 'body' | 'colours' | 'expressions' | 'stickers' | 'more';
 
 /**
  * Root of the VN character-studio creator (Phase B0). Loads the asset library
@@ -66,7 +65,6 @@ export type StudioTab = 'face' | 'body' | 'colours' | 'expressions' | 'moves' | 
     AiAssistComponent,
     ExpressionMakerComponent,
     StickerMakerComponent,
-    MovesPanelComponent,
     LipSyncPanelComponent,
     RigPanelComponent,
   ],
@@ -86,7 +84,6 @@ export class CharacterStudioComponent implements OnInit, OnDestroy {
     { id: 'body', label: 'Body & outfit' },
     { id: 'colours', label: 'Colours' },
     { id: 'expressions', label: 'Expressions' },
-    { id: 'moves', label: 'Moves' },
     { id: 'stickers', label: 'Stickers' },
     { id: 'more', label: 'More' },
   ];

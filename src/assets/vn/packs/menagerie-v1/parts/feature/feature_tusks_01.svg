@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-accent{fill:var(--region-accent,#f0dfc3)}.region-detail{fill:var(--region-detail,#846458)}</style>
+  <style>.region-accent{fill:var(--region-accent,#e8d6b8)}.region-detail{fill:var(--region-detail,#6b4a3e)}</style>
   <!-- Boar tusks: bold ivory tusks curving up and out from the jowls, with dark gum roots and a worn ridge crease on each -->
-  <path class="region-accent" d="M456 496Q404 472 394 410Q392.5 391.5 405.2 381.3Q414 376 422.2 383.5L429.8 390.5Q438 398 437.2 409Q435.9 448.1 461 476.7Q466 482 463.9 489.9Q461.3 496 456 496Z"/>
-  <path class="region-accent" d="M568 496Q620 472 630 410Q631.5 391.5 618.8 381.3Q610 376 601.8 383.5L594.2 390.5Q586 398 586.8 409Q588.1 448.1 563 476.7Q558 482 560.1 489.9Q562.7 496 568 496Z"/>
-  <path class="region-detail" d="M456 494Q439 487.2 432.1 471.6Q430 466 436.1 467.4L441.9 468.6Q448 470 450.5 475.8Q453.8 482 459.2 486.1Q462 488 460.4 491.4Q458.6 494 456 494Z"/>
-  <path class="region-detail" d="M568 494Q585 487.2 591.9 471.6Q594 466 587.9 467.4L582.1 468.6Q576 470 573.5 475.8Q570.2 482 564.8 486.1Q562 488 563.6 491.4Q565.4 494 568 494Z"/>
-  <path class="region-detail" d="M418.7 438.9Q412.8 424.3 412.1 408.3Q412 404 416.1 402.6L419.9 401.4Q424 400 423.7 404.7Q422.9 424 428.8 439.2Q430 442 426.6 442L423.4 442Q420 442 418.7 438.9Z"/>
-  <path class="region-detail" d="M605.3 438.9Q611.2 424.3 611.9 408.3Q612 404 607.9 402.6L604.1 401.4Q600 400 600.3 404.7Q601.1 424 595.2 439.2Q594 442 597.4 442L600.6 442Q604 442 605.3 438.9Z"/>
+  <path class="region-accent" d="M456 496 Q404 472 394 410 Q392 386 414 376 L438 398 Q432 448 466 482 Q464 496 456 496 Z"/>
+  <path class="region-accent" d="M568 496 Q620 472 630 410 Q632 386 610 376 L586 398 Q592 448 558 482 Q560 496 568 496 Z"/>
+  <path class="region-detail" d="M456 494 Q436 486 430 466 L448 470 Q452 482 462 488 Q460 494 456 494 Z"/>
+  <path class="region-detail" d="M568 494 Q588 486 594 466 L576 470 Q572 482 562 488 Q564 494 568 494 Z"/>
+  <path class="region-detail" d="M420 442 Q412 424 412 404 L424 400 Q422 424 430 442 Z"/>
+  <path class="region-detail" d="M604 442 Q612 424 612 404 L600 400 Q602 424 594 442 Z"/>
 </svg>

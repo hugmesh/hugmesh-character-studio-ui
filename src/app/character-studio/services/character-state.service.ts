@@ -1,5 +1,4 @@
 import { Injectable, computed, signal } from '@angular/core';
-import { Life, cleanLife } from '../rig/life';
 import { PartManifest, TintRegion, ExpressionPreset } from '../models/vn-manifest';
 import {
   FaceLook, SlotBlend, SlotTransform, UserPart, VnCharacter, addTransforms, buildDefaultCharacter,
@@ -160,11 +159,6 @@ export class CharacterStateService {
       delete next.slotTransforms;
       return next;
     });
-  }
-
-  /** Change how the character carries itself: its outline, extras and what it holds. */
-  setLife(change: Partial<Life>): void {
-    this._character.update(c => (c ? { ...c, life: cleanLife({ ...cleanLife(c.life), ...change }) } : c));
   }
 
   /** Set a tint region's colour. */

@@ -1,20 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-fur{fill:var(--region-fur,#dc7b59)}.region-accent{fill:var(--region-accent,#f3eadd)}.region-detail{fill:var(--region-detail,#54414b)}</style>
+  <style>.region-fur{fill:var(--region-fur,#b5502a)}.region-accent{fill:var(--region-accent,#f2e8da)}.region-detail{fill:var(--region-detail,#402a24)}</style>
   <!-- Red panda head: rust round skull with big fluffy cheeks, large white-rimmed ears with dark centers, white cheek patches, muzzle and brow spots, dark tear stripes down the cheeks, dark nose -->
-  <g class="ear-l"><path class="region-accent" d="M326.3 223.7Q310.3 141.6 353.1 93.1Q362 84 375.1 90.2Q432 120 456.9 181.8Q462 196 447.5 199.2Q394.4 211.5 343.7 233.8Q330 240 326.3 223.7Z"/><path class="region-fur" d="M345.1 208Q337.6 155 363.6 120Q372 110 385 117Q422.3 139.3 440.4 178.4Q446 192 431.5 195.6Q396.2 205 362 218.4Q348 224 345.1 208Z"/><path class="region-detail" d="M366.6 188.1Q366.1 164.2 375.2 145.5Q382 134 392.6 142.6Q405.6 155 414.2 173.3Q420 188 405.7 192.4Q394 196 382.3 199.6Q368 204 366.6 188.1Z"/></g>
-  <g class="ear-r"><path class="region-accent" d="M697.7 223.7Q713.7 141.6 670.9 93.1Q662 84 648.9 90.2Q592 120 567.1 181.8Q562 196 576.5 199.2Q629.6 211.5 680.3 233.8Q694 240 697.7 223.7Z"/><path class="region-fur" d="M678.9 208Q686.4 155 660.4 120Q652 110 639 117Q601.7 139.3 583.6 178.4Q578 192 592.5 195.6Q627.8 205 662 218.4Q676 224 678.9 208Z"/><path class="region-detail" d="M657.4 188.1Q657.9 164.2 648.8 145.5Q642 134 631.4 142.6Q618.4 155 609.8 173.3Q604 188 618.3 192.4Q630 196 641.7 199.6Q656 204 657.4 188.1Z"/></g>
+  <path class="region-accent" d="M330 240 Q304 138 362 84 Q436 116 462 196 Q394 210 330 240 Z"/>
+  <path class="region-accent" d="M694 240 Q720 138 662 84 Q588 116 562 196 Q630 210 694 240 Z"/>
+  <path class="region-fur" d="M348 224 Q332 152 372 110 Q426 136 446 192 Q396 204 348 224 Z"/>
+  <path class="region-fur" d="M676 224 Q692 152 652 110 Q598 136 578 192 Q628 204 676 224 Z"/>
+  <path class="region-detail" d="M368 204 Q362 162 382 134 Q408 152 420 188 Q394 196 368 204 Z"/>
+  <path class="region-detail" d="M656 204 Q662 162 642 134 Q616 152 604 188 Q630 196 656 204 Z"/>
   <circle class="region-fur" cx="512" cy="330" r="198"/>
-  <path class="region-fur" d="M302.2 345.8L267.8 360.2Q254 366 267.6 372.3L296.4 385.7Q310 392 299.1 402.4L276.9 423.6Q266 434 281 433.1L315 430.9Q330 430 325.3 415.7Q316.4 385.7 315.8 354.8Q316 340 302.2 345.8Z"/>
-  <path class="region-fur" d="M721.8 345.8L756.2 360.2Q770 366 756.4 372.3L727.6 385.7Q714 392 724.9 402.4L747.1 423.6Q758 434 743 433.1L709 430.9Q694 430 698.7 415.7Q707.6 385.7 708.2 354.8Q708 340 721.8 345.8Z"/>
-  <path class="region-accent" d="M326 334Q313 387 336 440Q371.8 465.5 410.4 456.3Q424 452 429.2 438.5Q441.3 401.5 432.1 362.5Q428 348 414.2 341Q379.8 324.9 344.3 321.1Q330 320 326 334Z"/>
-  <path class="region-accent" d="M698 334Q711 387 688 440Q652.2 465.5 613.6 456.3Q600 452 594.8 438.5Q582.7 401.5 591.9 362.5Q596 348 609.8 341Q644.2 324.9 679.7 321.1Q694 320 698 334Z"/>
+  <path class="region-fur" d="M316 340 L254 366 L310 392 L266 434 L330 430 Q314 386 316 340 Z"/>
+  <path class="region-fur" d="M708 340 L770 366 L714 392 L758 434 L694 430 Q710 386 708 340 Z"/>
+  <path class="region-accent" d="M330 320 Q310 380 336 440 Q378 470 424 452 Q446 402 428 348 Q380 322 330 320 Z"/>
+  <path class="region-accent" d="M694 320 Q714 380 688 440 Q646 470 600 452 Q578 402 596 348 Q644 322 694 320 Z"/>
   <ellipse class="region-accent" cx="440" cy="248" rx="30" ry="20"/>
   <ellipse class="region-accent" cx="584" cy="248" rx="30" ry="20"/>
-  <path class="region-accent" d="M462.3 382Q512 370 561.7 382Q576 386 580 400.9Q587.9 439.7 566 470Q540 494 512 496Q484 494 458 470Q436.1 439.7 444 400.9Q448 386 462.3 382Z"/>
-  <path class="region-detail" d="M429.3 337Q416.3 373.8 422.4 414.7Q424 424 432.2 425.3Q436 425.3 439.8 424.1Q448 420 447.3 409.8Q445.1 372.4 450.6 342.7Q452 336 445.2 331.7Q442 330.2 438.8 329.8Q432 330 429.3 337Z"/>
-  <path class="region-detail" d="M594.7 337Q607.7 373.8 601.6 414.7Q600 424 591.8 425.3Q588 425.3 584.2 424.1Q576 420 576.7 409.8Q578.9 372.4 573.4 342.7Q572 336 578.8 331.7Q582 330.2 585.2 329.8Q592 330 594.7 337Z"/>
-  <path class="region-detail" d="M496.2 392.4Q512 389.6 527.8 392.4Q542 396 542.2 409.8Q539.8 424.3 526 434Q512 442 498 434Q484.2 424.3 481.8 409.8Q482 396 496.2 392.4Z"/>
-  <path class="region-detail" d="M511 440L513 440Q515 440 514.8 442L513.1 459.3Q513 460 512.3 460L511.7 460Q511 460 510.9 459.3L509.2 442Q509 440 511 440Z"/>
-  <ellipse fill="#f2a0b3" opacity="0.55" cx="374" cy="404" rx="32" ry="18"/>
-  <ellipse fill="#f2a0b3" opacity="0.55" cx="650" cy="404" rx="32" ry="18"/>
+  <path class="region-accent" d="M448 386 Q512 366 576 386 Q592 434 566 470 Q540 494 512 496 Q484 494 458 470 Q432 434 448 386 Z"/>
+  <path class="region-detail" d="M432 330 Q414 374 424 424 Q436 428 448 420 Q444 372 452 336 Q442 328 432 330 Z"/>
+  <path class="region-detail" d="M592 330 Q610 374 600 424 Q588 428 576 420 Q580 372 572 336 Q582 328 592 330 Z"/>
+  <path class="region-detail" d="M482 396 Q512 386 542 396 Q546 420 526 434 Q512 442 498 434 Q478 420 482 396 Z"/>
+  <path class="region-detail" d="M509 440 L515 440 L513 460 L511 460 Z"/>
 </svg>

@@ -110,9 +110,7 @@ describe('SvgRigService rig transforms and visemes', () => {
     // centre (50, 135); open scale 1.9; jaw drop = 10 * 0.12 * 0.9 = 1.08
     expect(svg).toContain('<g data-viseme="open" transform="translate(0 1.08) translate(50 135) scale(1 1.9) translate(-50 -135)"><g><path data-file="m.svg"');
     expect(svg.match(/data-viseme=/g)?.length).toBe(1);
-    const drawn = new DOMParser().parseFromString(svg, 'image/svg+xml');
-    expect(drawn.querySelector('[data-file="h.svg"]')).not.toBeNull();
-    expect(drawn.querySelector('[data-viseme] [data-file="h.svg"]')).withContext('the head is untouched').toBeNull();
+    expect(svg).toContain('<g><path data-file="h.svg" d="M0 0h1v1z"/></g><g data-viseme');   // the head layer is untouched
   });
 
   it('falls back to a box at the slot anchor when the mouth was not measured', async () => {

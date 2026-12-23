@@ -1,13 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-fur{fill:var(--region-fur,#d58d64)}.region-accent{fill:var(--region-accent,#f2e1c7)}.region-detail{fill:var(--region-detail,#7b5741)}</style>
+  <style>.region-fur{fill:var(--region-fur,#b56a3c)}.region-accent{fill:var(--region-accent,#ecd9bd)}.region-detail{fill:var(--region-detail,#5f3a22)}</style>
   <!-- Squirrel head: perky ears with tall tufts, jaggy cheek fluff, cream muzzle patch, dark nose -->
-  <g class="ear-l"><path class="region-fur" d="M367.1 103.1Q365.2 56.1 383.2 23Q390 12 395.7 24Q410.4 59.5 404.1 105.5Q402 118 390.4 117.3L379.6 116.7Q368 116 367.1 103.1Z"/><path class="region-fur" d="M331.9 198.4Q333.9 140.4 376.3 112.7Q388 106 399.5 112.8Q440.4 140.5 443.8 198.2Q444 214 431.2 220.9Q388 241.1 344.8 220.9Q332 214 331.9 198.4Z"/><path class="region-accent" d="M357.5 183.2Q362 152.5 378.6 135.7Q388 128 397.4 135.7Q414 152.5 418.5 183.2Q420 200 406.9 205.9Q388 212.1 369.1 205.9Q356 200 357.5 183.2Z"/></g>
-  <g class="ear-r"><path class="region-fur" d="M656.9 103.1Q658.8 56.1 640.8 23Q634 12 628.3 24Q613.6 59.5 619.9 105.5Q622 118 633.6 117.3L644.4 116.7Q656 116 656.9 103.1Z"/><path class="region-fur" d="M692.1 198.4Q690.1 140.4 647.7 112.7Q636 106 624.5 112.8Q583.6 140.5 580.2 198.2Q580 214 592.8 220.9Q636 241.1 679.2 220.9Q692 214 692.1 198.4Z"/><path class="region-accent" d="M666.5 183.2Q662 152.5 645.4 135.7Q636 128 626.6 135.7Q610 152.5 605.5 183.2Q604 200 617.1 205.9Q636 212.1 654.9 205.9Q668 200 666.5 183.2Z"/></g>
+  <path class="region-fur" d="M368 116 q-6 -64 22 -104 q24 44 12 106 z"/>
+  <path class="region-fur" d="M656 116 q6 -64 -22 -104 q-24 44 -12 106 z"/>
+  <path class="region-fur" d="M332 214 q-4 -78 56 -108 q58 30 56 108 q-56 34 -112 0 z"/>
+  <path class="region-fur" d="M692 214 q4 -78 -56 -108 q-58 30 -56 108 q56 34 112 0 z"/>
+  <path class="region-accent" d="M356 200 q2 -52 32 -72 q30 20 32 72 q-32 18 -64 0 z"/>
+  <path class="region-accent" d="M668 200 q-2 -52 -32 -72 q-30 20 -32 72 q32 18 64 0 z"/>
   <circle class="region-fur" cx="512" cy="330" r="200"/>
-  <path class="region-fur" d="M310.3 375.7Q277.4 385.2 256.8 405.9Q248 416 261.7 423.6Q281.7 432.8 300.9 430.7Q314 428 301.9 437.4Q292.8 445.6 286.5 455.5Q280 468 294.7 469.6Q321.7 470.3 341.9 453.8Q352 444 346.9 429.9L331.1 386.1Q326 372 310.3 375.7Z"/>
-  <path class="region-fur" d="M713.7 375.7Q746.6 385.2 767.2 405.9Q776 416 762.3 423.6Q742.3 432.8 723.1 430.7Q710 428 722.1 437.4Q731.2 445.6 737.5 455.5Q744 468 729.3 469.6Q702.3 470.3 682.1 453.8Q672 444 677.1 429.9L692.9 386.1Q698 372 713.7 375.7Z"/>
+  <path class="region-fur" d="M326 372 q-52 10 -78 44 q34 22 66 12 q-24 16 -34 40 q44 8 72 -24 z"/>
+  <path class="region-fur" d="M698 372 q52 10 78 44 q-34 22 -66 12 q24 16 34 40 q-44 8 -72 -24 z"/>
   <ellipse class="region-accent" cx="512" cy="430" rx="92" ry="60"/>
-  <path class="region-detail" d="M490 386Q512 376 534 386Q539 390 535 397L517 417Q512 422 507 417L489 397Q485 390 490 386Z"/>
-  <ellipse fill="#f2a0b3" opacity="0.55" cx="374" cy="404" rx="32" ry="18"/>
-  <ellipse fill="#f2a0b3" opacity="0.55" cx="650" cy="404" rx="32" ry="18"/>
+  <path class="region-detail" d="M490 386 q22 -10 44 0 q5 4 1 11 l-18 20 q-5 5 -10 0 l-18 -20 q-4 -7 1 -11 z"/>
 </svg>

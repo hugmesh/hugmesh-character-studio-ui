@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-fur{fill:var(--region-fur,#c09068)}.region-detail{fill:var(--region-detail,#483c43)}</style>
+  <style>.region-fur{fill:var(--region-fur,#9c6a3f)}.region-detail{fill:var(--region-detail,#33261c)}</style>
   <!-- Tall equine body: thick neck, broad muscular chest and shoulders, long legs ending in large single dark hooves. -->
-  <path class="region-fur" d="M483 450L541 450Q556 450 559.8 464.5L576.3 527.3Q580.1 541.8 565.8 545.7Q512 558.7 458.2 545.7Q443.9 541.8 447.7 527.3L464.2 464.5Q468 450 483 450Z"/>
-  <path class="region-fur" d="M430.3 546.4Q349.9 587.2 361 674Q369 748.8 450.4 769.7L573.6 769.7Q655 748.8 663 674Q674.1 587.2 593.7 546.4Q579.9 540 565.8 544.6Q512 559.8 458.2 544.6Q444.1 540 430.3 546.4Z"/>
-  <path class="region-fur" d="M386.9 588.8Q364.5 642.8 371.7 698Q373.4 708.8 384.6 710.6L395.2 712.2Q406.4 714 407.7 701.7Q414 647.8 430 604.8Q435 592.2 421.2 586.5L407 580.6Q393.2 574.8 386.9 588.8Z"/>
-  <path class="region-fur" d="M637.1 588.8Q659.5 642.8 652.3 698Q650.6 708.8 639.4 710.6L628.8 712.2Q617.6 714 616.3 701.7Q610 647.8 594 604.8Q589 592.2 602.8 586.5L617 580.6Q630.8 574.8 637.1 588.8Z"/>
-  <ellipse class="region-detail" cx="388.8" cy="722.7" rx="20.8" ry="13.9"/>
-  <ellipse class="region-detail" cx="635.2" cy="722.7" rx="20.9" ry="13.9"/>
-  <path class="region-fur" d="M435.8 767.9Q424.9 826.1 432.4 867.5Q435 879.3 450 879.3L475 879.3Q490 879.3 491.5 863.3Q495.1 816.1 491.5 774.8Q490 761 475.3 758L454.1 753.6Q439.4 750.6 435.8 767.9Z"/>
-  <path class="region-fur" d="M532.5 774.8Q528.9 816.1 532.5 863.3Q534 879.3 549 879.3L574 879.3Q589 879.3 591.6 867.5Q599.1 826.1 588.2 767.9Q584.6 750.6 569.9 753.6L548.7 758Q534 761 532.5 774.8Z"/>
-  <path class="region-detail" d="M443.4 877.6L479.4 877.6Q494.4 877.6 492.3 892.4L489.9 909.7Q487.8 924.6 472.8 924.6L452.2 924.6Q437.2 924.6 434.4 909.8L431.2 892.3Q428.4 877.6 443.4 877.6Z"/>
-  <path class="region-detail" d="M544.6 877.6L580.6 877.6Q595.6 877.6 592.8 892.3L589.6 909.8Q586.8 924.6 571.8 924.6L551.2 924.6Q536.2 924.6 534.1 909.7L531.7 892.4Q529.6 877.6 544.6 877.6Z"/>
+  <path class="region-fur" d="M468 450 L556 450 L576 548 Q512 572 448 548 Z"/>
+  <path class="region-fur" d="M448 546 Q362 592 374 700 Q382 786 456 810 L568 810 Q642 786 650 700 Q662 592 576 546 Q512 574 448 546 Z"/>
+  <path class="region-fur" d="M404 586 Q374 662 386 740 L416 746 Q422 666 442 606 Z"/>
+  <path class="region-fur" d="M620 586 Q650 662 638 740 L608 746 Q602 666 582 606 Z"/>
+  <ellipse class="region-detail" cx="400" cy="756" rx="19" ry="16"/>
+  <ellipse class="region-detail" cx="624" cy="756" rx="19" ry="16"/>
+  <path class="region-fur" d="M446 788 Q430 878 442 936 L492 936 Q498 862 492 800 Z"/>
+  <path class="region-fur" d="M532 800 Q526 862 532 936 L582 936 Q594 878 578 788 Z"/>
+  <path class="region-detail" d="M436 934 L496 934 L490 988 L444 988 Z"/>
+  <path class="region-detail" d="M528 934 L588 934 L580 988 L534 988 Z"/>
 </svg>

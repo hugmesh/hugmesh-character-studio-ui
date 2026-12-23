@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-accent{fill:var(--region-accent,#f08a9c)}.region-line{fill:none;stroke:var(--region-line,#5a4450);stroke-width:12;stroke-linecap:round;stroke-linejoin:round}</style>
-  <!-- Slack and slightly open -->
-  <ellipse class="region-accent" cx="512" cy="460" rx="13" ry="10"/>
-  <ellipse class="region-line" cx="512" cy="460" rx="13" ry="10"/>
+  <style>.region-detail{fill:var(--region-detail,#2b2438)}.region-line{fill:none;stroke:var(--region-line,#3b3441);stroke-width:14;stroke-linecap:round;stroke-linejoin:round}</style>
+  <!-- Sleepy anime mouth: slack and slightly open -->
+  <ellipse class="region-detail" cx="512" cy="440" rx="13" ry="9"/>
+  <ellipse class="region-line" cx="512" cy="440" rx="13" ry="9"/>
 </svg>

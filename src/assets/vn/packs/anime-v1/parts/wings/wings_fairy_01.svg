@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-accent{fill:var(--region-accent,#c9eaf8)}</style>
+  <style>.region-accent{fill:var(--region-accent,#bfe3f2)}</style>
   <!-- Fairy wings: two translucent-look double lobes per side, layered opacity for depth -->
-  <path class="region-accent" opacity="0.45" d="M437.3 479.8C322 422.3 214.9 317.4 186 192C176 140 216 116 266 140C376 192.1 437.6 320.7 449 469.8Q450 486 437.3 479.8Z"/>
-  <path class="region-accent" opacity="0.7" d="M431.4 463C342.9 411.9 268.9 325.3 246 226C240 194 264 180 294 196C372.3 241.8 423.3 346.1 441.6 454.6Q444 470 431.4 463Z"/>
-  <path class="region-accent" opacity="0.45" d="M433.6 511.4C346.9 533.3 266.5 582.5 240 664C228 706 262 728 302 706C371.7 666.4 421.9 593.1 444.2 521.2Q448 508 433.6 511.4Z"/>
-  <path class="region-accent" opacity="0.7" d="M427.7 520C363.2 539.6 304.5 578.5 284 640C276 668 298 682 324 668C373.9 638.4 413.6 584.8 436.7 529.5Q442 516 427.7 520Z"/>
-  <path class="region-accent" opacity="0.45" d="M586.7 479.8C702 422.3 809.1 317.4 838 192C848 140 808 116 758 140C648 192.1 586.4 320.7 575 469.8Q574 486 586.7 479.8Z"/>
-  <path class="region-accent" opacity="0.7" d="M592.6 463C681.1 411.9 755.1 325.3 778 226C784 194 760 180 730 196C651.7 241.8 600.7 346.1 582.4 454.6Q580 470 592.6 463Z"/>
-  <path class="region-accent" opacity="0.45" d="M590.4 511.4C677.1 533.3 757.5 582.5 784 664C796 706 762 728 722 706C652.3 666.4 602.1 593.1 579.8 521.2Q576 508 590.4 511.4Z"/>
-  <path class="region-accent" opacity="0.7" d="M596.3 520C660.8 539.6 719.5 578.5 740 640C748 668 726 682 700 668C650.1 638.4 610.4 584.8 587.3 529.5Q582 516 596.3 520Z"/>
+  <path class="region-accent" opacity="0.45" d="M450 486 C330 430 216 322 186 192 C176 140 216 116 266 140 C380 194 442 330 450 486 Z"/>
+  <path class="region-accent" opacity="0.7" d="M444 470 C350 420 270 330 246 226 C240 194 264 180 294 196 C376 244 428 356 444 470 Z"/>
+  <path class="region-accent" opacity="0.45" d="M448 508 C356 528 268 578 240 664 C228 706 262 728 302 706 C376 664 428 584 448 508 Z"/>
+  <path class="region-accent" opacity="0.7" d="M442 516 C372 534 306 574 284 640 C276 668 298 682 324 668 C378 636 420 576 442 516 Z"/>
+  <path class="region-accent" opacity="0.45" d="M574 486 C694 430 808 322 838 192 C848 140 808 116 758 140 C644 194 582 330 574 486 Z"/>
+  <path class="region-accent" opacity="0.7" d="M580 470 C674 420 754 330 778 226 C784 194 760 180 730 196 C648 244 596 356 580 470 Z"/>
+  <path class="region-accent" opacity="0.45" d="M576 508 C668 528 756 578 784 664 C796 706 762 728 722 706 C648 664 596 584 576 508 Z"/>
+  <path class="region-accent" opacity="0.7" d="M582 516 C652 534 718 574 740 640 C748 668 726 682 700 668 C646 636 604 576 582 516 Z"/>
 </svg>

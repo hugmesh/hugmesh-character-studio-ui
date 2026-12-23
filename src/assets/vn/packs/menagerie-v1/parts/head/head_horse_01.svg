@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-fur{fill:var(--region-fur,#c09068)}.region-accent{fill:var(--region-accent,#6c595a)}.region-detail{fill:var(--region-detail,#483c43)}.region-line{fill:var(--region-line,#54404c)}</style>
+  <style>.region-fur{fill:var(--region-fur,#9c6a3f)}.region-accent{fill:var(--region-accent,#58402a)}.region-detail{fill:var(--region-detail,#33261c)}.region-line{fill:var(--region-line,#241a12)}</style>
   <!-- Horse head: long dropped face with soft muzzle band and nostrils, narrow upright ears, mane forelock falling over the forehead. -->
-  <g class="ear-l"><path class="region-fur" d="M400 167.1L388 78.9Q386 64 396.5 74.7L459.5 139.3Q470 150 456.4 156.4L415.6 175.6Q402 182 400 167.1Z"/><path class="region-detail" d="M414 153.8L408.1 110.9Q406 96 416.2 107L442.3 135.4Q452 146 439.8 153.5L428.2 160.5Q416 168 414 153.8Z"/></g>
-  <g class="ear-r"><path class="region-fur" d="M624 167.1L636 78.9Q638 64 627.5 74.7L564.5 139.3Q554 150 567.6 156.4L608.4 175.6Q622 182 624 167.1Z"/><path class="region-detail" d="M610 153.8L615.9 110.9Q618 96 607.8 107L581.7 135.4Q572 146 584.2 153.5L595.8 160.5Q608 168 610 153.8Z"/></g>
+  <path class="region-fur" d="M402 182 L386 64 L470 150 Z"/>
+  <path class="region-fur" d="M622 182 L638 64 L554 150 Z"/>
+  <path class="region-detail" d="M416 168 L406 96 L452 146 Z"/>
+  <path class="region-detail" d="M608 168 L618 96 L572 146 Z"/>
   <ellipse class="region-fur" cx="512" cy="308" rx="180" ry="178"/>
-  <path class="region-fur" d="M459.7 344.4Q512 325.6 564.3 344.4Q578 350 579.5 364.9L590 470Q590 526 512 530Q434 526 434 470L444.5 364.9Q446 350 459.7 344.4Z"/>
-  <path fill="#ffffff" opacity="0.5" d="M455.9 415Q512 397 568.1 415Q582 420 584.2 435.2Q593 520.5 512 526Q431 520.5 439.8 435.2Q442 420 455.9 415Z"/>
-  <circle class="region-line" cx="488" cy="412" r="9"/>
-  <circle class="region-line" cx="536" cy="412" r="9"/>
-  <path class="region-accent" d="M464.5 122.8Q511.4 105.4 558.4 122.4Q572 128 571 143L567 199Q566 214 558.1 201.2L547.9 184.8Q540 172 536.1 186.5L525.9 223.5Q522 238 517 223.9L505 190.1Q500 176 494 189.7L484 212.3Q478 226 473.1 211.8L458 168L454 141.6Q452 128 464.5 122.8Z"/>
-  <ellipse fill="#f2a0b3" opacity="0.55" cx="406" cy="404" rx="32" ry="18"/>
-  <ellipse fill="#f2a0b3" opacity="0.55" cx="618" cy="404" rx="32" ry="18"/>
+  <path class="region-fur" d="M446 350 Q512 320 578 350 L590 470 Q590 526 512 530 Q434 526 434 470 Z"/>
+  <path class="region-detail" d="M446 452 Q512 424 578 452 Q586 516 512 522 Q438 516 446 452 Z"/>
+  <ellipse class="region-line" cx="472" cy="482" rx="12" ry="16"/>
+  <ellipse class="region-line" cx="552" cy="482" rx="12" ry="16"/>
+  <path class="region-accent" d="M452 128 Q512 100 572 128 L566 214 L540 172 L522 238 L500 176 L478 226 L458 168 Z"/>
 </svg>

@@ -1,24 +1,24 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-fur{fill:var(--region-fur,#90c771)}.region-accent{fill:var(--region-accent,#e7f0bc)}.region-detail{fill:var(--region-detail,#e99a67)}</style>
+  <style>.region-fur{fill:var(--region-fur,#79b356)}.region-accent{fill:var(--region-accent,#e3edb4)}.region-detail{fill:var(--region-detail,#e8935a)}</style>
   <!-- Amphibian body: smooth pear-shaped torso with a big pale belly, slim arms, squat haunches and round orange toe pads -->
-  <path class="region-fur" d="M416.8 522.4Q372.2 555.9 359 609.6Q354.5 634.2 367.1 642.4Q377.8 646.2 382.6 631.7Q396.4 594.9 424.2 570Q435.3 560.9 433.4 546L431.1 528.8Q429.1 513.9 416.8 522.4Z"/>
-  <path class="region-fur" d="M607.2 522.4Q651.8 555.9 665 609.6Q669.5 634.2 656.9 642.4Q646.2 646.2 641.4 631.7Q627.6 594.9 599.8 570Q588.7 560.9 590.6 546L592.9 528.8Q594.9 513.9 607.2 522.4Z"/>
-  <ellipse class="region-fur" cx="371.2" cy="654.9" rx="31.6" ry="17.4"/>
-  <ellipse class="region-fur" cx="652.8" cy="654.9" rx="31.6" ry="17.4"/>
-  <path class="region-fur" d="M477 436L547 436Q562 436 567 451.2Q585.8 501.6 625.5 526.1Q674.4 560.9 679 632.2Q683 710.5 652.8 759.3Q606.6 806.2 512 806.2Q417.4 806.2 371.2 759.3Q341 710.5 345 632.2Q349.6 560.9 398.5 526.1Q438.2 501.6 457 451.2Q462 436 477 436Z"/>
-  <ellipse class="region-fur" cx="404.2" cy="743.6" rx="77.2" ry="57.4"/>
-  <ellipse class="region-fur" cx="619.8" cy="743.6" rx="77.2" ry="57.4"/>
-  <path class="region-fur" d="M349 797.5L461.4 797.5C472.3 797.5 481.2 804.6 481.2 813.2C481.2 821.8 472.3 828.9 461.4 828.9L349 828.9C339.1 828.9 331 821.8 331 813.2C331 804.6 339.1 797.5 349 797.5Z"/>
-  <path class="region-fur" d="M562.6 797.5L675 797.5C684.9 797.5 693 804.6 693 813.2C693 821.8 684.9 828.9 675 828.9L562.6 828.9C551.7 828.9 542.8 821.8 542.8 813.2C542.8 804.6 551.7 797.5 562.6 797.5Z"/>
-  <ellipse class="region-accent" cx="512" cy="628.8" rx="127.6" ry="121.8"/>
-  <circle class="region-detail" cx="349" cy="665.3" r="9.3"/>
-  <circle class="region-detail" cx="375.6" cy="670.5" r="8.8"/>
-  <circle class="region-detail" cx="675" cy="665.3" r="9.3"/>
-  <circle class="region-detail" cx="648.4" cy="670.5" r="8.8"/>
-  <ellipse class="region-detail" cx="349" cy="830.6" rx="15" ry="13.1"/>
-  <circle class="region-detail" cx="386.6" cy="835.8" r="12.8"/>
-  <circle class="region-detail" cx="426.2" cy="832.3" r="11.8"/>
-  <ellipse class="region-detail" cx="675" cy="830.6" rx="15" ry="13.1"/>
-  <circle class="region-detail" cx="637.4" cy="835.8" r="12.8"/>
-  <circle class="region-detail" cx="597.8" cy="832.3" r="11.8"/>
+  <path class="region-fur" d="M430 516 Q384 556 372 626 Q366 664 390 668 Q404 606 442 570 Z"/>
+  <path class="region-fur" d="M594 516 Q640 556 652 626 Q658 664 634 668 Q620 606 582 570 Z"/>
+  <ellipse class="region-fur" cx="384" cy="678" rx="30" ry="20"/>
+  <ellipse class="region-fur" cx="640" cy="678" rx="30" ry="20"/>
+  <path class="region-fur" d="M462 436 H562 Q580 498 622 530 Q662 570 666 652 Q670 742 640 798 Q598 852 512 852 Q426 852 384 798 Q354 742 358 652 Q362 570 402 530 Q444 498 462 436 Z"/>
+  <ellipse class="region-fur" cx="414" cy="780" rx="72" ry="66"/>
+  <ellipse class="region-fur" cx="610" cy="780" rx="72" ry="66"/>
+  <rect class="region-fur" x="344" y="842" width="140" height="36" rx="18"/>
+  <rect class="region-fur" x="540" y="842" width="140" height="36" rx="18"/>
+  <ellipse class="region-accent" cx="512" cy="648" rx="116" ry="140"/>
+  <circle class="region-detail" cx="362" cy="690" r="10"/>
+  <circle class="region-detail" cx="388" cy="696" r="9"/>
+  <circle class="region-detail" cx="662" cy="690" r="10"/>
+  <circle class="region-detail" cx="636" cy="696" r="9"/>
+  <circle class="region-detail" cx="362" cy="880" r="15"/>
+  <circle class="region-detail" cx="398" cy="886" r="13"/>
+  <circle class="region-detail" cx="434" cy="882" r="12"/>
+  <circle class="region-detail" cx="662" cy="880" r="15"/>
+  <circle class="region-detail" cx="626" cy="886" r="13"/>
+  <circle class="region-detail" cx="590" cy="882" r="12"/>
 </svg>
