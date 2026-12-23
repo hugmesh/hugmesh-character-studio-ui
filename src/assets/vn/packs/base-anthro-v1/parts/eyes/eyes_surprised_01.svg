@@ -1,8 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-iris{fill:var(--region-iris,#3a78c2)}</style>
-  <!-- surprised: ringed with white -->
-  <ellipse fill="#ffffff" cx="440" cy="300" rx="46" ry="46"/>
-  <ellipse fill="#ffffff" cx="584" cy="300" rx="46" ry="46"/>
-  <ellipse class="region-iris" cx="440" cy="300" rx="26" ry="26"/>
-  <ellipse class="region-iris" cx="584" cy="300" rx="26" ry="26"/>
+  <style>.region-iris{fill:var(--region-iris,#4f7fd0)}.region-pupil{fill:var(--region-pupil,#2c2440)}</style>
+  <!-- Surprised eyes -->
+  <path class="region-iris" d="M450.5 283.3A52 64.7 6 1 1 437.5 412.7A52 64.7 6 1 1 450.5 283.3Z"/>
+  <ellipse class="region-pupil" cx="446" cy="352" rx="10.4" ry="11.9"/>
+  <circle fill="#ffffff" cx="428.4" cy="319.5" r="16.1"/>
+  <circle fill="#ffffff" cx="462.7" cy="377.8" r="6.8"/>
+  <path fill="#fff3a0" d="M428.4 369.9Q428.4 380.3 438.8 380.3Q428.4 380.3 428.4 390.7Q428.4 380.3 418 380.3Q428.4 380.3 428.4 369.9Z"/>
+  <path class="region-iris" d="M573.5 283.3A52 64.7 -6 1 1 586.5 412.7A52 64.7 -6 1 1 573.5 283.3Z"/>
+  <ellipse class="region-pupil" cx="578" cy="352" rx="10.4" ry="11.9"/>
+  <circle fill="#ffffff" cx="564.4" cy="319.5" r="16.1"/>
+  <circle fill="#ffffff" cx="598.7" cy="377.8" r="6.8"/>
+  <path fill="#fff3a0" d="M564.4 369.9Q564.4 380.3 574.8 380.3Q564.4 380.3 564.4 390.7Q564.4 380.3 554 380.3Q564.4 380.3 564.4 369.9Z"/>
 </svg>

@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-fur{fill:var(--region-fur,#6fae52)}.region-accent{fill:var(--region-accent,#f2b6c6)}.region-detail{fill:var(--region-detail,#46752f)}</style>
+  <style>.region-fur{fill:var(--region-fur,#89c470)}.region-accent{fill:var(--region-accent,#fec6d5)}.region-detail{fill:var(--region-detail,#5e8a4a)}</style>
   <!-- Leafy sprout crown: central stem on the crown of the head with two big arcing leaves, a small pink bud at the tip, leaf midrib veins, and two little side leaves -->
-  <path class="region-detail" d="M506 172 Q502 128 512 96 Q522 128 518 172 Z"/>
-  <path class="region-fur" d="M500 150 Q420 140 380 84 Q368 66 390 62 Q450 52 496 96 Q514 118 500 150 Z"/>
-  <path class="region-fur" d="M524 150 Q604 140 644 84 Q656 66 634 62 Q574 52 528 96 Q510 118 524 150 Z"/>
-  <path class="region-detail" d="M494 142 Q446 118 402 78 Q450 106 498 130 Z"/>
-  <path class="region-detail" d="M530 142 Q578 118 622 78 Q574 106 526 130 Z"/>
-  <path class="region-accent" d="M512 60 Q534 84 524 106 Q518 118 512 118 Q506 118 500 106 Q490 84 512 60 Z"/>
-  <path class="region-fur" d="M496 108 Q512 126 528 108 Q524 130 512 132 Q500 130 496 108 Z"/>
-  <path class="region-fur" d="M470 168 Q436 160 420 136 Q444 138 466 152 Q476 160 470 168 Z"/>
-  <path class="region-fur" d="M556 170 Q590 162 606 138 Q582 140 560 154 Q550 162 556 170 Z"/>
+  <path class="region-detail" d="M505.6 167.4Q503.2 134.7 508.7 108.8Q512 96 515.3 108.8Q520.8 134.7 518.4 167.4Q518 172 513.9 172L510.1 172Q506 172 505.6 167.4Z"/>
+  <path class="region-fur" d="M484.3 147.5Q416 134.4 380 84Q368 66 390 62Q450 52 496 96Q509.7 112.8 504.8 135.4Q500 150 484.3 147.5Z"/>
+  <path class="region-fur" d="M539.7 147.5Q608 134.4 644 84Q656 66 634 62Q574 52 528 96Q514.3 112.8 519.2 135.4Q524 150 539.7 147.5Z"/>
+  <path class="region-detail" d="M490.4 140.2Q450.7 119.7 413.7 88.3Q402 78 415.2 85.6Q454.7 108.2 494.2 128.1Q498 130 496.6 134.1L495.4 137.9Q494 142 490.4 140.2Z"/>
+  <path class="region-detail" d="M533.6 140.2Q573.3 119.7 610.3 88.3Q622 78 608.8 85.6Q569.3 108.2 529.8 128.1Q526 130 527.4 134.1L528.6 137.9Q530 142 533.6 140.2Z"/>
+  <path class="region-accent" d="M521.4 72.6Q531.4 89.8 524 106Q518 118 512 118Q506 118 500 106Q492.6 89.8 502.6 72.6Q512 60 521.4 72.6Z"/>
+  <path class="region-fur" d="M503.8 114.6Q512 119.4 520.2 114.6Q528 108 524.4 120.6Q519.9 130.7 512 132Q504.1 130.7 499.6 120.6Q496 108 503.8 114.6Z"/>
+  <path class="region-fur" d="M462 165.8Q441.5 159.4 428.5 146.4Q420 136 434.2 138.3Q450.6 142.2 466 152Q472.6 157.3 472.2 162.6Q470 168 462 165.8Z"/>
+  <path class="region-fur" d="M564 167.8Q584.5 161.4 597.5 148.4Q606 138 591.8 140.3Q575.4 144.2 560 154Q553.4 159.3 553.8 164.6Q556 170 564 167.8Z"/>
   <circle class="region-accent" cx="612" cy="130" r="7"/>
 </svg>

@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-fur{fill:var(--region-fur,#8f97a3)}.region-accent{fill:var(--region-accent,#4d5560)}</style>
+  <style>.region-fur{fill:var(--region-fur,#a8afba)}.region-accent{fill:var(--region-accent,#878f9a)}</style>
   <!-- Cat tail: slim S-curved tail sweeping up behind the hip, darker dipped tip, small fur wisps along the outer edge -->
-  <path class="region-fur" d="M618 742 C 748 716 818 622 810 486 C 808 442 788 412 760 418 C 736 424 730 450 744 474 C 762 552 726 640 606 690 Z"/>
-  <path class="region-accent" d="M760 418 C 788 412 808 442 810 486 C 811 506 806 522 796 530 C 766 536 744 518 740 496 C 734 462 740 424 760 418 Z"/>
-  <path class="region-fur" d="M700 682 L748 640 L742 700 Z"/>
-  <path class="region-fur" d="M788 560 L830 520 L822 584 Z"/>
-  <path class="region-fur" d="M630 700 L596 742 L648 748 Z"/>
-  <path class="region-accent" d="M804 472 L848 452 L830 508 Z"/>
+  <path class="region-fur" d="M644.7 707.4C766.6 681.1 830.1 601.2 810 486C808 442 788 412 760 418C736 424 730 450 744 474C769.9 541.6 742.2 613.9 633.8 658.3Q615.4 665.3 619.6 679.7L624.4 696.1Q628.6 710.5 644.7 707.4Z"/>
+  <path class="region-accent" d="M760 418C788 412 808 442 810 486C811.2 505.2 808.4 519.1 800.1 526.1C771.5 531.3 745.7 515.7 740 496C734 462 740 424 760 418Z"/>
+  <path class="region-fur" d="M724.9 649.3L749.1 630.9Q761 621.8 759.3 636.7L756.7 659.1Q755 674 740.9 668.8L727.1 663.6Q713 658.3 724.9 649.3Z"/>
+  <path class="region-fur" d="M808.7 541.9L821.7 528.3Q832 517.4 832.8 532.4L834.2 558.9Q835 573.1 822.7 566L811.2 559.3Q799 552.2 808.7 541.9Z"/>
+  <path class="region-fur" d="M631.1 684.5L615.1 700.1Q604.4 710.5 619.3 711.9L646.1 714.4Q661 715.8 654.7 702.1L648.1 687.6Q641.8 674 631.1 684.5Z"/>
+  <path class="region-accent" d="M817.6 465.8L834.3 458.2Q848 452 843.4 466.3L834.9 492.8Q830.4 507 821.4 495.1L813 483.9Q804 472 817.6 465.8Z"/>
 </svg>

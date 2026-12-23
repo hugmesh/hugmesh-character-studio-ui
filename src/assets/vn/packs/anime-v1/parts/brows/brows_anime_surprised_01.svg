@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-line{fill:none;stroke:var(--region-line,#3b3441);stroke-width:16;stroke-linecap:round;stroke-linejoin:round}</style>
-  <!-- Surprised anime brows: shot up in tall arcs -->
-  <path class="region-line" d="M396 214 Q440 180 486 208"/>
-  <path class="region-line" d="M628 214 Q584 180 538 208"/>
+  <style>.region-line{fill:none;stroke:var(--region-line,#5a4450);stroke-width:14;stroke-linecap:round;stroke-linejoin:round}</style>
+  <!-- Surprised brows, drawn over the fringe -->
+  <path class="region-line" d="M408 246Q440 214 472 244"/>
+  <path class="region-line" d="M616 246Q584 214 552 244"/>
 </svg>

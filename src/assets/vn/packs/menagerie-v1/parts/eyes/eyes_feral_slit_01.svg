@@ -1,10 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-iris{fill:var(--region-iris,#c9a13b)}.region-detail{fill:var(--region-detail,#33303b)}</style>
-  <!-- Feral slit eyes: almond iris with narrow vertical slit pupil, predator glint -->
-  <path class="region-iris" d="M402 300 Q440 260 478 300 Q440 340 402 300 Z"/>
-  <path class="region-iris" d="M546 300 Q584 260 622 300 Q584 340 546 300 Z"/>
-  <path class="region-detail" d="M440 266 Q451 300 440 334 Q429 300 440 266 Z"/>
-  <path class="region-detail" d="M584 266 Q595 300 584 334 Q573 300 584 266 Z"/>
-  <circle fill="#ffffff" cx="426" cy="286" r="6"/>
-  <circle fill="#ffffff" cx="570" cy="286" r="6"/>
+  <style>.region-iris{fill:var(--region-iris,#3f7fd0)}.region-pupil{fill:var(--region-pupil,#2c2440)}.region-line{fill:none;stroke:var(--region-line,#54404c);stroke-width:14;stroke-linecap:round;stroke-linejoin:round}</style>
+  <!-- Feral slit eyes, set above the muzzle -->
+  <path class="region-iris" d="M442 258A46 60 6 1 1 430 378A46 60 6 1 1 442 258Z"/>
+  <path class="region-pupil" d="M438 271.2Q451 318 438 364.8Q425 318 438 271.2Z"/>
+  <circle fill="#ffffff" cx="422.2" cy="291.6" r="14.3"/>
+  <circle fill="#ffffff" cx="452.6" cy="345.6" r="6"/>
+  <path fill="#fff3a0" d="M422.2 338.8Q422.2 348 431.4 348Q422.2 348 422.2 357.2Q422.2 348 413 348Q422.2 348 422.2 338.8Z"/>
+  <path class="region-line" d="M385 280.8Q428 260.4 487 288"/>
+  <path class="region-line" d="M385 280.8Q377 278.8 368 267.8"/>
+  <path class="region-iris" d="M582 258A46 60 -6 1 1 594 378A46 60 -6 1 1 582 258Z"/>
+  <path class="region-pupil" d="M586 271.2Q599 318 586 364.8Q573 318 586 271.2Z"/>
+  <circle fill="#ffffff" cx="574.2" cy="291.6" r="14.3"/>
+  <circle fill="#ffffff" cx="604.6" cy="345.6" r="6"/>
+  <path fill="#fff3a0" d="M574.2 338.8Q574.2 348 583.4 348Q574.2 348 574.2 357.2Q574.2 348 565 348Q574.2 348 574.2 338.8Z"/>
+  <path class="region-line" d="M639 280.8Q596 260.4 537 288"/>
+  <path class="region-line" d="M639 280.8Q647 278.8 656 267.8"/>
 </svg>

@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-accent{fill:var(--region-accent,#b03a3a)}.region-detail{fill:var(--region-detail,#efe3c8)}</style>
+  <style>.region-accent{fill:var(--region-accent,#e67570)}.region-detail{fill:var(--region-detail,#eee3ca)}</style>
   <!-- Bandana neckerchief: neck band with hanging triangle kerchief, dotted pattern, side knot -->
-  <path class="region-accent" d="M424 494 Q512 530 600 494 L600 522 Q512 556 424 522 Z"/>
-  <path class="region-accent" d="M458 518 L566 518 L520 616 Q512 624 504 616 Z"/>
-  <circle class="region-accent" cx="586" cy="514" r="14"/>
-  <circle class="region-detail" cx="494" cy="544" r="5"/>
-  <circle class="region-detail" cx="530" cy="544" r="5"/>
-  <circle class="region-detail" cx="512" cy="572" r="7"/>
+  <path class="region-accent" d="M432 496.8Q512 523.3 592 496.8Q600 494 600.6 502.5L601.1 510.6Q601.6 519.1 593.5 521.7Q512 546.2 430.5 521.7Q422.4 519.1 422.9 510.6L423.4 502.5Q424 494 432 496.8Z"/>
+  <path class="region-accent" d="M472.3 515.7L551.7 515.7Q566.7 515.7 559.6 528.9L520.8 600.9Q512 607.9 503.2 600.9L464.4 528.9Q457.3 515.7 472.3 515.7Z"/>
+  <ellipse class="region-accent" cx="586.6" cy="512.2" rx="14.1" ry="12.2"/>
+  <circle class="region-detail" cx="493" cy="538.3" r="4.8"/>
+  <circle class="region-detail" cx="531" cy="538.3" r="4.8"/>
+  <circle class="region-detail" cx="512" cy="562.6" r="6.9"/>
 </svg>

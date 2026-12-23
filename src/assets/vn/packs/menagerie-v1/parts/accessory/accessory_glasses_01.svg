@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-line{fill:none;stroke:var(--region-line,#33303b);stroke-width:12;stroke-linecap:round}</style>
-  <!-- Round glasses: circular wire frames over both eyes, nose bridge, temple arms, lens glints -->
-  <circle class="region-line" cx="440" cy="300" r="54"/>
-  <circle class="region-line" cx="584" cy="300" r="54"/>
-  <path class="region-line" d="M494 292 Q512 280 530 292"/>
-  <path class="region-line" d="M386 292 L348 276"/>
-  <path class="region-line" d="M638 292 L676 276"/>
-  <path d="M412 274 q10 -12 26 -16" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round" opacity="0.7"/>
-  <path d="M556 274 q10 -12 26 -16" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round" opacity="0.7"/>
+  <style>.region-line{fill:none;stroke:var(--region-line,#54404c);stroke-width:11;stroke-linecap:round;stroke-linejoin:round}</style>
+  <!-- Round glasses over both eyes, with lens glints -->
+  <circle class="region-line" cx="436" cy="320" r="62"/>
+  <path class="region-line" d="M374 306L342 290"/>
+  <circle class="region-line" cx="588" cy="320" r="62"/>
+  <path class="region-line" d="M650 306L682 290"/>
+  <path class="region-line" d="M452 312Q512 288 572 312"/>
+  <path d="M398 290Q408 274 426 268" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round" opacity="0.7"/>
+  <path d="M550 290Q560 274 578 268" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round" opacity="0.7"/>
 </svg>

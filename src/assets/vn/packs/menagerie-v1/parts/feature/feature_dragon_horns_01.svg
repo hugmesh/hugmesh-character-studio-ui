@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-detail{fill:var(--region-detail,#d9c9a3)}.region-line{fill:none;stroke:var(--region-line,#8a744f);stroke-width:14;stroke-linecap:round}</style>
+  <style>.region-detail{fill:var(--region-detail,#d8c9a6)}.region-line{fill:none;stroke:var(--region-line,#8a744f);stroke-width:14;stroke-linecap:round}</style>
   <!-- Swept dragon horns: thick keratin sweeps off the upper skull rim with ridge rings -->
-  <path class="region-detail" d="M356 236 Q300 170 282 96 Q274 66 268 52 Q316 84 352 128 Q388 172 414 196 Q394 224 356 236 Z"/>
-  <path class="region-detail" d="M668 236 Q724 170 742 96 Q750 66 756 52 Q708 84 672 128 Q636 172 610 196 Q630 224 668 236 Z"/>
-  <path class="region-line" d="M332 194 q28 -18 54 -36"/>
-  <path class="region-line" d="M308 152 q24 -16 42 -32"/>
-  <path class="region-line" d="M290 110 q18 -14 32 -26"/>
-  <path class="region-line" d="M692 194 q-28 -18 -54 -36"/>
-  <path class="region-line" d="M716 152 q-24 -16 -42 -32"/>
-  <path class="region-line" d="M734 110 q-18 -14 -32 -26"/>
+  <path class="region-detail" d="M346 223.8Q298.3 163.2 282 96Q276.6 75.7 272.1 62.8Q268 52 280.4 60.6Q320.7 89.8 352 128Q382.1 164.8 405.3 187.7Q414 196 405.2 206.7Q391.1 221.4 370.6 230.5Q356 236 346 223.8Z"/>
+  <path class="region-detail" d="M678 223.8Q725.7 163.2 742 96Q747.4 75.7 751.9 62.8Q756 52 743.6 60.6Q703.3 89.8 672 128Q641.9 164.8 618.7 187.7Q610 196 618.8 206.7Q632.9 221.4 653.4 230.5Q668 236 678 223.8Z"/>
+  <path class="region-line" d="M332 194Q360 176 386 158"/>
+  <path class="region-line" d="M308 152Q332 136 350 120"/>
+  <path class="region-line" d="M290 110Q308 96 322 84"/>
+  <path class="region-line" d="M692 194Q664 176 638 158"/>
+  <path class="region-line" d="M716 152Q692 136 674 120"/>
+  <path class="region-line" d="M734 110Q716 96 702 84"/>
 </svg>

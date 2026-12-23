@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-fur{fill:var(--region-fur,#6b7f92)}.region-accent{fill:var(--region-accent,#e8eef2)}.region-detail{fill:var(--region-detail,#2f3a45)}</style>
+  <style>.region-fur{fill:var(--region-fur,#8ea2b4)}.region-accent{fill:var(--region-accent,#e9eef2)}.region-detail{fill:var(--region-detail,#4d4f63)}</style>
   <!-- Dorsal fin: tall curved shark-style fin rising from behind the right shoulder, pale trailing edge, ray shading -->
-  <path class="region-fur" d="M648 600 Q700 566 726 600 Q706 632 660 628 Z"/>
-  <path class="region-fur" d="M664 578 Q672 448 790 316 Q828 422 778 506 Q744 556 704 588 Z"/>
-  <path class="region-accent" d="M752 506 Q800 430 790 348 Q818 430 772 508 Q758 528 744 536 Z"/>
-  <path class="region-detail" d="M700 566 L748 428 L758 436 Z"/>
-  <path class="region-detail" d="M688 574 L716 470 L726 476 Z"/>
-  <path class="region-detail" d="M712 556 L774 396 L782 406 Z"/>
+  <path class="region-fur" d="M658 594Q695.5 573.3 718 591.7Q726 600 718 610.3Q700.8 628.1 671 628.4Q660 628 655.9 618.5L652.1 609.5Q648 600 658 594Z"/>
+  <path class="region-fur" d="M665 566.1Q676.7 448.3 778.7 328.9Q790 316 795 331Q824.4 428 778 506Q748.3 549.7 713.9 579.7Q704 588 690.4 584.6L677.6 581.4Q664 578 665 566.1Z"/>
+  <path class="region-accent" d="M752 506Q795.8 436.6 791.3 362.2Q790 348 794.2 361.9Q814.1 436.6 772 508Q761.6 522.8 751.3 531Q744 536 746.7 525.8L752 506Z"/>
+  <path class="region-detail" d="M704.9 551.8L746.6 432.1Q748 428 751.4 430.7L754.6 433.3Q758 436 756.2 440L706.1 552.3Q700 566 704.9 551.8Z"/>
+  <path class="region-detail" d="M691.9 559.5L715 473.8Q716 470 719.4 472L722.6 474Q726 476 724.6 479.7L693.4 560Q688 574 691.9 559.5Z"/>
+  <path class="region-detail" d="M717.4 542L772.4 400.1Q774 396 776.7 399.4L779.3 402.6Q782 406 780.2 409.9L718.3 542.4Q712 556 717.4 542Z"/>
 </svg>

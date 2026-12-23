@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-accent{fill:var(--region-accent,#c9b8f0)}.region-detail{fill:none;stroke:var(--region-detail,#4b3f78);stroke-width:8;stroke-linecap:round;stroke-linejoin:round}</style>
+  <style>.region-accent{fill:var(--region-accent,#dacaff)}.region-detail{fill:none;stroke:var(--region-detail,#665c92);stroke-width:8;stroke-linecap:round;stroke-linejoin:round}</style>
   <!-- Crystal horns: angular faceted gem sweeps off the upper skull rim with a small secondary shard at each base -->
-  <path class="region-accent" d="M352 236 L306 168 L296 84 L344 56 L398 128 L416 196 Q392 226 352 236 Z"/>
-  <path class="region-accent" d="M672 236 L718 168 L728 84 L680 56 L626 128 L608 196 Q632 226 672 236 Z"/>
-  <path class="region-accent" d="M414 214 L446 152 L458 218 Z"/>
-  <path class="region-accent" d="M610 214 L578 152 L566 218 Z"/>
-  <path class="region-detail" d="M342 66 L352 160 L360 226"/>
-  <path class="region-detail" d="M306 170 L350 156"/>
-  <path class="region-detail" d="M394 132 L354 162"/>
-  <path class="region-detail" d="M682 66 L672 160 L664 226"/>
-  <path class="region-detail" d="M718 170 L674 156"/>
-  <path class="region-detail" d="M630 132 L670 162"/>
+  <path class="region-accent" d="M343.6 223.6L306 168L297.8 98.9Q296 84 309 76.4L331 63.6Q344 56 353 68L398 128L412.2 181.5Q416 196 406.4 206.6Q389.6 222.9 366.5 231.5Q352 236 343.6 223.6Z"/>
+  <path class="region-accent" d="M680.4 223.6L718 168L726.2 98.9Q728 84 715 76.4L693 63.6Q680 56 671 68L626 128L611.8 181.5Q608 196 617.6 206.6Q634.4 222.9 657.5 231.5Q672 236 680.4 223.6Z"/>
+  <path class="region-accent" d="M420.9 200.7L439.1 165.3Q446 152 448.7 166.8L455.3 203.2Q458 218 443.1 216.6L428.9 215.4Q414 214 420.9 200.7Z"/>
+  <path class="region-accent" d="M603.1 200.7L584.9 165.3Q578 152 575.3 166.8L568.7 203.2Q566 218 580.9 216.6L595.1 215.4Q610 214 603.1 200.7Z"/>
+  <path class="region-detail" d="M342 66L352 160L360 226"/>
+  <path class="region-detail" d="M306 170L350 156"/>
+  <path class="region-detail" d="M394 132L354 162"/>
+  <path class="region-detail" d="M682 66L672 160L664 226"/>
+  <path class="region-detail" d="M718 170L674 156"/>
+  <path class="region-detail" d="M630 132L670 162"/>
 </svg>

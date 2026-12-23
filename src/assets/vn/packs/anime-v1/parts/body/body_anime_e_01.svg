@@ -1,17 +1,23 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-skin{fill:var(--region-skin,#f2c9a8)}.region-accent{fill:var(--region-accent,#d9a76a)}.region-detail{fill:var(--region-detail,#8f6534)}</style>
-  <!-- Anime body E: rangy masc-leaning androgynous silhouette — button-up shirt (accent) with collar folds, buttons, chest pocket + rolled-sleeve cuffs (detail), bare skin forearms -->
-  <path class="region-skin" d="M476 456 h72 v70 q-36 22 -72 0 z"/>
-  <path class="region-skin" d="M390 648 L386 736 Q384 758 401 760 Q418 758 416 738 L412 648 Z"/>
-  <path class="region-skin" d="M634 648 L638 736 Q640 758 623 760 Q606 758 608 738 L612 648 Z"/>
-  <path class="region-accent" d="M438 528 Q512 558 586 528 Q636 542 650 586 L660 628 Q662 652 644 656 L602 648 L606 742 Q560 762 512 762 Q464 762 418 742 L422 648 L380 656 Q362 652 364 628 L374 586 Q388 542 438 528 Z"/>
-  <path class="region-detail" d="M446 530 Q478 546 506 552 L482 570 Q456 552 446 530 Z"/>
-  <path class="region-detail" d="M578 530 Q546 546 518 552 L542 570 Q568 552 578 530 Z"/>
-  <circle class="region-detail" cx="512" cy="592" r="6"/>
-  <circle class="region-detail" cx="512" cy="646" r="6"/>
-  <circle class="region-detail" cx="512" cy="700" r="6"/>
-  <path class="region-detail" d="M380 634 L422 624 L422 646 L380 656 Q364 652 364 640 Z"/>
-  <path class="region-detail" d="M644 634 L602 624 L602 646 L644 656 Q662 652 662 640 Z"/>
-  <path class="region-detail" d="M446 598 h54 v38 h-54 z"/>
-  <path class="region-detail" d="M446 598 h54 v10 h-54 z"/>
+  <style>.region-skin{fill:var(--region-skin,#fbdcc6)}.region-accent{fill:var(--region-accent,#f0cb98)}.region-detail{fill:var(--region-detail,#a98257)}.region-line{fill:none;stroke:var(--region-line,#5a4450);stroke-width:9;stroke-linecap:round;stroke-linejoin:round}</style>
+  <!-- Button-up shirt with rolled sleeves, and trousers -->
+  <path class="region-detail" d="M418 726L424 846Q426 866 466 866L500 866L508 736Z"/>
+  <path class="region-detail" d="M606 726L600 846Q598 866 558 866L524 866L516 736Z"/>
+  <path class="region-accent" d="M424 844Q396 852 392 878Q392 898 424 898L484 898Q504 898 504 876L502 844Z"/>
+  <path class="region-accent" d="M600 844Q628 852 632 878Q632 898 600 898L540 898Q520 898 520 876L522 844Z"/>
+  <path class="region-skin" d="M440 556Q404 560 388 612Q366 668 352 706Q348 736 372 740Q392 738 400 712Q414 664 436 632Z"/>
+  <path class="region-skin" d="M584 556Q620 560 636 612Q658 668 672 706Q676 736 652 740Q632 738 624 712Q610 664 588 632Z"/>
+  <path class="region-skin" d="M476 480L548 480L552 560Q512 584 472 560Z"/>
+  <path class="region-accent" d="M452 540Q512 566 572 540Q606 552 610 610Q612 690 624 738Q512 774 400 738Q412 690 414 610Q418 552 452 540Z"/>
+  <path class="region-accent" d="M446 546Q398 552 378 604L358 660Q384 684 422 678L440 610Z"/>
+  <path class="region-accent" d="M578 546Q626 552 646 604L666 660Q640 684 602 678L584 610Z"/>
+  <path class="region-detail" d="M362 646Q388 668 426 664L422 680Q384 684 356 662Z"/>
+  <path class="region-detail" d="M662 646Q636 668 598 664L602 680Q640 684 668 662Z"/>
+  <path class="region-detail" d="M454 538Q478 566 508 578L480 602Q454 578 442 548Z"/>
+  <path class="region-detail" d="M570 538Q546 566 516 578L544 602Q570 578 582 548Z"/>
+  <circle class="region-detail" cx="512" cy="616" r="7"/>
+  <circle class="region-detail" cx="512" cy="660" r="7"/>
+  <circle class="region-detail" cx="512" cy="704" r="7"/>
+  <path class="region-detail" d="M548 622L592 622L594 660Q572 674 550 660Z"/>
+  <path class="region-line" d="M430 672L426 718M594 672L598 718"/>
 </svg>

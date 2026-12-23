@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-fur{fill:var(--region-fur,#9a9aa6)}.region-accent{fill:var(--region-accent,#eadfd6)}.region-detail{fill:var(--region-detail,#d98fa0)}</style>
+  <style>.region-fur{fill:var(--region-fur,#b0b0bc)}.region-accent{fill:var(--region-accent,#efe4dc)}.region-detail{fill:var(--region-detail,#db97a6)}</style>
   <!-- Mouse head: enormous round ears with pink inner discs, petite pointed muzzle, button nose, cheek dots -->
-  <circle class="region-fur" cx="348" cy="178" r="98"/>
-  <circle class="region-fur" cx="676" cy="178" r="98"/>
-  <circle class="region-detail" cx="352" cy="182" r="60"/>
-  <circle class="region-detail" cx="672" cy="182" r="60"/>
+  <g class="ear-l"><circle class="region-fur" cx="348" cy="178" r="98"/><circle class="region-detail" cx="352" cy="182" r="60"/></g>
+  <g class="ear-r"><circle class="region-fur" cx="676" cy="178" r="98"/><circle class="region-detail" cx="672" cy="182" r="60"/></g>
   <circle class="region-fur" cx="512" cy="330" r="200"/>
-  <path class="region-accent" d="M448 388 q64 -26 128 0 q-14 62 -64 78 q-50 -16 -64 -78 z"/>
+  <path class="region-accent" d="M461.9 383Q512 367 562.1 383Q576 388 571.8 403.3Q557.9 444.8 524.3 461.1Q512 466 499.7 461.1Q466.1 444.8 452.2 403.3Q448 388 461.9 383Z"/>
   <circle class="region-detail" cx="512" cy="400" r="15"/>
   <circle class="region-accent" cx="418" cy="432" r="16"/>
   <circle class="region-accent" cx="606" cy="432" r="16"/>
+  <ellipse fill="#f2a0b3" opacity="0.55" cx="374" cy="404" rx="32" ry="18"/>
+  <ellipse fill="#f2a0b3" opacity="0.55" cx="650" cy="404" rx="32" ry="18"/>
 </svg>

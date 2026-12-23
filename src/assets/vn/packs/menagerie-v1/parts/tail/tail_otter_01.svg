@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-fur{fill:var(--region-fur,#6f5136)}.region-accent{fill:var(--region-accent,#d9c3a3)}.region-detail{fill:var(--region-detail,#3a2a22)}</style>
+  <style>.region-fur{fill:var(--region-fur,#a08268)}.region-accent{fill:var(--region-accent,#e8d3b5)}.region-detail{fill:var(--region-detail,#4f4049)}</style>
   <!-- Otter rudder tail: thick muscular base at the hip tapering smoothly to a point held low behind, dark ridge sliver along the top, cream underside strip, rounded butt blend at the attach -->
-  <path class="region-fur" d="M636 652 Q728 664 800 698 Q862 726 900 754 Q922 768 938 780 Q904 792 868 794 Q800 796 740 776 Q666 750 634 714 Q612 682 636 652 Z"/>
-  <path class="region-fur" d="M642 648 Q616 660 606 690 Q616 716 640 724 Q628 686 642 648 Z"/>
-  <path class="region-fur" d="M706 664 L696 638 L732 656 Z"/>
-  <path class="region-fur" d="M790 694 L784 666 L816 684 Z"/>
-  <path class="region-fur" d="M866 728 L864 700 L894 722 Z"/>
-  <path class="region-detail" d="M640 652 Q730 662 802 696 Q864 724 938 780 Q862 718 798 688 Q726 656 640 662 Z"/>
-  <path class="region-detail" d="M700 690 Q740 726 792 744 Q756 742 716 724 Q702 710 700 690 Z"/>
-  <path class="region-detail" d="M796 724 Q830 748 868 758 Q840 760 812 750 Q800 740 796 724 Z"/>
-  <path class="region-accent" d="M640 690 Q704 736 784 756 Q854 772 918 774 Q930 778 938 780 Q904 792 868 794 Q800 796 740 776 Q666 750 634 714 Q634 700 640 690 Z"/>
+  <path class="region-fur" d="M664.5 634.2Q747.3 645.3 813 672.3Q875 696.6 913 721Q927.5 729 939.5 736.3Q951 743.6 936.7 747.6Q909.5 754.4 881 755.8Q813 757.5 753 740.1Q679 717.5 646.2 686.2Q626.9 664 639.8 642.9Q648.4 632.2 664.5 634.2Z"/>
+  <path class="region-fur" d="M641.5 635.1Q629.7 642.2 622.2 653Q615.4 665.3 623 677Q629.5 684.7 639 689.6Q652.8 694.9 648.5 681.1Q644.3 661.8 649.8 642.5Q655 628.8 641.5 635.1Z"/>
+  <path class="region-fur" d="M715.6 635L712.4 627.8Q709 620.1 716.7 623.4L736.6 632.1Q745 635.7 736.2 638.1L727.1 640.5Q719 642.7 715.6 635Z"/>
+  <path class="region-fur" d="M801 660.5L799 652.7Q797 644.4 804.7 648.2L820.6 656Q829 660.1 820.2 663L811.1 666.1Q803 668.8 801 660.5Z"/>
+  <path class="region-fur" d="M878.3 690.1L877.7 682.3Q877 674 884 678.5L898.8 687.9Q907 693.1 897.5 694.9L887.2 696.8Q879 698.4 878.3 690.1Z"/>
+  <path class="region-detail" d="M656 632.6Q744.3 641.5 815 670.5Q871 692.5 936.8 734.4Q951 743.6 937.1 733.9Q869.1 687.2 811 663.6Q740.3 636.2 655.9 640.8Q652.8 640.9 652.8 638L652.8 635.2Q652.8 632.2 656 632.6Z"/>
+  <path class="region-detail" d="M722.5 672.4Q753.2 694.2 790.4 707.5Q805 712.3 791.2 711.1Q761.4 707.6 729 694.9Q719.8 686.8 715.7 676.5Q713 665.3 722.5 672.4Z"/>
+  <path class="region-detail" d="M817.7 700Q841.2 713.2 866.7 720.7Q881 724.5 866.4 724.7Q845.7 723.9 825 717.5Q817.1 711.8 812.6 703.7Q809 694.9 817.7 700Z"/>
+  <path class="region-accent" d="M659.2 669.2Q721 706.2 797 722.7Q867 736.6 931 738.4Q938.9 740.7 945.1 742.2Q951 743.6 944.3 745.6Q913.5 754.2 881 755.8Q813 757.5 753 740.1Q683.7 718.9 650.6 690.2Q646.2 686.2 647 678.3Q647.7 674.8 649.1 671.6Q652.8 665.3 659.2 669.2Z"/>
 </svg>

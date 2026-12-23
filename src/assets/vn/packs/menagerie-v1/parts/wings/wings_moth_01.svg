@@ -1,18 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-fur{fill:var(--region-fur,#d9c49a)}.region-accent{fill:var(--region-accent,#f2e9d5)}.region-detail{fill:var(--region-detail,#5f4a63)}</style>
+  <style>.region-fur{fill:var(--region-fur,#dcc9a2)}.region-accent{fill:var(--region-accent,#f3ebd9)}.region-detail{fill:var(--region-detail,#78647c)}</style>
   <!-- Moth wings: rounded forewings and hindwings spreading from the shoulders, pale trailing-edge bands and bold eyespots with dark centers -->
-  <path class="region-fur" d="M436 476 Q300 340 178 272 Q96 246 76 316 Q66 420 150 512 Q250 600 372 610 Q430 600 442 544 Z"/>
-  <path class="region-fur" d="M440 560 Q330 600 268 686 Q238 760 300 786 Q380 796 436 730 Q470 670 458 600 Z"/>
-  <path class="region-accent" d="M96 330 Q88 420 160 500 Q250 580 360 594 Q300 560 220 500 Q130 430 96 330 Z"/>
+  <path class="region-fur" d="M423.7 463.8Q294.5 336.9 178 272Q96 246 76 316Q66 420 149.2 510.4Q237 587 359 595.7Q421.8 587 438 538.3L436.5 491Q436 476 423.7 463.8Z"/>
+  <path class="region-fur" d="M419.8 556.6Q313.2 591.6 255 661.8Q225 726.2 287 748.8Q367 757.5 428.4 700.1Q465.8 647.9 452.6 587L440.3 564Q433.9 552.2 419.8 556.6Z"/>
+  <path class="region-accent" d="M95.2 343.6Q93.5 426.1 160 500Q231.6 564.7 331.8 579.8Q347 581.8 335.4 575.7Q282.2 547 220 500Q136.1 434.8 100.9 343.5Q96 330 95.2 343.6Z"/>
   <ellipse class="region-accent" cx="210" cy="380" rx="62" ry="50"/>
   <ellipse class="region-detail" cx="210" cy="380" rx="30" ry="24"/>
-  <circle class="region-accent" cx="320" cy="700" r="34"/>
-  <circle class="region-detail" cx="320" cy="700" r="16"/>
-  <path class="region-fur" d="M588 476 Q724 340 846 272 Q928 246 948 316 Q958 420 874 512 Q774 600 652 610 Q594 600 582 544 Z"/>
-  <path class="region-fur" d="M584 560 Q694 600 756 686 Q786 760 724 786 Q644 796 588 730 Q554 670 566 600 Z"/>
-  <path class="region-accent" d="M928 330 Q936 420 864 500 Q774 580 664 594 Q724 560 804 500 Q894 430 928 330 Z"/>
+  <ellipse class="region-accent" cx="307" cy="674" rx="34" ry="29.6"/>
+  <ellipse class="region-detail" cx="307" cy="674" rx="16" ry="13.9"/>
+  <path class="region-fur" d="M600.3 463.8Q729.5 336.9 846 272Q928 246 948 316Q958 420 874.8 510.4Q787 587 665 595.7Q602.2 587 586 538.3L587.5 491Q588 476 600.3 463.8Z"/>
+  <path class="region-fur" d="M604.2 556.6Q710.8 591.6 769 661.8Q799 726.2 737 748.8Q657 757.5 595.6 700.1Q558.2 647.9 571.4 587L583.7 564Q590.1 552.2 604.2 556.6Z"/>
+  <path class="region-accent" d="M928.8 343.6Q930.5 426.1 864 500Q792.4 564.7 692.2 579.8Q677 581.8 688.6 575.7Q741.8 547 804 500Q887.9 434.8 923.1 343.5Q928 330 928.8 343.6Z"/>
   <ellipse class="region-accent" cx="814" cy="380" rx="62" ry="50"/>
   <ellipse class="region-detail" cx="814" cy="380" rx="30" ry="24"/>
-  <circle class="region-accent" cx="704" cy="700" r="34"/>
-  <circle class="region-detail" cx="704" cy="700" r="16"/>
+  <ellipse class="region-accent" cx="717" cy="674" rx="34" ry="29.6"/>
+  <ellipse class="region-detail" cx="717" cy="674" rx="16" ry="13.9"/>
 </svg>

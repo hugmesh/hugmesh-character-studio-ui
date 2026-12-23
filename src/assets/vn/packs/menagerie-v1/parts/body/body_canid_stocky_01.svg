@@ -1,20 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-fur{fill:var(--region-fur,#7d7266)}.region-accent{fill:var(--region-accent,#ddd3c2)}.region-detail{fill:var(--region-detail,#403528)}</style>
+  <style>.region-fur{fill:var(--region-fur,#a3988c)}.region-accent{fill:var(--region-accent,#e7ddce)}.region-detail{fill:var(--region-detail,#564b51)}</style>
   <!-- Stocky canid body: broad barrel chest, thick arms, digitigrade hind legs with hock bend, large chest ruff and belly accent, toe-bean details -->
-  <path class="region-fur" d="M462 494 Q512 482 562 494 L572 562 Q512 582 452 562 Z"/>
-  <path class="region-fur" d="M394 548 Q356 576 348 648 L342 712 Q344 742 376 746 Q408 742 410 712 L414 630 Q416 576 394 548 Z"/>
-  <path class="region-fur" d="M630 548 Q668 576 676 648 L682 712 Q680 742 648 746 Q616 742 614 712 L610 630 Q608 576 630 548 Z"/>
-  <path class="region-fur" d="M408 536 Q352 560 346 640 Q344 706 384 750 Q436 786 512 790 Q588 786 640 750 Q680 706 678 640 Q672 560 616 536 Q512 504 408 536 Z"/>
-  <path class="region-fur" d="M416 744 Q396 800 418 850 Q434 878 426 904 Q422 918 436 926 L504 926 Q510 900 496 878 Q478 850 484 810 Q488 768 476 744 Z"/>
-  <path class="region-fur" d="M608 744 Q628 800 606 850 Q590 878 598 904 Q602 918 588 926 L520 926 Q514 900 528 878 Q546 850 540 810 Q536 768 548 744 Z"/>
-  <path class="region-fur" d="M408 902 Q396 932 422 940 L504 940 Q520 930 512 908 Q486 892 448 892 Q422 892 408 902 Z"/>
-  <path class="region-fur" d="M616 902 Q628 932 602 940 L520 940 Q504 930 512 908 Q538 892 576 892 Q602 892 616 902 Z"/>
-  <path class="region-accent" d="M436 536 Q512 514 588 536 Q612 592 582 646 L556 618 L560 682 L512 644 L464 682 L468 618 L442 646 Q412 592 436 536 Z"/>
-  <ellipse class="region-accent" cx="512" cy="706" rx="110" ry="70"/>
-  <ellipse class="region-detail" cx="430" cy="932" rx="11" ry="8"/>
-  <ellipse class="region-detail" cx="462" cy="936" rx="11" ry="8"/>
-  <ellipse class="region-detail" cx="492" cy="932" rx="11" ry="8"/>
-  <ellipse class="region-detail" cx="594" cy="932" rx="11" ry="8"/>
-  <ellipse class="region-detail" cx="562" cy="936" rx="11" ry="8"/>
-  <ellipse class="region-detail" cx="532" cy="932" rx="11" ry="8"/>
+  <path class="region-fur" d="M476.6 491Q512 485 547.4 491Q562 494 565.7 508.5L573.5 539.4Q577.2 553.9 562.7 557.4Q512 567.9 461.3 557.4Q446.8 553.9 450.5 539.4L458.3 508.5Q462 494 476.6 491Z"/>
+  <path class="region-fur" d="M375.5 548.9Q342 574.4 335 628.8L329 684.4Q331 710.5 363 714Q397.6 710.5 399.8 684.4L404.2 613.1Q406 575.1 393.2 551.9Q386.4 541.8 375.5 548.9Z"/>
+  <path class="region-fur" d="M648.5 548.9Q682 574.4 689 628.8L695 684.4Q693 710.5 661 714Q626.4 710.5 624.2 684.4L619.8 613.1Q618 575.1 630.8 551.9Q637.6 541.8 648.5 548.9Z"/>
+  <path class="region-fur" d="M403.6 531.3Q341 552.2 333 621.8Q331 679.2 371.2 717.5Q428.4 748.8 512 752.3Q595.6 748.8 652.8 717.5Q693 679.2 691 621.8Q683 552.2 620.4 531.3Q512 503.5 403.6 531.3Z"/>
+  <path class="region-fur" d="M401 726.3Q387.9 767.3 408.6 804.5Q426.2 828.9 417.4 851.5Q413 863.7 428.4 870.6L488.2 870.6Q503.2 870.6 505.2 856.9Q505 842 494.4 828.9Q474.6 804.5 481.2 769.7Q484.5 742.1 477.8 723.4Q472.4 712.3 457.4 712.3L421.4 712.3Q406.4 712.3 401 726.3Z"/>
+  <path class="region-fur" d="M623 726.3Q636.1 767.3 615.4 804.5Q597.8 828.9 606.6 851.5Q611 863.7 595.6 870.6L535.8 870.6Q520.8 870.6 518.8 856.9Q519 842 529.6 828.9Q549.4 804.5 542.8 769.7Q539.5 742.1 546.2 723.4Q551.6 712.3 566.6 712.3L602.6 712.3Q617.6 712.3 623 726.3Z"/>
+  <path class="region-fur" d="M393.6 861.8Q391.7 877.6 413 882.8L503.2 882.8Q514.8 877.1 514.9 866.8Q512 855 500.8 850.2Q475.5 841 441.6 841Q422.3 841 409 845Q397.6 849.7 393.6 861.8Z"/>
+  <path class="region-fur" d="M630.4 861.8Q632.3 877.6 611 882.8L520.8 882.8Q509.2 877.1 509.1 866.8Q512 855 523.2 850.2Q548.5 841 582.4 841Q601.7 841 615 845Q626.4 849.7 630.4 861.8Z"/>
+  <path class="region-accent" d="M447.3 528.1Q512 515.4 576.7 528.1Q591.2 531.3 598.2 544Q615.2 580.8 595.5 616.6Q589 627 579.3 618.7L570.1 610.9Q560.4 602.7 561.4 615.4L563.6 643.4Q564.8 658.3 552.1 650.4L524.7 633.2Q512 625.3 499.3 633.2L471.9 650.4Q459.2 658.3 460.4 643.4L462.6 615.4Q463.6 602.7 453.9 610.9L444.7 618.7Q435 627 428.5 616.6Q408.8 580.8 425.8 544Q432.8 531.3 447.3 528.1Z"/>
+  <ellipse class="region-accent" cx="512" cy="679.2" rx="121" ry="60.9"/>
+  <circle class="region-detail" cx="421.8" cy="875.8" r="9.5"/>
+  <circle class="region-detail" cx="457" cy="879.3" r="9.5"/>
+  <circle class="region-detail" cx="490" cy="875.8" r="9.5"/>
+  <circle class="region-detail" cx="602.2" cy="875.8" r="9.5"/>
+  <circle class="region-detail" cx="567" cy="879.3" r="9.5"/>
+  <circle class="region-detail" cx="534" cy="875.8" r="9.5"/>
 </svg>

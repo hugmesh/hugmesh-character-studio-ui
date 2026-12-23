@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-fur{fill:var(--region-fur,#a97d4e)}.region-accent{fill:var(--region-accent,#f4ecd8)}</style>
+  <style>.region-fur{fill:var(--region-fur,#c69c71)}.region-accent{fill:var(--region-accent,#f4edda)}</style>
   <!-- Deer flag tail: short teardrop tail flicked up from the hip with a pale accent underside. -->
-  <path class="region-fur" d="M628 720 Q700 700 724 636 Q736 690 700 740 Q660 756 628 720 Z"/>
-  <path class="region-accent" d="M648 726 Q696 712 716 668 Q720 700 692 728 Q664 738 648 726 Z"/>
+  <path class="region-fur" d="M655.2 687.1Q708.2 670.2 731.1 630.1Q737 618.3 739.4 631.7Q743.9 671.5 713 708.8Q679.8 720.4 651.2 700.8Q639.6 691.4 655.2 687.1Z"/>
+  <path class="region-accent" d="M675.8 692Q705.2 680.9 721.8 657.9Q729 646.2 729.1 658.8Q726.6 679.6 705 698.4Q685.7 704.4 672.1 701.3Q661 696.6 675.8 692Z"/>
 </svg>

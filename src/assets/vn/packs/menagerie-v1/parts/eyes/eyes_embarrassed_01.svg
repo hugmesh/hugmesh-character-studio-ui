@@ -1,18 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-iris{fill:var(--region-iris,#3a78c2)}.region-detail{fill:var(--region-detail,#33303b)}.region-line{fill:none;stroke:var(--region-line,#4a3526);stroke-width:14;stroke-linecap:round;stroke-linejoin:round}</style>
-  <!-- Embarrassed eyes: both look aside over a blush, wobbly lower lid -->
-  <ellipse fill="#f08c9c" cx="396" cy="386" rx="28" ry="13" opacity="0.55"/>
-  <ellipse fill="#f08c9c" cx="628" cy="386" rx="28" ry="13" opacity="0.55"/>
-  <ellipse class="region-iris" cx="440" cy="310" rx="40" ry="32"/>
-  <ellipse class="region-iris" cx="584" cy="310" rx="40" ry="32"/>
-  <ellipse class="region-detail" cx="455" cy="312" rx="15" ry="15"/>
-  <ellipse class="region-detail" cx="599" cy="312" rx="15" ry="15"/>
-  <ellipse fill="#ffffff" cx="444" cy="300" rx="8" ry="8"/>
-  <ellipse fill="#ffffff" cx="588" cy="300" rx="8" ry="8"/>
-  <ellipse fill="#ffffff" cx="464" cy="322" rx="4" ry="4"/>
-  <ellipse fill="#ffffff" cx="608" cy="322" rx="4" ry="4"/>
-  <path class="region-line" d="M 482 290 Q 440 272 398 294"/>
-  <path class="region-line" d="M 542 290 Q 584 272 626 294"/>
-  <path class="region-line" d="M 412 350 Q 426 340 440 349 Q 454 358 468 348"/>
-  <path class="region-line" d="M 612 350 Q 598 340 584 349 Q 570 358 556 348"/>
+  <style>.region-iris{fill:var(--region-iris,#3f7fd0)}.region-pupil{fill:var(--region-pupil,#2c2440)}.region-line{fill:none;stroke:var(--region-line,#54404c);stroke-width:14;stroke-linecap:round;stroke-linejoin:round}</style>
+  <!-- Embarrassed eyes, set above the muzzle -->
+  <path class="region-iris" d="M455.5 262.8A42.3 55.2 6 1 1 444.5 373.2A42.3 55.2 6 1 1 455.5 262.8Z"/>
+  <ellipse class="region-pupil" cx="458" cy="322" rx="17.8" ry="21.3"/>
+  <circle fill="#ffffff" cx="437.3" cy="293.7" r="13.1"/>
+  <circle fill="#ffffff" cx="465.2" cy="343.4" r="5.5"/>
+  <path fill="#fff3a0" d="M437.3 337.1Q437.3 345.6 445.8 345.6Q437.3 345.6 437.3 354.1Q437.3 345.6 428.8 345.6Q437.3 345.6 437.3 337.1Z"/>
+  <path class="region-line" d="M398 376.8Q417 368.4 436 376.8Q455 385.2 474 376.8"/>
+  <path class="region-iris" d="M596.5 262.8A42.3 55.2 -6 1 1 607.5 373.2A42.3 55.2 -6 1 1 596.5 262.8Z"/>
+  <ellipse class="region-pupil" cx="606" cy="322" rx="17.8" ry="21.3"/>
+  <circle fill="#ffffff" cx="589.3" cy="293.7" r="13.1"/>
+  <circle fill="#ffffff" cx="617.2" cy="343.4" r="5.5"/>
+  <path fill="#fff3a0" d="M589.3 337.1Q589.3 345.6 597.8 345.6Q589.3 345.6 589.3 354.1Q589.3 345.6 580.8 345.6Q589.3 345.6 589.3 337.1Z"/>
+  <path class="region-line" d="M550 376.8Q569 368.4 588 376.8Q607 385.2 626 376.8"/>
 </svg>

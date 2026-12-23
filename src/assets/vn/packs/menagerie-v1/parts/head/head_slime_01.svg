@@ -1,14 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-fur{fill:var(--region-fur,#78d178)}.region-accent{fill:var(--region-accent,#b9f0b3)}.region-detail{fill:var(--region-detail,#f0fdee)}</style>
+  <style>.region-fur{fill:var(--region-fur,#89da88)}.region-accent{fill:var(--region-accent,#c2f5bd)}.region-detail{fill:var(--region-detail,#f1fdef)}</style>
   <!-- Slime head: glossy translucent-look blob with drippy bottom edge, inner-glow accent blob, gloss swooshes, one bubble suspended in the goo, two detached falling drops -->
-  <path class="region-fur" d="M312 340 Q310 190 440 140 Q512 116 584 140 Q714 190 712 340 Q710 420 664 470 L664 514 Q664 542 642 542 Q620 542 620 512 L620 488 Q592 504 558 510 L558 556 Q558 584 535 584 Q512 584 512 554 L512 514 Q470 512 436 498 L436 534 Q436 560 415 560 Q394 560 394 530 L394 478 Q330 440 312 340 Z"/>
-  <ellipse class="region-fur" cx="558" cy="622" rx="11" ry="16"/>
-  <ellipse class="region-fur" cx="415" cy="596" rx="8" ry="12"/>
-  <path class="region-accent" d="M402 412 Q402 348 512 344 Q622 348 622 412 Q622 470 512 478 Q402 470 402 412 Z"/>
-  <path class="region-accent" d="M382 208 Q420 156 488 146 Q432 178 404 226 Q384 246 382 208 Z"/>
+  <path class="region-fur" d="M312 340Q310 190 440 140Q512 116 584 140Q714 190 712 340Q710.2 411.9 672.9 459.6Q664 470 664 485L664 514Q664 542 642 542Q620 542 620 512L620 496.2Q620 488 613.1 491.8Q594.3 501.4 573 506.8Q558 510 558 525L558 556Q558 584 535 584Q512 584 512 554L512 527.6Q512 514 497.7 513Q470.4 510.2 446.8 502.1Q436 498 436 510.2L436 534Q436 560 415 560Q394 560 394 530L394 493Q394 478 383.4 471.1Q328.5 431.5 312 340Z"/>
+  <circle class="region-fur" cx="558" cy="622" r="13.5"/>
+  <circle class="region-fur" cx="415" cy="596" r="10"/>
+  <path class="region-accent" d="M402 412Q402 348 512 344Q622 348 622 412Q622 470 512 478Q402 470 402 412Z"/>
+  <path class="region-accent" d="M390.9 196.8Q423 160.2 473.1 148.8Q488 146 474.4 154.2Q428.5 184 404 226Q388.5 241.5 383.8 222.2Q382 208 390.9 196.8Z"/>
   <circle class="region-accent" cx="520" cy="150" r="10"/>
   <circle class="region-accent" cx="560" cy="164" r="6"/>
   <circle class="region-accent" cx="392" cy="292" r="7"/>
-  <ellipse class="region-fur" cx="648" cy="566" rx="6" ry="9"/>
+  <circle class="region-fur" cx="648" cy="566" r="7.5"/>
   <circle class="region-detail" cx="612" cy="224" r="15"/>
+  <ellipse fill="#f2a0b3" opacity="0.55" cx="374" cy="404" rx="32" ry="18"/>
+  <ellipse fill="#f2a0b3" opacity="0.55" cx="650" cy="404" rx="32" ry="18"/>
 </svg>

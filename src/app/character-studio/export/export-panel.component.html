@@ -14,6 +14,8 @@
     (click)="useEverywhere()"
   >Use everywhere</button>
   <button type="button" data-testid="cs-export-download" [disabled]="busy()" (click)="download()">Download PNG</button>
+  <button type="button" data-testid="cs-export-moving-svg" [disabled]="busy()" (click)="downloadMoving('svg')">Download moving SVG</button>
+  <button type="button" data-testid="cs-export-moving-png" [disabled]="busy()" (click)="downloadMoving('png')">Download moving PNG</button>
   <!-- A full-page navigation to the Owncast remote's avatar cam, deliberately NOT a
        routerLink: under the host shell the injected Router is the shell's, and an
        absolute routerLink from inside this remote misses; a root-relative href is

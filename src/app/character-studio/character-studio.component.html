@@ -87,6 +87,7 @@
               <hug-expression-maker [pack]="p" />
               <hug-lip-sync-panel />
             </div>
+            <hug-moves-panel [hidden]="tab() !== 'moves'" />
             <hug-sticker-maker [hidden]="tab() !== 'stickers'" [pack]="p" />
             <div [hidden]="tab() !== 'more'">
               <hug-ai-assist [pack]="p" />

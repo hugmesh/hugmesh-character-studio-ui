@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-line{fill:none;stroke:var(--region-line,#3b3441);stroke-width:14;stroke-linecap:round;stroke-linejoin:round}</style>
-  <!-- Embarrassed anime mouth: a flustered wavy line -->
-  <path class="region-line" d="M466 440 Q478 428 490 440 Q501 452 512 440 Q523 428 534 440 Q546 452 558 440"/>
+  <style>.region-line{fill:none;stroke:var(--region-line,#5a4450);stroke-width:12;stroke-linecap:round;stroke-linejoin:round}</style>
+  <!-- Flustered wiggle -->
+  <path class="region-line" d="M470 458Q481 446 492 458Q502 470 512 458Q522 446 532 458Q543 470 554 458"/>
 </svg>

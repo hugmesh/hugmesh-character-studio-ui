@@ -1,7 +1,8 @@
 import { Injectable } from '@angular/core';
-import { PartDef, PartManifest, SlotDef, TintRegion } from '../models/vn-manifest';
+import { PartDef, PartManifest, SlotDef, TintRegion, stackOrder } from '../models/vn-manifest';
 import { SlotBlend, SlotTransform, VnCharacter, clampSlotTransform, isIdentityTransform } from '../models/vn-character';
 import { VISEME_OPEN_SCALE, Viseme } from '../lipsync/viseme';
+import { Clock, Layer, Life, cleanLife, stage } from '../rig/life';
 import { Box, boxCenter } from '../rig/rig-fit';
 import { resolveAssetsBase } from './assets-base';
 import { ArtBounds, PartGeometryService } from './part-geometry.service';
@@ -18,6 +19,10 @@ export interface ComposeOptions {
   view?: Box | null;
   /** Slots to leave out, e.g. the backdrop of a sticker. */
   omit?: readonly string[];
+  /** Make it move: breathing, blinking, a swishing tail. Absent = a still picture. */
+  clock?: Clock | null;
+  /** How it carries itself, in place of the character's own {@link VnCharacter.life}. */
+  life?: Life;
 }
 
 /** One slot's art as chosen: what to draw, and a key that identifies it. */
@@ -85,12 +90,12 @@ function coloursOf(regions: TintRegion[] | undefined, palette: Record<string, st
   return colours;
 }
 
-function svgDocument(view: Box, vars: Map<string, string>, body: string): string {
+function svgDocument(view: Box, vars: Map<string, string>, body: string, css = ''): string {
   const varDecls = [...vars].map(([cls, hex]) => `--${cls}:${hex}`).join(';');
   const ruleDecls = [...vars.keys()].map(cls => `.${cls}{fill:var(--${cls})}`).join('');
   return (
     `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${f(view.x)} ${f(view.y)} ${f(view.w)} ${f(view.h)}">` +
-    `<style>:root{${varDecls}}${ruleDecls}</style>${body}</svg>`
+    `<style>:root{${varDecls}}${ruleDecls}${css}</style>${body}</svg>`
   );
 }
 
@@ -168,17 +173,28 @@ export class SvgRigService {
     expressionSlots: Record<string, string> = {},
     opts: ComposeOptions = {},
   ): Promise<string> {
-    const slots = pack.slots.filter(s => !opts.omit?.includes(s.slot)).sort((a, b) => a.zOrder - b.zOrder);
-    const layers: string[] = [];
+    const slots = stackOrder(pack, s => expressionSlots[s] ?? def.slots[s]).filter(s => !opts.omit?.includes(s.slot));
+    const layers: Layer[] = [];
     const vars = new Map<string, string>();
+    const life = opts.life ?? cleanLife(def.life);
+    let drawn = 0;
 
     for (const slot of slots) {
       // Every layer of this slot passes through the rig/viseme wrapper.
       let synthesizeViseme = false;
       const bounds = await this.boundsFor(slot, def, pack, expressionSlots);
+      const box = opts.clock || (life.holding && slot.slot === 'body')
+        ? await this.placeOf(slot.slot, def, pack, expressionSlots) : null;
       const push = (markup: string, regions: TintRegion[] | undefined) => {
-        const layer = isolateLayer(markup, layers.length, coloursOf(regions, def.palette), vars);
-        layers.push(this.wrapSlot(slot, layer, def, pack, opts, synthesizeViseme, bounds));
+        const layer = isolateLayer(markup, drawn++, coloursOf(regions, def.palette), vars);
+        const art = this.wrapSlot(slot, layer, def, pack, opts, synthesizeViseme, bounds);
+        const under = layers.at(-1);
+        // Both halves of a blend are one layer: they share an outline and move together.
+        if (under?.slot === slot.slot) {
+          under.markup += art;
+        } else {
+          layers.push({ slot: slot.slot, markup: art, box });
+        }
       };
       const userPart = def.userParts?.[slot.slot];
       if (userPart) {
@@ -229,7 +245,23 @@ export class SvgRigService {
     }
 
     const view = opts.view ?? { x: 0, y: 0, w: pack.canvas.width, h: pack.canvas.height };
-    return svgDocument(view, vars, layers.join(''));
+    const body = def.userParts?.['body']?.tintRegions
+      ?? pack.slots.find(s => s.slot === 'body')?.parts.find(p => p.id === def.slots['body'])?.tintRegions;
+    const [paws] = coloursOf(body?.filter(t => t.region === 'fur' || t.region === 'skin'), def.palette).values();
+    const figure = stage(layers, {
+      canvas: { width: num(pack.canvas.width), height: num(pack.canvas.height) },
+      life, view, clock: opts.clock, paws: paws ?? '#d0b4f5',
+    });
+    return svgDocument(view, vars, figure.markup, figure.css);
+  }
+
+  /** Roughly where a slot's art is once moved: what its movements turn about. */
+  private async placeOf(
+    slotId: string, def: VnCharacter, pack: PartManifest, expressionSlots: Record<string, string>,
+  ): Promise<Box | null> {
+    const box = (await this.boundsOf(slotId, def, pack, expressionSlots))?.box;
+    const t = clampSlotTransform(def.slotTransforms?.[slotId]);
+    return box ? { ...box, x: box.x + t.dx, y: box.y + t.dy } : null;
   }
 
   /** One part on its own, cropped to its art and in the character's colours. */

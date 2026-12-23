@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-fur{fill:var(--region-fur,#b56a3c)}.region-accent{fill:var(--region-accent,#ecd9bd)}</style>
+  <style>.region-fur{fill:var(--region-fur,#d58d64)}.region-accent{fill:var(--region-accent,#f2e1c7)}</style>
   <!-- Squirrel tail: huge S-swoosh plume rising up the back and curling over toward the head, cream inner stripe -->
-  <ellipse class="region-fur" cx="668" cy="664" rx="66" ry="92" transform="rotate(24 668 664)"/>
-  <ellipse class="region-fur" cx="762" cy="500" rx="92" ry="178" transform="rotate(-10 762 500)"/>
-  <ellipse class="region-fur" cx="738" cy="292" rx="104" ry="128" transform="rotate(-32 738 292)"/>
+  <path class="region-fur" d="M718.4 569.6C751.7 582.5 762 625.7 741.3 666C720.6 706.4 676.9 728.7 642.4 715.8C605.8 702.9 594.5 659.7 617.3 619.3C640 578.9 683.9 556.7 718.4 569.6Z"/>
+  <path class="region-fur" d="M731.1 324.7C781.1 315.9 835.5 387.2 852.6 484C882.7 570.3 855.9 644.8 805.9 652.5C755.9 660.2 701.5 598.1 672.7 513.9C654.3 419.2 681.1 333.5 731.1 324.7Z"/>
+  <path class="region-fur" d="M670.2 183.4C718.9 153 788.7 176.9 826.2 236.9C863.7 296.8 854.5 370.1 805.8 400.6C757.1 431 687.3 407.1 649.8 347.1C612.3 287.2 621.5 213.9 670.2 183.4Z"/>
   <circle class="region-fur" cx="672" cy="200" r="88"/>
-  <ellipse class="region-accent" cx="764" cy="505" rx="52" ry="132" transform="rotate(-10 764 505)"/>
-  <ellipse class="region-accent" cx="736" cy="296" rx="60" ry="84" transform="rotate(-32 736 296)"/>
+  <path class="region-accent" d="M741.1 375C769.4 370 802.6 424.2 815.2 496C840.1 559 828.2 613.1 799.9 617.4C771.6 621.8 738.4 574.7 713.8 512.2C700.1 442.2 712.8 380 741.1 375Z"/>
+  <path class="region-accent" d="M691.5 224.8C719.6 207.2 762.3 224.9 786.9 264.2C811.5 303.5 808.6 349.7 780.5 367.2C752.4 384.8 709.7 367.1 685.1 327.8C660.5 288.5 663.4 242.3 691.5 224.8Z"/>
   <circle class="region-accent" cx="668" cy="206" r="50"/>
 </svg>

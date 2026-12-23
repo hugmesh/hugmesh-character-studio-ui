@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-fur{fill:var(--region-fur,#8b8e99)}.region-accent{fill:var(--region-accent,#e8e6df)}</style>
+  <style>.region-fur{fill:var(--region-fur,#a6a9b4)}.region-accent{fill:var(--region-accent,#ebe9e3)}</style>
   <!-- Ookami ears: broad wolf ears with rounded tips and tufty pale inner fur -->
-  <path class="region-fur" d="M352 244 Q334 132 396 60 Q412 46 428 62 Q484 116 500 206 Q436 252 352 244 Z"/>
-  <path class="region-accent" d="M392 216 Q380 140 406 94 Q450 138 470 200 L446 188 L438 212 L414 198 L404 220 Z"/>
-  <path class="region-fur" d="M672 244 Q690 132 628 60 Q612 46 596 62 Q540 116 524 206 Q588 252 672 244 Z"/>
-  <path class="region-accent" d="M632 216 Q644 140 618 94 Q574 138 554 200 L578 188 L586 212 L610 198 L620 220 Z"/>
+  <path class="region-fur" d="M349.8 228.1Q338.5 126.8 396 60Q412 46 428 62Q479 111.2 496.8 190.3Q500 206 488.1 214Q434.3 247.5 367.3 245Q352 244 349.8 228.1Z"/>
+  <path class="region-accent" d="M391.2 211Q382.1 147.1 400.5 105Q406 94 416 104.6Q449.4 142 467 191.2Q470 200 461.8 195.9L453.7 191.8Q446 188 443.3 196.2L440.7 203.8Q438 212 430.6 207.7L421.1 202.1Q414 198 410.6 205.5L405.8 216.1Q404 220 399.9 218.6L396.1 217.4Q392 216 391.2 211Z"/>
+  <path class="region-fur" d="M674.2 228.1Q685.5 126.8 628 60Q612 46 596 62Q545 111.2 527.2 190.3Q524 206 535.9 214Q589.7 247.5 656.7 245Q672 244 674.2 228.1Z"/>
+  <path class="region-accent" d="M632.8 211Q641.9 147.1 623.5 105Q618 94 608 104.6Q574.6 142 557 191.2Q554 200 562.2 195.9L570.3 191.8Q578 188 580.7 196.2L583.3 203.8Q586 212 593.4 207.7L602.9 202.1Q610 198 613.4 205.5L618.2 216.1Q620 220 624.1 218.6L627.9 217.4Q632 216 632.8 211Z"/>
 </svg>

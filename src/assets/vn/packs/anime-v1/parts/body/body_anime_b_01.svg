@@ -1,14 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-skin{fill:var(--region-skin,#f2c9a8)}.region-accent{fill:var(--region-accent,#6c8ec9)}.region-detail{fill:var(--region-detail,#41537a)}</style>
-  <!-- Anime body B: broader masc silhouette, crew-neck tee (accent) with ribbed collar (detail), bare forearms -->
-  <path class="region-skin" d="M474 456 h76 v72 q-38 24 -76 0 z"/>
-  <path class="region-skin" d="M382 656 L378 738 Q376 760 395 762 Q414 760 412 740 L408 656 Z"/>
-  <path class="region-skin" d="M642 656 L646 738 Q648 760 629 762 Q610 760 612 740 L616 656 Z"/>
-  <path class="region-accent" d="M440 526 Q512 558 584 526 Q640 540 656 586 L668 634 Q670 658 650 662 L604 652 L608 744 Q560 764 512 764 Q464 764 416 744 L420 652 L374 662 Q354 658 356 634 L368 586 Q384 540 440 526 Z"/>
-  <path class="region-detail" d="M448 522 Q512 556 576 522 L582 538 Q512 576 442 538 Z"/>
-  <path class="region-detail" d="M418 738 Q512 762 606 738 L606 750 Q512 776 418 750 Z"/>
-  <path class="region-detail" d="M374 640 L420 630 L420 652 L374 662 Q356 658 356 646 Z"/>
-  <path class="region-detail" d="M650 640 L604 630 L604 652 L650 662 Q668 658 668 646 Z"/>
-  <path class="region-detail" d="M540 600 h72 v46 h-72 z"/>
-  <path class="region-detail" d="M540 600 h72 v12 h-72 z"/>
+  <style>.region-skin{fill:var(--region-skin,#fbdcc6)}.region-accent{fill:var(--region-accent,#8fb2ec)}.region-detail{fill:var(--region-detail,#5b719f)}.region-line{fill:none;stroke:var(--region-line,#5a4450);stroke-width:9;stroke-linecap:round;stroke-linejoin:round}</style>
+  <!-- Tee and shorts -->
+  <path class="region-skin" d="M424 726L430 846Q432 866 466 866L500 866L508 736Z"/>
+  <path class="region-skin" d="M600 726L594 846Q592 866 558 866L524 866L516 736Z"/>
+  <path class="region-detail" d="M424 844Q396 852 392 878Q392 898 424 898L484 898Q504 898 504 876L502 844Z"/>
+  <path class="region-detail" d="M600 844Q628 852 632 878Q632 898 600 898L540 898Q520 898 520 876L522 844Z"/>
+  <path class="region-skin" d="M440 556Q404 560 388 612Q366 668 352 706Q348 736 372 740Q392 738 400 712Q414 664 436 632Z"/>
+  <path class="region-skin" d="M584 556Q620 560 636 612Q658 668 672 706Q676 736 652 740Q632 738 624 712Q610 664 588 632Z"/>
+  <path class="region-skin" d="M476 480L548 480L552 560Q512 584 472 560Z"/>
+  <path class="region-detail" d="M412 716Q462 734 514 732L508 806Q460 818 412 806Z"/>
+  <path class="region-detail" d="M612 716Q562 734 510 732L516 806Q564 818 612 806Z"/>
+  <path class="region-accent" d="M452 540Q512 566 572 540Q606 552 610 610Q612 690 624 738Q512 774 400 738Q412 690 414 610Q418 552 452 540Z"/>
+  <path class="region-accent" d="M446 546Q398 552 378 604L360 648Q386 672 424 668L440 610Z"/>
+  <path class="region-accent" d="M578 546Q626 552 646 604L664 648Q638 672 600 668L584 610Z"/>
+  <path class="region-detail" d="M454 538Q512 580 570 538L578 552Q512 600 446 552Z"/>
+  <path class="region-detail" d="M364 636Q390 658 428 654L424 670Q386 674 358 652Z"/>
+  <path class="region-detail" d="M660 636Q634 658 596 654L600 670Q638 674 666 652Z"/>
+  <path class="region-line" d="M430 660L426 712M594 660L598 712"/>
 </svg>

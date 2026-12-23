@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-fur{fill:var(--region-fur,#5fc9a0)}.region-accent{fill:var(--region-accent,#c8f7e3)}</style>
+  <style>.region-fur{fill:var(--region-fur,#76d5ae)}.region-accent{fill:var(--region-accent,#cdf8e5)}</style>
   <!-- Goo hairdo: big swooshy goo fringe over the crown with rounded bang lobes ending in drip tips, long melting side swoosh, glossy sheen and a floating bubble -->
-  <path class="region-fur" d="M350 258 Q322 130 452 94 Q560 64 656 116 Q744 164 716 258 Q688 214 628 202 Q664 246 636 274 Q600 222 536 214 Q566 258 532 282 Q492 226 428 228 Q444 266 412 282 Q368 272 350 258 Z"/>
-  <path class="region-fur" d="M660 130 Q778 136 818 224 Q800 310 744 348 Q768 260 710 196 Q690 168 660 130 Z"/>
-  <path class="region-fur" d="M736 336 q-8 38 -2 62 q4 14 13 14 q11 0 12 -18 q2 -32 -6 -58 z"/>
-  <path class="region-fur" d="M628 266 q-6 32 0 52 q3 12 11 12 q9 0 10 -15 q2 -26 -4 -49 z"/>
-  <path class="region-fur" d="M524 276 q-5 28 0 46 q3 11 10 11 q8 0 9 -13 q2 -24 -4 -44 z"/>
-  <path class="region-fur" d="M404 274 q-6 30 -1 50 q3 12 11 12 q9 0 10 -15 q2 -26 -5 -47 z"/>
-  <ellipse class="region-accent" cx="470" cy="128" rx="56" ry="16" transform="rotate(-14 470 128)"/>
+  <path class="region-fur" d="M347.3 243.9Q329.3 128 452 94Q560 64 656 116Q737.3 160.4 719.6 244Q716 258 708 246.9Q684.3 217.7 643.3 205.7Q628 202 637.6 215.3Q655.6 243.9 643.2 264.9Q636 274 627.2 262.4Q597.1 226.6 550.6 216.5Q536 214 543.9 227.4Q557.5 255.3 541.2 273.9Q532 282 522.7 270.1Q489.6 231.8 442.1 228.3Q428 228 432.4 242Q436.5 262.5 422.6 274.9Q412 282 393.8 277.4Q372.5 271.3 359.2 264Q350 258 347.3 243.9Z"/>
+  <path class="region-fur" d="M676.1 131.2Q772.9 141.3 812 212.1Q818 224 814.2 240.1Q796.7 305.8 754.4 340.2Q744 348 747.5 333.3Q763.1 254.6 710 196Q693.6 173.1 670.5 143.4Q660 130 676.1 131.2Z"/>
+  <path class="region-fur" d="M734.7 342.8Q728.5 376.2 734 398Q738 412 747 412Q758 412 759 394Q760.8 365.1 754.5 341.1Q753 336 747.2 336L741.8 336Q736 336 734.7 342.8Z"/>
+  <path class="region-fur" d="M626.8 272.8Q622.6 300.2 628 318Q631 330 639 330Q648 330 649 315Q650.8 292 646.3 271.4Q645 266 639.2 266L633.8 266Q628 266 626.8 272.8Z"/>
+  <path class="region-fur" d="M523 281.9Q519.5 305.9 524 322Q527 333 534 333Q542 333 543 320Q544.8 298.7 540.3 280.6Q539 276 533.9 276L529.1 276Q524 276 523 281.9Z"/>
+  <path class="region-fur" d="M402.9 279.9Q398.5 306 403 324Q406 336 414 336Q423 336 424 321Q425.8 297.8 420.4 278.5Q419 274 413.9 274L409.1 274Q404 274 402.9 279.9Z"/>
+  <path class="region-accent" d="M466.1 112.5C496.1 105 522.2 105.9 524.3 114.5C526.5 123 503.9 136 473.9 143.5C443.9 151 417.8 150.1 415.7 141.5C413.5 133 436.1 120 466.1 112.5Z"/>
   <circle class="region-accent" cx="600" cy="140" r="10"/>
   <circle class="region-accent" cx="780" cy="150" r="9"/>
   <circle class="region-fur" cx="748" cy="452" r="7"/>

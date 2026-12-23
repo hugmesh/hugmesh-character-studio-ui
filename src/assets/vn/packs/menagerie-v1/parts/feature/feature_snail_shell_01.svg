@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-fur{fill:var(--region-fur,#d9a066)}.region-accent{fill:none;stroke:var(--region-accent,#8c5a3c);stroke-width:20;stroke-linecap:round}.region-detail{fill:var(--region-detail,#6b4226)}</style>
+  <style>.region-fur{fill:var(--region-fur,#e5b07b)}.region-accent{fill:none;stroke:var(--region-accent,#c08f72);stroke-width:20;stroke-linecap:round}.region-detail{fill:var(--region-detail,#855d44)}</style>
   <!-- Snail shell: cute round coiled shell worn on the upper back, swirling spiral groove, dark rim at the opening and tiny speckles -->
   <ellipse class="region-fur" cx="688" cy="592" rx="88" ry="32"/>
   <circle class="region-fur" cx="724" cy="498" r="116"/>
-  <path class="region-detail" d="M622 546 Q718 630 828 538 Q806 600 726 608 Q648 606 622 546 Z"/>
-  <path class="region-accent" d="M648 516 Q638 410 726 396 Q818 390 826 490 Q830 578 748 586 Q676 590 672 520 Q670 458 728 454 Q780 452 782 500 Q782 538 750 540"/>
+  <path class="region-detail" d="M632.7 554.8Q718.7 620.8 815.9 547.6Q828 538 822.9 550.2Q797.8 600.8 726 608Q656.2 606.2 628 557.9Q622 546 632.7 554.8Z"/>
+  <path class="region-accent" d="M648 516Q638 410 726 396Q818 390 826 490Q830 578 748 586Q676 590 672 520Q670 458 728 454Q780 452 782 500Q782 538 750 540"/>
   <circle class="region-detail" cx="744" cy="496" r="13"/>
-  <path class="region-detail" d="M630 548 Q598 566 594 600 Q622 620 662 610 Q642 584 642 552 Z"/>
+  <path class="region-detail" d="M626.2 550.2Q604.2 564.1 596.9 586.3Q594 600 605.6 606.8Q623.9 615.2 646.6 612.8Q662 610 653.8 597.6Q643 578.4 642.1 556.2Q642 552 637.9 550.6L634.1 549.4Q630 548 626.2 550.2Z"/>
   <circle class="region-detail" cx="668" cy="432" r="8"/>
   <circle class="region-detail" cx="700" cy="412" r="6"/>
   <circle class="region-detail" cx="652" cy="466" r="6"/>

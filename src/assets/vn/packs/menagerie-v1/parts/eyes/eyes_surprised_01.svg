@@ -1,12 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-iris{fill:var(--region-iris,#3a78c2)}.region-detail{fill:var(--region-detail,#33303b)}</style>
-  <!-- Surprised eyes: iris ringed with white, tiny pupil -->
-  <ellipse fill="#ffffff" cx="440" cy="298" rx="50" ry="52"/>
-  <ellipse fill="#ffffff" cx="584" cy="298" rx="50" ry="52"/>
-  <ellipse class="region-iris" cx="440" cy="298" rx="34" ry="36"/>
-  <ellipse class="region-iris" cx="584" cy="298" rx="34" ry="36"/>
-  <ellipse class="region-detail" cx="440" cy="299" rx="9" ry="9"/>
-  <ellipse class="region-detail" cx="584" cy="299" rx="9" ry="9"/>
-  <ellipse fill="#ffffff" cx="427" cy="284" rx="8" ry="8"/>
-  <ellipse fill="#ffffff" cx="571" cy="284" rx="8" ry="8"/>
+  <style>.region-iris{fill:var(--region-iris,#3f7fd0)}.region-pupil{fill:var(--region-pupil,#2c2440)}</style>
+  <!-- Surprised eyes, set above the muzzle -->
+  <path class="region-iris" d="M441.9 259.2A48 58.8 6 1 1 430.1 376.8A48 58.8 6 1 1 441.9 259.2Z"/>
+  <ellipse class="region-pupil" cx="438" cy="322" rx="9.6" ry="10.8"/>
+  <circle fill="#ffffff" cx="421.6" cy="292.1" r="14.9"/>
+  <circle fill="#ffffff" cx="453.3" cy="345" r="6.2"/>
+  <path fill="#fff3a0" d="M421.6 337.8Q421.6 347.4 431.2 347.4Q421.6 347.4 421.6 357Q421.6 347.4 412 347.4Q421.6 347.4 421.6 337.8Z"/>
+  <path class="region-iris" d="M582.1 259.2A48 58.8 -6 1 1 593.9 376.8A48 58.8 -6 1 1 582.1 259.2Z"/>
+  <ellipse class="region-pupil" cx="586" cy="322" rx="9.6" ry="10.8"/>
+  <circle fill="#ffffff" cx="573.6" cy="292.1" r="14.9"/>
+  <circle fill="#ffffff" cx="605.3" cy="345" r="6.2"/>
+  <path fill="#fff3a0" d="M573.6 337.8Q573.6 347.4 583.2 347.4Q573.6 347.4 573.6 357Q573.6 347.4 564 347.4Q573.6 347.4 573.6 337.8Z"/>
 </svg>

@@ -1,8 +1,14 @@
 import { Component, inject, input, signal } from '@angular/core';
 import { CharacterStateService } from '../services/character-state.service';
-import { CharacterShotService } from '../services/character-shot.service';
+import { CharacterShotService, FRAME_MS } from '../services/character-shot.service';
 import { CharacterBffService, PlatformResult } from '../services/character-bff.service';
+import { SvgRigService } from '../services/svg-rig.service';
 import { PartManifest } from '../models/vn-manifest';
+import { Frame, encodeApng } from '../util/apng';
+import { saveBlob } from '../util/save-blob';
+import { safeFileName } from '../util/zip';
+
+const MOVING_PNG_SIZE = 384;
 
 /**
  * Export panel (B0 §4): renders the composed character to PNG and either
@@ -22,6 +28,7 @@ export class ExportPanelComponent {
 
   protected readonly state = inject(CharacterStateService);
   private readonly shots = inject(CharacterShotService);
+  private readonly rig = inject(SvgRigService);
   private readonly bff = inject(CharacterBffService);
 
   readonly status = signal('');
@@ -52,18 +59,49 @@ export class ExportPanelComponent {
     this.status.set('Rendering…');
     try {
       const blob = await this.composePng();
-      const url = URL.createObjectURL(blob);
-      const a = document.createElement('a');
-      a.href = url;
-      a.download = `${this.state.character()?.name || 'character'}.png`;
-      a.click();
-      URL.revokeObjectURL(url);
+      saveBlob(blob, `${this.fileStem()}.png`);
       this.status.set('Downloaded PNG.');
     } catch {
       this.status.set('Render failed.');
     } finally {
       this.busy.set(false);
     }
+  }
+
+  /**
+   * The character moving, as one file. The SVG stays sharp at any size and keeps
+   * moving wherever it is opened; the PNG is for places that take no SVG.
+   */
+  async downloadMoving(kind: 'svg' | 'png'): Promise<void> {
+    const def = this.state.shownCharacter();
+    if (!def || this.busy()) {
+      return;
+    }
+    this.busy.set(true);
+    this.status.set('Rendering…');
+    try {
+      const slots = this.state.activeExpressionSlots();
+      let file: Blob;
+      if (kind === 'svg') {
+        file = new Blob([await this.rig.compose(def, this.pack(), slots, { clock: { at: 0 } })], { type: 'image/svg+xml' });
+      } else {
+        const frames: Frame[] = [];
+        for await (const c of this.shots.frames(def, this.pack(), slots, 'full', MOVING_PNG_SIZE)) {
+          frames.push(c.getContext('2d')!.getImageData(0, 0, c.width, c.height));
+        }
+        file = await encodeApng(frames, FRAME_MS);
+      }
+      saveBlob(file, `${this.fileStem()}-moving.${kind}`);
+      this.status.set(`Downloaded the moving ${kind.toUpperCase()}.`);
+    } catch {
+      this.status.set('Render failed.');
+    } finally {
+      this.busy.set(false);
+    }
+  }
+
+  private fileStem(): string {
+    return safeFileName(this.state.character()?.name || 'character');
   }
 
   /** Per-platform outcomes of the last "use everywhere" run (empty until one). */

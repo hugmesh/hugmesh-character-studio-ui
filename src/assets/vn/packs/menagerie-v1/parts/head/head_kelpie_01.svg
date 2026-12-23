@@ -1,23 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-fur{fill:var(--region-fur,#4a8f9c)}.region-accent{fill:var(--region-accent,#a5e3da)}.region-detail{fill:var(--region-detail,#28545e)}</style>
+  <style>.region-fur{fill:var(--region-fur,#70afbb)}.region-accent{fill:var(--region-accent,#b3ece4)}.region-detail{fill:var(--region-detail,#476f78)}</style>
   <!-- Kelpie head: horse-like dropped face with soft pale muzzle, webbed fin-mane crest over the crown, finned ears and triple gill slits on each cheek -->
-  <path class="region-fur" d="M404 196 L374 92 Q446 118 462 162 Z"/>
-  <path class="region-accent" d="M410 182 L392 116 Q436 136 446 162 Z"/>
-  <path class="region-fur" d="M620 196 L650 92 Q578 118 562 162 Z"/>
-  <path class="region-accent" d="M614 182 L632 116 Q588 136 578 162 Z"/>
-  <path class="region-accent" d="M430 190 L446 96 L474 160 L506 64 L530 158 L562 78 L582 162 L606 110 L610 196 Q512 158 430 190 Z"/>
-  <path class="region-detail" d="M444 100 L456 168 L436 172 Z"/>
-  <path class="region-detail" d="M504 70 L516 156 L494 158 Z"/>
-  <path class="region-detail" d="M560 82 L574 160 L552 164 Z"/>
+  <g class="ear-l"><path class="region-fur" d="M399.8 181.6L378.2 106.4Q374 92 390.7 98.6Q440 119.9 457.3 151.6Q462 162 449.1 169.6L416.9 188.4Q404 196 399.8 181.6Z"/><path class="region-accent" d="M406.3 168.5L395.9 130.5Q392 116 408 124.1Q431.1 137.2 441.2 152.6Q446 162 433.8 168.8L422.2 175.2Q410 182 406.3 168.5Z"/><path class="region-detail" d="M446.6 114.8L454.8 161.2Q456 168 449.2 169.4L442.8 170.6Q436 172 436.8 165.1L442.3 114.9Q444 100 446.6 114.8Z"/></g>
+  <g class="ear-r"><path class="region-fur" d="M624.2 181.6L645.8 106.4Q650 92 633.3 98.6Q584 119.9 566.7 151.6Q562 162 574.9 169.6L607.1 188.4Q620 196 624.2 181.6Z"/><path class="region-accent" d="M617.7 168.5L628.1 130.5Q632 116 616 124.1Q592.9 137.2 582.8 152.6Q578 162 590.2 168.8L601.8 175.2Q614 182 617.7 168.5Z"/><path class="region-detail" d="M562.6 96.8L572.7 152.5Q574 160 566.5 161.4L559.5 162.6Q552 164 552.7 156.4L558.5 96.9Q560 82 562.6 96.8Z"/></g>
+  <path class="region-accent" d="M432.5 175.2L443.5 110.8Q446 96 452 109.7L468 146.3Q474 160 478.7 145.8L501.3 78.2Q506 64 509.7 78.5L526.3 143.5Q530 158 535.6 144.1L556.4 91.9Q562 78 565.5 92.6L578.5 147.4Q582 162 588.3 148.4L599.7 123.6Q606 110 606.7 125L609.3 181Q610 196 594.9 190.5Q513.1 163 442.8 185.5Q430 190 432.5 175.2Z"/>
+  <path class="region-detail" d="M506.1 84.9L515 148.6Q516 156 508.5 156.7L501.5 157.3Q494 158 494.8 150.5L502.3 84.9Q504 70 506.1 84.9Z"/>
   <ellipse class="region-fur" cx="512" cy="308" rx="182" ry="180"/>
-  <path class="region-detail" d="M356 360 Q342 396 356 432 L368 426 Q358 396 368 366 Z"/>
-  <path class="region-detail" d="M386 372 Q374 402 386 432 L397 427 Q388 402 397 377 Z"/>
-  <path class="region-detail" d="M414 382 Q406 406 414 430 L424 426 Q418 406 424 386 Z"/>
-  <path class="region-detail" d="M668 360 Q682 396 668 432 L656 426 Q666 396 656 366 Z"/>
-  <path class="region-detail" d="M638 372 Q650 402 638 432 L627 427 Q636 402 627 377 Z"/>
-  <path class="region-detail" d="M610 382 Q618 406 610 430 L600 426 Q606 406 600 386 Z"/>
-  <path class="region-fur" d="M448 348 Q512 318 576 348 L590 468 Q590 524 512 528 Q434 524 434 468 Z"/>
-  <path class="region-accent" d="M448 450 Q512 422 576 450 Q584 514 512 520 Q440 514 448 450 Z"/>
-  <ellipse class="region-detail" cx="474" cy="480" rx="11" ry="15"/>
-  <ellipse class="region-detail" cx="550" cy="480" rx="11" ry="15"/>
+  <path class="region-detail" d="M354.4 364.3Q343.6 396 354.4 427.7Q356 432 360.1 430L363.9 428Q368 426 366.7 421.7Q359.3 396 366.7 370.3Q368 366 363.9 364L360.1 362Q356 360 354.4 364.3Z"/>
+  <path class="region-detail" d="M384.6 375.8Q375.4 402 384.6 428.2Q386 432 389.7 430.3L393.3 428.7Q397 427 395.7 423.1Q389.3 402 395.7 380.9Q397 377 393.3 375.3L389.7 373.7Q386 372 384.6 375.8Z"/>
+  <path class="region-detail" d="M412.9 385.5Q407.1 406 412.9 426.5Q414 430 417.4 428.6L420.6 427.4Q424 426 423 422.5Q419 406 423 389.5Q424 386 420.6 384.6L417.4 383.4Q414 382 412.9 385.5Z"/>
+  <path class="region-detail" d="M669.6 364.3Q680.4 396 669.6 427.7Q668 432 663.9 430L660.1 428Q656 426 657.3 421.7Q664.7 396 657.3 370.3Q656 366 660.1 364L663.9 362Q668 360 669.6 364.3Z"/>
+  <path class="region-detail" d="M639.4 375.8Q648.6 402 639.4 428.2Q638 432 634.3 430.3L630.7 428.7Q627 427 628.3 423.1Q634.7 402 628.3 380.9Q627 377 630.7 375.3L634.3 373.7Q638 372 639.4 375.8Z"/>
+  <path class="region-detail" d="M611.1 385.5Q616.9 406 611.1 426.5Q610 430 606.6 428.6L603.4 427.4Q600 426 601 422.5Q605 406 601 389.5Q600 386 603.4 384.6L606.6 383.4Q610 382 611.1 385.5Z"/>
+  <path class="region-fur" d="M461.6 342.3Q512 323.7 562.4 342.3Q576 348 577.7 362.9L590 468Q590 524 512 528Q434 524 434 468L446.3 362.9Q448 348 461.6 342.3Z"/>
+  <path class="region-accent" d="M461.7 444.6Q512 427.4 562.3 444.6Q576 450 576.8 463.3Q576.1 514.7 512 520Q447.9 514.7 447.2 463.3Q448 450 461.7 444.6Z"/>
+  <circle class="region-detail" cx="474" cy="480" r="13"/>
+  <circle class="region-detail" cx="550" cy="480" r="13"/>
+  <ellipse fill="#f2a0b3" opacity="0.55" cx="394" cy="404" rx="32" ry="18"/>
+  <ellipse fill="#f2a0b3" opacity="0.55" cx="630" cy="404" rx="32" ry="18"/>
 </svg>

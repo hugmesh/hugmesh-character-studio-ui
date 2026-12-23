@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-fur{fill:var(--region-fur,#8b8e99)}.region-accent{fill:var(--region-accent,#e8e6df)}.region-detail{fill:var(--region-detail,#33303b)}</style>
+  <style>.region-fur{fill:var(--region-fur,#a6a9b4)}.region-accent{fill:var(--region-accent,#ebe9e3)}.region-detail{fill:var(--region-detail,#4c455a)}</style>
   <!-- Wolf head: broad skull, sturdy triangular ears, jagged cheek fluff, dark crown saddle, cream muzzle with broad dark nose -->
-  <path class="region-fur" d="M350 235 L305 92 L455 168 Q396 196 350 235 Z"/>
-  <path class="region-fur" d="M674 235 L719 92 L569 168 Q628 196 674 235 Z"/>
-  <path class="region-detail" d="M362 216 L330 122 L428 174 Z"/>
-  <path class="region-detail" d="M662 216 L694 122 L596 174 Z"/>
+  <g class="ear-l"><path class="region-fur" d="M345.5 220.7L309.5 106.3Q305 92 318.4 98.8L441.6 161.2Q455 168 441.1 174.8Q397.4 197.2 361.2 225.8Q350 235 345.5 220.7Z"/><path class="region-detail" d="M357.2 201.8L334.8 136.2Q330 122 343.3 129L414.7 167Q428 174 415.3 182.1L374.7 207.9Q362 216 357.2 201.8Z"/></g>
+  <g class="ear-r"><path class="region-fur" d="M678.5 220.7L714.5 106.3Q719 92 705.6 98.8L582.4 161.2Q569 168 582.9 174.8Q626.6 197.2 662.8 225.8Q674 235 678.5 220.7Z"/><path class="region-detail" d="M666.8 201.8L689.2 136.2Q694 122 680.7 129L609.3 167Q596 174 608.7 182.1L649.3 207.9Q662 216 666.8 201.8Z"/></g>
   <circle class="region-fur" cx="512" cy="330" r="200"/>
-  <path class="region-fur" d="M330 270 Q272 306 258 360 L330 344 Q296 396 296 448 L364 412 Q352 462 376 500 L440 440 Q400 380 396 330 Z"/>
-  <path class="region-fur" d="M694 270 Q752 306 766 360 L694 344 Q728 396 728 448 L660 412 Q672 462 648 500 L584 440 Q624 380 628 330 Z"/>
-  <path class="region-detail" d="M430 158 Q512 120 594 158 Q560 192 512 198 Q464 192 430 158 Z"/>
-  <path class="region-accent" d="M446 366 Q512 344 578 366 L592 442 Q570 496 512 502 Q454 496 432 442 Z"/>
-  <path class="region-detail" d="M478 380 Q512 366 546 380 Q548 408 512 426 Q476 408 478 380 Z"/>
+  <path class="region-fur" d="M316.6 279Q276.7 307.9 262 347.2Q258 360 272.6 356.7L315.4 347.3Q330 344 321.7 357.7Q299.9 396 296.6 434.3Q296 448 309.3 441L350.7 419Q364 412 361.1 427.3Q356.7 460.4 369.4 487.9Q376 500 386.9 489.7L429.1 450.3Q440 440 430.7 425.4Q403.9 381.1 397.5 342.4Q396 330 384.9 319.9L341.1 280.1Q330 270 316.6 279Z"/>
+  <path class="region-fur" d="M707.4 279Q747.3 307.9 762 347.2Q766 360 751.4 356.7L708.6 347.3Q694 344 702.3 357.7Q724.1 396 727.4 434.3Q728 448 714.7 441L673.3 419Q660 412 662.9 427.3Q667.3 460.4 654.6 487.9Q648 500 637.1 489.7L594.9 450.3Q584 440 593.3 425.4Q620.1 381.1 626.5 342.4Q628 330 639.1 319.9L682.9 280.1Q694 270 707.4 279Z"/>
+  <path class="region-detail" d="M443.6 152.2Q512 125.8 580.4 152.2Q594 158 583.1 167.9Q552.5 192.9 512 198Q471.5 192.9 440.9 167.9Q430 158 443.6 152.2Z"/>
+  <path class="region-accent" d="M460.2 361.8Q512 348.2 563.8 361.8Q578 366 580.7 380.8L589.3 427.2Q592 442 585.7 455.1Q562.5 496.8 512 502Q461.5 496.8 438.3 455.1Q432 442 434.7 427.2L443.3 380.8Q446 366 460.2 361.8Z"/>
+  <path class="region-detail" d="M491.9 375.5Q512 370.5 532.1 375.5Q546 380 545 391.8Q541.5 406.3 526 417.6Q512 426 498 417.6Q482.5 406.3 479 391.8Q478 380 491.9 375.5Z"/>
+  <ellipse fill="#f2a0b3" opacity="0.55" cx="374" cy="404" rx="32" ry="18"/>
+  <ellipse fill="#f2a0b3" opacity="0.55" cx="650" cy="404" rx="32" ry="18"/>
 </svg>

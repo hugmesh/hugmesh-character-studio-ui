@@ -57,6 +57,8 @@ export default defineConfig({
     // every transition (pick swap, recolour, stroke, undo, clear, export).
     screenshot: 'on',
     trace: 'retain-on-failure',
+    // The character holds still, so pictures can be compared; moves.feature allows motion.
+    contextOptions: { reducedMotion: 'reduce' },
     actionTimeout: 15_000,
     navigationTimeout: 30_000,
   },

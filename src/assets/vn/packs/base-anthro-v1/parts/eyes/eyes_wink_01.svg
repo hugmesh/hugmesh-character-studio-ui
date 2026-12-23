@@ -1,6 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-iris{fill:var(--region-iris,#3a78c2)}.region-line{fill:none;stroke:var(--region-line,#4a3526);stroke-width:14;stroke-linecap:round;stroke-linejoin:round}</style>
-  <!-- wink: one eye open, one a happy arc -->
-  <ellipse class="region-iris" cx="440" cy="300" rx="38" ry="38"/>
-  <path class="region-line" d="M546 312 q38 -44 76 0"/>
+  <style>.region-iris{fill:var(--region-iris,#4f7fd0)}.region-pupil{fill:var(--region-pupil,#2c2440)}.region-line{fill:none;stroke:var(--region-line,#5a4450);stroke-width:14;stroke-linecap:round;stroke-linejoin:round}</style>
+  <!-- Wink eyes -->
+  <path class="region-iris" d="M450.6 282A50 66 6 1 1 437.4 414A50 66 6 1 1 450.6 282Z"/>
+  <ellipse class="region-pupil" cx="446" cy="352" rx="21" ry="25.5"/>
+  <circle fill="#ffffff" cx="429" cy="319" r="15.5"/>
+  <circle fill="#ffffff" cx="462" cy="378.4" r="6.5"/>
+  <path fill="#fff3a0" d="M429 371Q429 381 439 381Q429 381 429 391Q429 381 419 381Q429 381 429 371Z"/>
+  <path class="region-line" d="M389 315Q436 254.3 499 292.6"/>
+  <path class="region-line" d="M389 315Q381 313 372 302"/>
+  <path class="region-line" d="M530 352Q580 302 630 352"/>
+  <path class="region-line" d="M630 352Q639 356 647 349"/>
 </svg>

@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-fur{fill:var(--region-fur,#78d178)}.region-accent{fill:var(--region-accent,#b9f0b3)}.region-detail{fill:var(--region-detail,#f0fdee)}</style>
+  <style>.region-fur{fill:var(--region-fur,#89da88)}.region-accent{fill:var(--region-accent,#c2f5bd)}.region-detail{fill:var(--region-detail,#f1fdef)}</style>
   <!-- Slime body: blobby torso with drooping goo arms and a drip skirt instead of legs, glowing accent core in the chest, suspended bubbles and falling drops -->
-  <path class="region-fur" d="M446 470 Q512 436 578 470 Q652 508 666 600 Q676 668 668 720 L668 776 Q668 804 645 804 Q622 804 622 774 L622 742 Q594 756 556 762 L556 820 Q556 848 533 848 Q510 848 510 818 L510 764 Q470 760 438 746 L438 792 Q438 818 417 818 Q396 818 396 788 L396 726 Q368 700 358 620 Q350 520 446 470 Z"/>
-  <path class="region-fur" d="M446 500 Q394 512 372 566 Q356 610 372 646 Q388 672 406 652 Q424 630 428 584 Q432 534 450 510 Z"/>
-  <path class="region-fur" d="M578 500 Q630 512 652 566 Q668 610 652 646 Q636 672 618 652 Q600 630 596 584 Q592 534 574 510 Z"/>
-  <ellipse class="region-fur" cx="533" cy="886" rx="10" ry="15"/>
-  <ellipse class="region-fur" cx="417" cy="852" rx="7" ry="11"/>
-  <path class="region-accent" d="M446 608 Q446 538 512 534 Q578 538 578 608 Q578 670 512 676 Q446 670 446 608 Z"/>
-  <path class="region-accent" d="M424 492 Q462 464 512 460 Q468 482 448 512 Q430 530 424 492 Z"/>
-  <circle class="region-detail" cx="512" cy="606" r="24"/>
-  <circle class="region-detail" cx="602" cy="540" r="10"/>
-  <circle class="region-detail" cx="430" cy="676" r="8"/>
+  <path class="region-fur" d="M446 470Q512 436 578 470Q652.4 507 679 587Q689 646.2 681 691.4L681 740.1Q681 764.5 658 764.5Q633 764.5 633 738.4L633 720Q633 710.5 625.1 713.5Q603.4 721.1 576.6 725.6Q560.4 727.9 560.4 742.9L560.4 778.4Q560.4 802.8 535.1 802.8Q509.8 802.8 509.8 776.7L509.8 744.7Q509.8 729.7 493.9 728.1Q466.4 724.8 442.6 717.8Q430.6 714 430.6 727.6L430.6 754Q430.6 776.7 407.5 776.7Q384.4 776.7 384.4 750.6L384.4 711.6Q384.4 696.6 376.6 689.4Q353.6 664.3 345 604.4Q348 517.4 446 470Z"/>
+  <path class="region-fur" d="M443 500.6Q392.3 511.8 360.1 557.4Q343 595.7 359 627Q375.6 649.6 395.4 632.2Q415.2 613.1 419.6 573.1Q428.5 531.5 447.9 510.6Q449.7 508.7 448.5 505.7L447.3 503Q446 500 443 500.6Z"/>
+  <path class="region-fur" d="M581 500.6Q631.7 511.8 663.9 557.4Q681 595.7 665 627Q648.4 649.6 628.6 632.2Q608.8 613.1 604.4 573.1Q595.5 531.5 576.1 510.6Q574.3 508.7 575.5 505.7L576.7 503Q578 500 581 500.6Z"/>
+  <circle class="region-fur" cx="535.1" cy="835.8" r="12"/>
+  <circle class="region-fur" cx="407.5" cy="806.2" r="8.6"/>
+  <path class="region-accent" d="M439.4 594Q442.9 533.1 512 529.6Q581.1 533.1 584.6 594Q584.6 647.9 512 653.1Q439.4 647.9 439.4 594Z"/>
+  <path class="region-accent" d="M436 483.9Q463.6 467.1 496.9 461.8Q512 460 497.1 468Q464.4 487.1 447.6 510.4Q432.5 522.2 426.8 506Q424 492 436 483.9Z"/>
+  <ellipse class="region-detail" cx="512" cy="592.2" rx="26.4" ry="20.9"/>
+  <circle class="region-detail" cx="606.5" cy="534.8" r="9.6"/>
+  <circle class="region-detail" cx="421.8" cy="653.1" r="7.9"/>
 </svg>

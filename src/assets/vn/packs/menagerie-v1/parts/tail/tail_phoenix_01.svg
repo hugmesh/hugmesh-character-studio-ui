@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-fur{fill:var(--region-fur,#d9503a)}.region-accent{fill:var(--region-accent,#f7a83c)}.region-detail{fill:var(--region-detail,#e8952f)}</style>
+  <style>.region-fur{fill:var(--region-fur,#f87761)}.region-accent{fill:var(--region-accent,#ffbf62)}.region-detail{fill:var(--region-detail,#e99c45)}</style>
   <!-- Phoenix tail: three long flowing flame-plume streamers sweeping from the hip, each carrying an inner golden flame, with small ember flicks and a quill band at the base. -->
-  <circle class="region-fur" cx="654" cy="708" r="36"/>
-  <path class="region-fur" d="M648 686 Q770 604 908 616 Q962 620 990 600 Q972 668 898 688 Q782 716 660 720 Z"/>
-  <path class="region-fur" d="M658 714 Q800 726 924 798 Q968 824 996 820 Q950 884 864 858 Q760 824 652 748 Z"/>
-  <path class="region-fur" d="M648 736 Q732 822 792 918 Q818 962 858 978 Q782 996 734 928 Q676 846 632 762 Z"/>
-  <path class="region-accent" d="M690 690 Q790 632 900 640 Q940 644 962 630 Q944 672 884 682 Q790 700 692 706 Z"/>
-  <path class="region-accent" d="M694 730 Q806 744 906 806 Q940 826 962 824 Q928 866 862 844 Q778 814 690 752 Z"/>
-  <path class="region-accent" d="M676 764 Q744 832 796 916 Q816 948 844 960 Q792 968 754 916 Q706 844 664 776 Z"/>
-  <path class="region-fur" d="M660 668 q-6 -30 12 -50 q10 24 0 52 z"/>
-  <path class="region-fur" d="M628 742 q-30 8 -44 34 q28 4 48 -14 z"/>
-  <path class="region-detail" d="M632 690 q20 -14 46 -8 l-4 16 q-20 -4 -36 6 z"/>
+  <ellipse class="region-fur" cx="667" cy="681" rx="37.2" ry="31.3"/>
+  <path class="region-fur" d="M670.5 656.4Q788.4 590.9 921 600.9Q965.7 603.8 992.6 592.4Q1003 587 998.4 599.4Q976.9 648.1 911 663.6Q800.2 686.8 684 691Q673 691.4 668.9 681.3L665.1 671.9Q661 661.8 670.5 656.4Z"/>
+  <path class="region-fur" d="M681.3 687Q817.5 698.9 937 759.3Q972.5 777.5 997.6 778.8Q1009 778.4 1000.1 788.1Q955 832 877 811.5Q777.5 783.2 674.4 721.5Q665 715.8 667 705.7L669 696.2Q671 686.2 681.3 687Z"/>
+  <path class="region-fur" d="M668.5 712Q747.7 783.9 805 863.7Q826.6 895.5 857.9 910.5Q871 915.9 856.4 918.2Q790.3 925.7 747 872.4Q692.1 804.9 648.9 735.8Q644 727.9 649.8 720.2L655.2 713Q661 705.3 668.5 712Z"/>
+  <path class="region-accent" d="M707.3 663.2Q805.4 615 913 621.8Q943.8 624.5 963.9 617.9Q975 613.1 968.8 623.3Q948.1 650.9 897 658.3Q805.3 673.6 709.8 679Q705 679.2 704.3 674.5L703.7 670Q703 665.3 707.3 663.2Z"/>
+  <path class="region-accent" d="M713.6 700.9Q821.9 713.9 919 766.2Q944.5 779.3 963.3 781.6Q975 781.9 965.9 790.2Q932.7 816 875 799.3Q793.9 774.1 709.1 723Q703 719.2 704.4 712.7L705.6 706.6Q707 700.1 713.6 700.9Z"/>
+  <path class="region-accent" d="M693.1 733.3Q758.6 791 809 861.9Q824.3 883.3 844.3 894.4Q857 900.2 843.3 901.1Q799.9 901.1 767 861.9Q720.7 801.5 680 744.3Q677 740.1 681.1 736.6L684.9 733.2Q689 729.7 693.1 733.3Z"/>
+  <path class="region-fur" d="M672.2 642.1Q669.6 626 676.6 613.5Q685 602.7 689.2 615.6Q691.6 629.1 686.5 643.9Q685 647.9 680.9 647.3L677.1 646.8Q673 646.2 672.2 642.1Z"/>
+  <path class="region-fur" d="M633.2 712.1Q612.7 717.7 599.8 730Q591.2 740.1 606.5 740.6Q624.7 739.7 639.3 731Q644 727.9 642.5 722L641.1 716.5Q639.6 710.5 633.2 712.1Z"/>
+  <path class="region-detail" d="M647.9 663.2Q665.3 654.6 686 657.5Q691 658.3 689.6 663.1L688.4 667.5Q687 672.3 682 671.6Q667.3 670.1 654.6 675.6Q650.6 677.5 648.4 673.3L646.2 669.4Q644 665.3 647.9 663.2Z"/>
 </svg>

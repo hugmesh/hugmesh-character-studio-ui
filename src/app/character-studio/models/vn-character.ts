@@ -1,3 +1,4 @@
+import { Life } from '../rig/life';
 import { PartManifest, TintRegion } from './vn-manifest';
 
 /**
@@ -109,6 +110,8 @@ export interface VnCharacter {
   slotBlend?: Record<string, SlotBlend>;
   /** Per-slot rig adjustments (see {@link SlotTransform}); absent = none. */
   slotTransforms?: Record<string, SlotTransform>;
+  /** Its look and moves (outline, hops, hearts, what it holds); absent = the usual. */
+  life?: Life;
 }
 
 /**

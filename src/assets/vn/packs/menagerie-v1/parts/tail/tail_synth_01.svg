@@ -1,18 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-fur{fill:var(--region-fur,#3a3f4b)}.region-accent{fill:var(--region-accent,#5ad7d4)}.region-detail{fill:var(--region-detail,#1f232c)}</style>
+  <style>.region-fur{fill:var(--region-fur,#56546a)}.region-accent{fill:var(--region-accent,#7ae8e5)}.region-detail{fill:var(--region-detail,#39374a)}</style>
   <!-- Synth tail: five articulated chassis segments tapering as they curl up behind the hip, dark joint couplers between segments, glowing running lights and tip lamp (accent) -->
-  <path class="region-fur" d="M630 664 Q700 650 724 700 Q716 748 646 744 Q616 706 630 664 Z"/>
-  <polygon class="region-detail" points="716,682 742,674 746,692 720,700"/>
-  <path class="region-fur" d="M736 640 Q792 632 806 676 Q798 716 742 712 Q720 676 736 640 Z"/>
-  <polygon class="region-detail" points="798,646 818,638 822,654 802,662"/>
-  <path class="region-fur" d="M812 594 Q860 588 870 626 Q862 660 816 656 Q798 626 812 594 Z"/>
-  <polygon class="region-detail" points="862,592 878,584 882,598 866,606"/>
-  <path class="region-fur" d="M870 532 Q910 528 918 560 Q910 590 872 586 Q858 560 870 532 Z"/>
-  <polygon class="region-detail" points="906,518 918,510 922,522 910,530"/>
-  <path class="region-fur" d="M906 466 Q938 462 944 490 Q938 514 908 510 Q896 488 906 466 Z"/>
-  <circle class="region-accent" cx="676" cy="700" r="10"/>
-  <circle class="region-accent" cx="760" cy="674" r="9"/>
-  <circle class="region-accent" cx="836" cy="624" r="8"/>
-  <circle class="region-accent" cx="892" cy="558" r="7"/>
+  <path class="region-fur" d="M658.6 640.5Q707.9 636.5 730.4 664.1Q737 674 733.8 684.3Q721.8 710.5 676.5 712.4Q659 712.3 649.1 700.7Q633.3 678.7 637.9 655.3Q641.8 642.7 658.6 640.5Z"/>
+  <path class="region-detail" d="M734.3 656.9L749.7 652.8Q755 651.4 756.4 656.7L757.6 661.7Q759 667 753.7 668.5L738.3 672.6Q733 674 731.6 668.7L730.4 663.7Q729 658.3 734.3 656.9Z"/>
+  <path class="region-fur" d="M765.3 620.7Q799.5 620.7 813.7 642.4Q819 653.1 815.1 663.5Q804.4 682.7 772 684.6Q755 684.4 747.6 671.6Q739.2 653.1 744 634.6Q749 621.8 765.3 620.7Z"/>
+  <path class="region-detail" d="M815.7 625.4L826.3 621.7Q831 620.1 832.4 624.8L833.6 629.2Q835 634 830.3 635.6L819.7 639.3Q815 640.9 813.6 636.2L812.4 631.8Q811 627 815.7 625.4Z"/>
+  <path class="region-fur" d="M841.1 581.1Q874.8 582.5 883 609.6Q876.6 633.4 845.5 635.8Q829 635.7 822.2 623.2Q816.8 609.3 820.1 595Q825 581.8 841.1 581.1Z"/>
+  <path class="region-detail" d="M879 578.3L887 574.8Q891 573.1 892.4 577.2L893.6 581.1Q895 585.3 891 587L883 590.5Q879 592.2 877.6 588.1L876.4 584.2Q875 580 879 578.3Z"/>
+  <path class="region-fur" d="M890 527.8Q909.7 529.6 921.4 541.8Q929 552.2 924.5 562.7Q917.3 573 900.8 574.8Q885 574.8 877.6 561.8Q873.4 551.8 873.1 541.6Q874.6 527.8 890 527.8Z"/>
+  <path class="region-detail" d="M911.2 513.4L915.1 510.9Q918.6 508.7 920.5 512.2L922.4 515.6Q924.4 519.1 921 521.4L917.6 523.8Q914.1 526.1 911.9 522.6L909.9 519.2Q907.7 515.7 911.2 513.4Z"/>
+  <path class="region-fur" d="M920.2 466Q939.5 468.9 944 490Q940.4 506 923.7 508.6Q908.6 508.7 902.9 495.7Q900.8 487.7 902 479.5Q906 466 920.2 466Z"/>
+  <circle class="region-accent" cx="689" cy="674" r="9.4"/>
+  <circle class="region-accent" cx="773" cy="651.4" r="8.4"/>
+  <circle class="region-accent" cx="849" cy="607.9" r="7.5"/>
+  <circle class="region-accent" cx="902.6" cy="550.5" r="6.5"/>
   <circle class="region-accent" cx="924" cy="488" r="12"/>
 </svg>

@@ -1,16 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-fur{fill:var(--region-fur,#9aa3ad)}.region-accent{fill:var(--region-accent,#8fe3f5)}.region-detail{fill:var(--region-detail,#4a4f58)}</style>
+  <style>.region-fur{fill:var(--region-fur,#aeb6c0)}.region-accent{fill:var(--region-accent,#a0edfd)}.region-detail{fill:var(--region-detail,#646972)}</style>
   <!-- Retro robot head: rounded-square steel shell, single antenna mast with ball tip, glowing faceplate panel (eye zone left clear for shared eye parts), side bolt caps, forehead seam, cheek bolts, speaker grille -->
-  <rect class="region-detail" x="505" y="84" width="14" height="70" rx="6"/>
+  <path class="region-detail" d="M511 84L513 84C516.3 84 519 86.7 519 90L519 148C519 151.3 516.3 154 513 154L511 154C507.7 154 505 151.3 505 148L505 90C505 86.7 507.7 84 511 84Z"/>
   <circle class="region-detail" cx="512" cy="74" r="20"/>
-  <rect class="region-detail" x="298" y="294" width="28" height="76" rx="12"/>
-  <rect class="region-detail" x="698" y="294" width="28" height="76" rx="12"/>
-  <rect class="region-fur" x="322" y="152" width="380" height="356" rx="64"/>
-  <rect class="region-detail" x="396" y="200" width="232" height="10" rx="5"/>
-  <rect class="region-accent" x="366" y="236" width="292" height="244" rx="44"/>
+  <path class="region-detail" d="M310 294L314 294C320.6 294 326 299.4 326 306L326 358C326 364.6 320.6 370 314 370L310 370C303.4 370 298 364.6 298 358L298 306C298 299.4 303.4 294 310 294Z"/>
+  <path class="region-detail" d="M710 294L714 294C720.6 294 726 299.4 726 306L726 358C726 364.6 720.6 370 714 370L710 370C703.4 370 698 364.6 698 358L698 306C698 299.4 703.4 294 710 294Z"/>
+  <path class="region-fur" d="M386 152L638 152C673.3 152 702 180.7 702 216L702 444C702 479.3 673.3 508 638 508L386 508C350.7 508 322 479.3 322 444L322 216C322 180.7 350.7 152 386 152Z"/>
+  <path class="region-detail" d="M401 200L623 200C625.8 200 628 202.2 628 205C628 207.8 625.8 210 623 210L401 210C398.2 210 396 207.8 396 205C396 202.2 398.2 200 401 200Z"/>
+  <path class="region-accent" d="M410 236L614 236C638.3 236 658 255.7 658 280L658 436C658 460.3 638.3 480 614 480L410 480C385.7 480 366 460.3 366 436L366 280C366 255.7 385.7 236 410 236Z"/>
   <circle class="region-detail" cx="394" cy="440" r="9"/>
   <circle class="region-detail" cx="630" cy="440" r="9"/>
-  <rect class="region-detail" x="482" y="446" width="10" height="22" rx="4"/>
-  <rect class="region-detail" x="507" y="446" width="10" height="22" rx="4"/>
-  <rect class="region-detail" x="532" y="446" width="10" height="22" rx="4"/>
+  <path class="region-detail" d="M486 446L488 446C490.2 446 492 447.8 492 450L492 464C492 466.2 490.2 468 488 468L486 468C483.8 468 482 466.2 482 464L482 450C482 447.8 483.8 446 486 446Z"/>
+  <path class="region-detail" d="M511 446L513 446C515.2 446 517 447.8 517 450L517 464C517 466.2 515.2 468 513 468L511 468C508.8 468 507 466.2 507 464L507 450C507 447.8 508.8 446 511 446Z"/>
+  <path class="region-detail" d="M536 446L538 446C540.2 446 542 447.8 542 450L542 464C542 466.2 540.2 468 538 468L536 468C533.8 468 532 466.2 532 464L532 450C532 447.8 533.8 446 536 446Z"/>
+  <ellipse fill="#f2a0b3" opacity="0.55" cx="374" cy="404" rx="32" ry="18"/>
+  <ellipse fill="#f2a0b3" opacity="0.55" cx="650" cy="404" rx="32" ry="18"/>
 </svg>

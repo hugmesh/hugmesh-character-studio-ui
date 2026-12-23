@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-accent{fill:var(--region-accent,#f0e9dc)}</style>
+  <style>.region-accent{fill:var(--region-accent,#f1ebdf)}</style>
   <!-- Muzzle blaze: accent stripe from the nose bridge up between the eyes, flaring into a three-pronged flame over the forehead with side flecks -->
-  <path class="region-accent" d="M512 470 Q534 434 530 392 Q512 380 494 392 Q490 434 512 470 Z"/>
-  <path class="region-accent" d="M494 392 Q488 330 498 274 L526 274 Q536 330 530 392 Q512 402 494 392 Z"/>
-  <path class="region-accent" d="M498 274 L512 152 L526 274 Q512 284 498 274 Z"/>
-  <path class="region-accent" d="M498 274 Q478 246 480 214 L502 232 Q498 252 498 274 Z"/>
-  <path class="region-accent" d="M526 274 Q546 246 544 214 L522 232 Q526 252 526 274 Z"/>
-  <path class="region-accent" d="M478 340 Q470 316 476 296 L492 306 Q484 322 478 340 Z"/>
-  <path class="region-accent" d="M546 340 Q554 316 548 296 L532 306 Q540 322 546 340 Z"/>
-  <path class="region-accent" d="M488 176 L470 146 L500 156 Z"/>
-  <path class="region-accent" d="M536 176 L554 146 L524 156 Z"/>
-  <path class="region-accent" d="M504 462 Q512 480 520 462 Q516 452 508 452 Z"/>
+  <path class="region-accent" d="M519 457Q530.3 433 530.6 406.5Q530 392 517.8 386.6Q512 385.4 506.2 386.6Q494 392 493.4 406.5Q493.7 433 505 457Q512 470 519 457Z"/>
+  <path class="region-accent" d="M492.8 377.5Q489.5 328.3 496.5 283Q498 274 507.5 274L516.5 274Q526 274 527.5 283Q534.5 328.3 531.2 377.5Q530 392 517.8 396.5Q512 397.5 506.2 396.5Q494 392 492.8 377.5Z"/>
+  <path class="region-accent" d="M499.3 262.4L510.3 166.9Q512 152 513.7 166.9L524.7 262.4Q526 274 516.5 278.5Q512 279.5 507.5 278.5Q498 274 499.3 262.4Z"/>
+  <path class="region-accent" d="M490.4 261.7Q480.6 243.3 479.9 223.2Q480 214 487.5 220.1L494.5 225.9Q502 232 500.4 241.2Q499 250.1 498.5 259.3Q498 274 490.4 261.7Z"/>
+  <path class="region-accent" d="M533.6 261.7Q543.4 243.3 544.1 223.2Q544 214 536.5 220.1L529.5 225.9Q522 232 523.6 241.2Q525 250.1 525.5 259.3Q526 274 533.6 261.7Z"/>
+  <path class="region-accent" d="M474.7 327.3Q472.2 313.8 474.6 301.6Q476 296 481.4 299.4L486.6 302.6Q492 306 489.3 311.6Q485.6 319.6 482.3 328Q478 340 474.7 327.3Z"/>
+  <path class="region-accent" d="M549.3 327.3Q551.8 313.8 549.4 301.6Q548 296 542.6 299.4L537.4 302.6Q532 306 534.7 311.6Q538.4 319.6 541.7 328Q546 340 549.3 327.3Z"/>
+  <path class="region-accent" d="M483.9 169.2L475.5 155.2Q470 146 480.2 149.4L492.5 153.5Q500 156 495.9 162.8L492.1 169.2Q488 176 483.9 169.2Z"/>
+  <path class="region-accent" d="M540.1 169.2L548.5 155.2Q554 146 543.8 149.4L531.5 153.5Q524 156 528.1 162.8L531.9 169.2Q536 176 540.1 169.2Z"/>
+  <path class="region-accent" d="M505.5 465Q511.4 476 517.4 466.9Q520 462 516.8 456.4Q514.3 453.3 511 452.4Q508 452 506.6 455.4L505.4 458.6Q504 462 505.5 465Z"/>
 </svg>

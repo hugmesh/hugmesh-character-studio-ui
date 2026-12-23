@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-line{fill:none;stroke:var(--region-line,#4a3526);stroke-width:14;stroke-linecap:round;stroke-linejoin:round}</style>
-  <!-- Closed animal smile, wide "w" with raised corners -->
-  <path class="region-line" d="M456 424 Q466 450 490 448 Q506 446 512 434 Q518 446 534 448 Q558 450 568 424"/>
+  <style>.region-line{fill:none;stroke:var(--region-line,#54404c);stroke-width:13;stroke-linecap:round;stroke-linejoin:round}</style>
+  <!-- Wide animal smile -->
+  <path class="region-line" d="M456 424Q462 450 488 450Q506 448 512 434Q518 448 536 450Q562 450 568 424"/>
 </svg>

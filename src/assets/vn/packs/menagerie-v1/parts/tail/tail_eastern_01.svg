@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-fur{fill:var(--region-fur,#4f9e82)}.region-accent{fill:var(--region-accent,#f0dfae)}.region-detail{fill:var(--region-detail,#c9b183)}</style>
+  <style>.region-fur{fill:var(--region-fur,#72ba9f)}.region-accent{fill:var(--region-accent,#f5e5b8)}.region-detail{fill:var(--region-detail,#cab48a)}</style>
   <!-- Eastern dragon tail: long sinuous S-curve ribbon sweeping out and up from the hip, pale crescent belly bands, small ridge fins and a flame-like fluffy fur tip -->
-  <path class="region-fur" d="M620 666 Q690 702 762 692 Q850 676 878 594 Q898 530 876 464 L852 378 L884 370 Q928 452 922 542 Q908 648 812 708 Q714 764 622 740 Z"/>
-  <path class="region-accent" d="M712 690 Q724 716 720 742 L748 734 Q750 708 738 684 Z"/>
-  <path class="region-accent" d="M816 646 Q834 668 838 694 L862 678 Q854 652 838 632 Z"/>
-  <path class="region-accent" d="M872 552 Q890 566 900 588 L918 566 Q904 544 886 532 Z"/>
-  <path class="region-detail" d="M742 730 L764 774 L784 726 Z"/>
-  <path class="region-detail" d="M846 686 L888 716 L878 660 Z"/>
-  <path class="region-detail" d="M912 548 L956 566 L916 586 Z"/>
-  <path class="region-accent" d="M846 392 Q806 344 826 282 Q848 316 862 300 Q858 252 886 218 Q896 268 922 262 Q914 314 944 330 Q902 352 894 390 Q868 402 846 392 Z"/>
-  <path class="region-accent" d="M840 388 Q800 372 786 336 Q820 344 834 326 Q836 364 852 380 Z"/>
-  <path class="region-accent" d="M886 384 Q926 366 958 380 Q930 396 926 420 Q902 402 886 384 Z"/>
+  <path class="region-fur" d="M645.1 650.2Q710.1 674.9 775 667Q863 653.1 891 581.8Q902.1 526.1 876 464L855 388.8Q852 378 862.9 375.3L873.1 372.7Q884 370 889.4 380.4Q928.1 457.3 929 536.5Q921 628.8 825 681Q734.1 726.1 646.7 711.5Q633 708.8 632.5 693.8L631.3 659.4Q630.8 644.4 645.1 650.2Z"/>
+  <path class="region-accent" d="M728.9 673.7Q734.4 687.6 734 701.4Q733 710.5 742.5 708.2L751.5 705.9Q761 703.6 761.2 694.2Q760.7 680.9 755.1 668.2Q751 660.1 742.2 661.9L733.8 663.5Q725 665.3 728.9 673.7Z"/>
+  <path class="region-accent" d="M834.8 633.8Q844.7 646.3 849 660.2Q851 668.8 859.2 664L866.8 659.6Q875 654.9 871.5 646.1Q865.6 632.7 856.5 621.3Q851 614.8 843.5 619L836.5 622.9Q829 627 834.8 633.8Z"/>
+  <path class="region-accent" d="M887.1 548.9Q899.9 557.7 908.5 569.6Q913 576.6 918.8 570.1L924.2 563.9Q929.9 557.4 923.4 551Q910.4 538.8 896.1 530.8Q890.6 527.8 887.4 533.8L884.5 539.3Q881.3 545.2 887.1 548.9Z"/>
+  <path class="region-detail" d="M762.1 712.5L769.5 725.4Q777 738.4 783.5 724.9L790.8 709.5Q797 696.6 782.7 697.8L769.3 698.9Q755 700.1 762.1 712.5Z"/>
+  <path class="region-detail" d="M870.3 668.9L888.3 680Q901 687.9 898 673.2L893.7 652.3Q891 639.2 880.1 646.9L869.9 654.1Q859 661.8 870.3 668.9Z"/>
+  <path class="region-detail" d="M931.5 545.4L954.2 552.9Q967.9 557.4 954.7 563.3L939.6 570.1Q929 574.8 926.1 563.6L923.3 553Q920.4 541.8 931.5 545.4Z"/>
+  <path class="region-accent" d="M846 392Q810.7 349.6 822.1 296.4Q826 282 836.2 295.6Q846.5 306.8 854.7 304.8Q862 300 861.5 284.8Q862.4 253.9 877.7 229.4Q886 218 890.5 235.2Q898.5 259.3 912.6 262.2Q922 262 920.4 278.9Q919.4 308.8 934.7 323.4Q944 330 930.4 338.1Q906.9 354.3 897.8 377.3Q894 390 879.6 395Q861.8 399.2 846 392Z"/>
+  <path class="region-accent" d="M835.3 386Q806.2 373 792 348.5Q786 336 802.3 338.4Q816.2 339 825.4 333.6Q834 326 835.8 343.4Q839.5 365.3 849.5 377.3Q852 380 847.9 382.7L844.1 385.3Q840 388 835.3 386Z"/>
+  <path class="region-accent" d="M900.9 378.3Q924.8 370.9 945.5 375.8Q958 380 944.8 389Q934.7 397.6 929.8 407.8Q926 420 913.3 410Q903.6 402 895.5 394Q886 384 900.9 378.3Z"/>
 </svg>

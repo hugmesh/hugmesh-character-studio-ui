@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-line{fill:none;stroke:var(--region-line,#4a3526);stroke-width:14;stroke-linecap:round}</style>
-  <!-- neutral: straight mouth (placeholder) -->
-  <path class="region-line" d="M468 440 h88"/>
+  <style>.region-line{fill:none;stroke:var(--region-line,#5a4450);stroke-width:14;stroke-linecap:round;stroke-linejoin:round}</style>
+  <!-- Small animal smile -->
+  <path class="region-line" d="M470 436Q490 456 512 436Q534 456 554 436"/>
 </svg>

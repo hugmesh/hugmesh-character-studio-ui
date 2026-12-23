@@ -1,22 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-fur{fill:var(--region-fur,#dd8a3e)}.region-accent{fill:var(--region-accent,#35302b)}.region-detail{fill:var(--region-detail,#efe6d8)}</style>
+  <style>.region-fur{fill:var(--region-fur,#eea15e)}.region-accent{fill:var(--region-accent,#4d4550)}.region-detail{fill:var(--region-detail,#eee6d9)}</style>
   <!-- Tiger head: broad skull with jagged cheek ruffs, round ears, bold dark cheek + forehead stripes, cream muzzle, dark nose -->
-  <circle class="region-fur" cx="388" cy="152" r="56"/>
-  <circle class="region-fur" cx="636" cy="152" r="56"/>
-  <circle class="region-detail" cx="392" cy="158" r="28"/>
-  <circle class="region-detail" cx="632" cy="158" r="28"/>
+  <g class="ear-l"><circle class="region-fur" cx="388" cy="152" r="56"/><circle class="region-detail" cx="392" cy="158" r="28"/></g>
+  <g class="ear-r"><circle class="region-fur" cx="636" cy="152" r="56"/><circle class="region-detail" cx="632" cy="158" r="28"/></g>
   <circle class="region-fur" cx="512" cy="330" r="205"/>
-  <path class="region-fur" d="M330 300 L258 330 L322 356 L252 396 L330 420 L286 470 L360 474 Z"/>
-  <path class="region-fur" d="M694 300 L766 330 L702 356 L772 396 L694 420 L738 470 L664 474 Z"/>
+  <path class="region-fur" d="M316.2 305.8L271.8 324.2Q258 330 271.9 335.6L308.1 350.4Q322 356 309 363.4L265 388.6Q252 396 266.3 400.4L315.7 415.6Q330 420 320.1 431.3L295.9 458.7Q286 470 301 470.8L345 473.2Q360 474 357.5 459.2L332.5 314.8Q330 300 316.2 305.8Z"/>
+  <path class="region-fur" d="M707.8 305.8L752.2 324.2Q766 330 752.1 335.6L715.9 350.4Q702 356 715 363.4L759 388.6Q772 396 757.7 400.4L708.3 415.6Q694 420 703.9 431.3L728.1 458.7Q738 470 723 470.8L679 473.2Q664 474 666.5 459.2L691.5 314.8Q694 300 707.8 305.8Z"/>
   <ellipse class="region-detail" cx="512" cy="424" rx="88" ry="56"/>
-  <path class="region-accent" d="M512 138 L496 208 L528 208 Z"/>
-  <path class="region-accent" d="M448 152 L452 216 L482 200 Z"/>
-  <path class="region-accent" d="M576 152 L572 216 L542 200 Z"/>
-  <path class="region-accent" d="M322 316 L408 330 L330 352 Z"/>
-  <path class="region-accent" d="M316 372 L416 380 L336 408 Z"/>
-  <path class="region-accent" d="M336 428 L420 428 L356 460 Z"/>
-  <path class="region-accent" d="M702 316 L616 330 L694 352 Z"/>
-  <path class="region-accent" d="M708 372 L608 380 L688 408 Z"/>
-  <path class="region-accent" d="M688 428 L604 428 L668 460 Z"/>
-  <path class="region-accent" d="M484 388 h56 l-28 32 Z"/>
+  <path class="region-accent" d="M508.7 152.6L498.4 197.4Q496 208 506.9 208L517.1 208Q528 208 525.6 197.4L515.3 152.6Q512 138 508.7 152.6Z"/>
+  <path class="region-accent" d="M448.9 167L451.3 204.5Q452 216 462.2 210.6L471.8 205.4Q482 200 475.3 190.6L456.7 164.2Q448 152 448.9 167Z"/>
+  <path class="region-accent" d="M575.1 167L572.7 204.5Q572 216 561.8 210.6L552.2 205.4Q542 200 548.7 190.6L567.3 164.2Q576 152 575.1 167Z"/>
+  <path class="region-accent" d="M334.4 318L393.2 327.6Q408 330 393.6 334.1L342.1 348.6Q330 352 327.3 339.8L324.7 328.2Q322 316 334.4 318Z"/>
+  <path class="region-accent" d="M330 373.1L401 378.8Q416 380 401.8 385L349.2 403.4Q336 408 329.2 395.8L322.8 384.2Q316 372 330 373.1Z"/>
+  <path class="region-accent" d="M348.8 428L405 428Q420 428 406.6 434.7L367.5 454.3Q356 460 349.2 449.1L342.8 438.9Q336 428 348.8 428Z"/>
+  <path class="region-accent" d="M689.6 318L630.8 327.6Q616 330 630.4 334.1L681.9 348.6Q694 352 696.7 339.8L699.3 328.2Q702 316 689.6 318Z"/>
+  <path class="region-accent" d="M694 373.1L623 378.8Q608 380 622.2 385L674.8 403.4Q688 408 694.8 395.8L701.2 384.2Q708 372 694 373.1Z"/>
+  <path class="region-accent" d="M675.2 428L619 428Q604 428 617.4 434.7L656.5 454.3Q668 460 674.8 449.1L681.2 438.9Q688 428 675.2 428Z"/>
+  <path class="region-accent" d="M498.5 388L525.5 388Q540 388 530.5 398.9L521.5 409.1Q512 420 502.5 409.1L493.5 398.9Q484 388 498.5 388Z"/>
+  <ellipse fill="#f2a0b3" opacity="0.55" cx="374" cy="404" rx="32" ry="18"/>
+  <ellipse fill="#f2a0b3" opacity="0.55" cx="650" cy="404" rx="32" ry="18"/>
 </svg>

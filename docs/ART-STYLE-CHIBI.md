@@ -38,6 +38,8 @@ else stays generic-cute. You must be able to recognize a species by its silhouet
 ## 2. Line & shape language
 
 - Flat fills, **no gradients**, no filters, no masks/defs — plain `path/circle/ellipse/rect` only.
+  The studio adds the finish itself (`rig/life.ts`): an outline in a darker shade of the part, and
+  soft light from the upper left. Do not draw either into a part.
 - Outline-accent style: fills carry the form. Use `region-line` strokes ONLY for
   mouths, eyelid/lash accents, and small interior seams. `stroke-width="14"`,
   `stroke-linecap="round"` (matches shipped packs).
@@ -82,6 +84,9 @@ asserts that the class binds.
 - Blush always, on every head, including skeletons/robots/oozes (paint it as a plate
   blush or LED blush there). It is the style signature.
 - Brows are their own slot parts: short thick rounded strokes.
+- Every eye has a large round highlight, a small one, and a four-point glint. The pupil is its own
+  region, `pupil`, so recolouring noses and claws (`detail`) never recolours it.
+- Ears drawn as part of a head go in `<g class="ear-l">` and `<g class="ear-r">`, so they can wiggle.
 
 ## 5. SVG part template
 
@@ -94,13 +99,14 @@ asserts that the class binds.
 ```
 
 Layer order inside a part: back elements (far ear, tail base) → main mass → accent
-patches → detail → line accents. No `<g>`, no `transform` on the root, no text.
+patches → detail → line accents. No `<g>` other than the two ears, no `transform` on the root, no text.
 
 ## 6. Slot / z-order map (this pack family)
 
 `backdrop 0 → tail 10 → wings 15 → body 20 → markings 30 → clothing 40 → head 60 →
 ears 70 → feature 80 → brows 90 → eyes 100 → mouth 110 → hair 120 → accessory 130`.
-Heads carry `headArchetype`; features and eyes narrow with `compatibleHeads`.
+A part that belongs elsewhere names its own `zOrder` in `pack.json`: masks, blazes, blush and freckles
+are markings drawn on the face, so they carry 62. Heads carry `headArchetype`; features and eyes narrow with `compatibleHeads`.
 
 ## 7. Cross-medium parity with the 3D character forge (kemono alignment)
 

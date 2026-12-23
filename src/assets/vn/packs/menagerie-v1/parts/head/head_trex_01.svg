@@ -1,18 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-fur{fill:var(--region-fur,#7ba05b)}.region-accent{fill:var(--region-accent,#f0e8d4)}.region-detail{fill:var(--region-detail,#46603a)}</style>
+  <style>.region-fur{fill:var(--region-fur,#96b979)}.region-accent{fill:var(--region-accent,#f2ead8)}.region-detail{fill:var(--region-detail,#5f7854)}</style>
   <!-- T-rex head: boxy jowled skull, big square jaw, tiny brow horns, row of blunt friendly teeth over the chin -->
   <circle class="region-fur" cx="512" cy="330" r="200"/>
-  <path class="region-fur" d="M336 296 Q302 372 332 442 Q358 472 390 464 L392 356 Z"/>
-  <path class="region-fur" d="M688 296 Q722 372 692 442 Q666 472 634 464 L632 356 Z"/>
-  <path class="region-fur" d="M382 350 Q512 324 642 350 L654 452 Q656 506 598 512 L426 512 Q368 506 370 452 Z"/>
-  <path class="region-detail" d="M402 430 Q512 460 622 430 L622 448 Q512 480 402 448 Z"/>
-  <path class="region-accent" d="M436 444 L450 480 L464 446 Z"/>
-  <path class="region-accent" d="M467 450 L481 486 L495 451 Z"/>
-  <path class="region-accent" d="M498 453 L512 489 L526 453 Z"/>
-  <path class="region-accent" d="M529 451 L543 486 L557 450 Z"/>
-  <path class="region-accent" d="M560 446 L574 480 L588 444 Z"/>
-  <path class="region-detail" d="M416 252 Q428 214 456 208 Q460 228 444 248 Q432 256 416 252 Z"/>
-  <path class="region-detail" d="M608 252 Q596 214 568 208 Q564 228 580 248 Q592 256 608 252 Z"/>
-  <ellipse class="region-detail" cx="464" cy="386" rx="12" ry="9"/>
-  <ellipse class="region-detail" cx="560" cy="386" rx="12" ry="9"/>
+  <path class="region-fur" d="M330.2 310.2Q304.8 378.6 332 442Q352.6 465.8 377 465.7Q390 464 390.3 449L391.7 371Q392 356 381.8 345L346.2 307Q336 296 330.2 310.2Z"/>
+  <path class="region-fur" d="M693.8 310.2Q719.2 378.6 692 442Q671.4 465.8 647 465.7Q634 464 633.7 449L632.3 371Q632 356 642.2 345L677.8 307Q688 296 693.8 310.2Z"/>
+  <path class="region-fur" d="M396.7 347.2Q512 326.8 627.3 347.2Q642 350 643.8 364.9L654 452Q656 506 598 512L426 512Q368 506 370 452L380.2 364.9Q382 350 396.7 347.2Z"/>
+  <path class="region-detail" d="M407.9 431.6Q512 458.4 616.1 431.6Q622 430 622 436.1L622 441.9Q622 448 616.1 449.7Q512 478.3 407.9 449.7Q402 448 402 441.9L402 436.1Q402 430 407.9 431.6Z"/>
+  <path class="region-accent" d="M439.5 452.9L445.5 468.3Q450 480 454.8 468.4L460.4 454.8Q464 446 454.5 445.3L445.5 444.7Q436 444 439.5 452.9Z"/>
+  <path class="region-accent" d="M470.5 458.9L476.4 474.1Q481 486 485.8 474.1L491.5 459.8Q495 451 485.5 450.7L476.5 450.3Q467 450 470.5 458.9Z"/>
+  <path class="region-accent" d="M501.5 461.9L507.2 476.8Q512 489 516.8 476.8L522.5 461.9Q526 453 516.5 453L507.5 453Q498 453 501.5 461.9Z"/>
+  <path class="region-accent" d="M532.5 459.8L538.2 474.1Q543 486 547.6 474.1L553.5 458.9Q557 450 547.5 450.3L538.5 450.7Q529 451 532.5 459.8Z"/>
+  <path class="region-accent" d="M563.6 454.8L569.2 468.4Q574 480 578.5 468.3L584.5 452.9Q588 444 578.5 444.7L569.5 445.3Q560 446 563.6 454.8Z"/>
+  <path class="region-detail" d="M420.1 241.1Q429.1 220.3 444.5 212.2Q456 208 456.5 221Q454.8 234.5 444 248Q436.1 253.3 426.4 253.3Q416 252 420.1 241.1Z"/>
+  <path class="region-detail" d="M603.9 241.1Q594.9 220.3 579.5 212.2Q568 208 567.5 221Q569.2 234.5 580 248Q587.9 253.3 597.6 253.3Q608 252 603.9 241.1Z"/>
+  <circle class="region-detail" cx="464" cy="386" r="10.5"/>
+  <circle class="region-detail" cx="560" cy="386" r="10.5"/>
+  <ellipse fill="#f2a0b3" opacity="0.55" cx="374" cy="404" rx="32" ry="18"/>
+  <ellipse fill="#f2a0b3" opacity="0.55" cx="650" cy="404" rx="32" ry="18"/>
 </svg>

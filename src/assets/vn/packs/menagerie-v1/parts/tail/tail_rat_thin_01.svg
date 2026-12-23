@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-fur{fill:var(--region-fur,#8d8078)}.region-detail{fill:var(--region-detail,#cf8f9b)}.region-line{fill:none;stroke:var(--region-line,#4a3526);stroke-width:6;stroke-linecap:round}</style>
+  <style>.region-fur{fill:var(--region-fur,#ada098)}.region-detail{fill:var(--region-detail,#d397a2)}.region-line{fill:none;stroke:var(--region-line,#54404c);stroke-width:6;stroke-linecap:round}</style>
   <!-- Rat tail: long naked pink tail tapering out from a furred hip base, with faint segment ticks -->
-  <ellipse class="region-fur" cx="648" cy="692" rx="34" ry="44" transform="rotate(-20 648 692)"/>
-  <path class="region-detail" d="M632 664 q118 24 196 -8 q86 -36 106 -128 q10 -50 -6 -92 q-8 -18 -22 -8 q-10 8 -4 24 q14 38 2 78 q-18 66 -88 96 q-72 30 -180 6 z"/>
-  <path class="region-line" d="M842 638 l12 -26"/>
-  <path class="region-line" d="M902 566 l22 -14"/>
-  <path class="region-line" d="M924 492 l24 -4"/>
+  <path class="region-fur" d="M645 631.1C663.6 625.5 684.6 637.1 692.9 656.9C701.3 676.8 693.7 697.4 676 703C658.4 708.6 635.6 697 626.5 677.2C617.3 657.3 625.6 636.7 645 631.1Z"/>
+  <path class="region-detail" d="M655.1 644.5Q766.7 662.2 841 635.7Q927 604.4 937.7 524.4Q944 478 928 436Q920 418 906 428Q896 436 902 452Q916 490 908.1 526.1Q899 583.5 829 609.6Q760.7 634.4 659.4 616.9Q648.4 614.8 646.9 624.3L645.5 633.2Q644 642.7 655.1 644.5Z"/>
+  <path class="region-line" d="M855 620.1L867 597.4"/>
+  <path class="region-line" d="M913.9 557.4L933.3 545.2"/>
+  <path class="region-line" d="M924 492L948 488"/>
 </svg>

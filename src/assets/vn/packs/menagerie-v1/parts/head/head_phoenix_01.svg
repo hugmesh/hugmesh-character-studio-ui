@@ -1,16 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-fur{fill:var(--region-fur,#d9503a)}.region-accent{fill:var(--region-accent,#f7a83c)}.region-detail{fill:var(--region-detail,#e8952f)}</style>
+  <style>.region-fur{fill:var(--region-fur,#f87761)}.region-accent{fill:var(--region-accent,#ffbf62)}.region-detail{fill:var(--region-detail,#e99c45)}</style>
   <!-- Phoenix head: round avian skull crowned with three flickering flame plumes, ember cheek tufts, golden facial disc, and a small elegant pointed beak. -->
-  <path class="region-accent" d="M470 210 Q414 176 390 118 Q382 88 358 70 Q400 62 428 96 Q468 142 500 200 Z"/>
-  <path class="region-accent" d="M486 200 Q470 128 494 64 Q504 34 490 12 Q532 26 534 78 Q536 146 540 200 Z"/>
-  <path class="region-accent" d="M554 210 Q610 176 634 118 Q642 88 666 70 Q624 62 596 96 Q556 142 524 200 Z"/>
-  <path class="region-fur" d="M504 160 Q494 110 506 58 Q512 40 520 58 Q530 112 522 160 Z"/>
-  <path class="region-fur" d="M448 168 Q416 140 402 100 Q394 82 378 74 Q404 74 422 96 Q450 128 470 168 Z"/>
-  <path class="region-fur" d="M576 168 Q608 140 622 100 Q630 82 646 74 Q620 74 602 96 Q574 128 554 168 Z"/>
+  <g class="ear-l"><path class="region-accent" d="M460.8 204.1Q412 171.1 390 118Q384 95.4 368.8 79.6Q358 70 372.1 68.5Q404.8 67.9 428 96Q464.6 138.1 494.5 190.3Q500 200 489.8 203.4L480.2 206.6Q470 210 460.8 204.1Z"/><path class="region-fur" d="M442.5 163Q414.8 136.5 402 100Q396.7 88.1 388 80.6Q378 74 389.8 75.2Q408.2 79.2 422 96Q447.6 125.3 466.5 161.2Q470 168 462.5 168L455.5 168Q448 168 442.5 163Z"/></g>
+  <g class="ear-r"><path class="region-accent" d="M563.2 204.1Q612 171.1 634 118Q640 95.4 655.2 79.6Q666 70 651.9 68.5Q619.2 67.9 596 96Q559.4 138.1 529.5 190.3Q524 200 534.2 203.4L543.8 206.6Q554 210 563.2 204.1Z"/><path class="region-fur" d="M581.5 163Q609.2 136.5 622 100Q627.3 88.1 636 80.6Q646 74 634.2 75.2Q615.8 79.2 602 96Q576.4 125.3 557.5 161.2Q554 168 561.5 168L568.5 168Q576 168 581.5 163Z"/></g>
+  <path class="region-accent" d="M483.1 184.9Q472.5 121.2 494 64Q501.4 41.8 495.7 24Q490 12 502.1 17.3Q532.3 34.1 534 78Q535.8 137.7 539 186.5Q540 200 525 200L501 200Q486 200 483.1 184.9Z"/>
+  <path class="region-fur" d="M502.9 154.1Q494.7 107 506 58Q512 40 520 58Q529.4 108.8 522.9 154.3Q522 160 515.9 160L510.1 160Q504 160 502.9 154.1Z"/>
   <circle class="region-fur" cx="512" cy="330" r="194"/>
-  <path class="region-accent" d="M330 368 q-36 4 -54 32 q26 10 48 0 q-18 20 -22 46 q32 -6 48 -30 z"/>
-  <path class="region-accent" d="M694 368 q36 4 54 32 q-26 10 -48 0 q18 20 22 46 q-32 -6 -48 -30 z"/>
+  <path class="region-accent" d="M315.3 370.8Q297 376.1 284.6 389Q276 400 290.7 404.1Q301.2 405.9 311 404.1Q324 400 315 411.8Q308.8 421.2 305.4 431.8Q302 446 316.7 442Q331 436.7 341.2 426.7Q350 416 344.2 402.2L335.8 381.8Q330 368 315.3 370.8Z"/>
+  <path class="region-accent" d="M708.7 370.8Q727 376.1 739.4 389Q748 400 733.3 404.1Q722.8 405.9 713 404.1Q700 400 709 411.8Q715.2 421.2 718.6 431.8Q722 446 707.3 442Q693 436.7 682.8 426.7Q674 416 679.8 402.2L688.2 381.8Q694 368 708.7 370.8Z"/>
   <ellipse class="region-accent" cx="512" cy="356" rx="124" ry="108"/>
-  <path class="region-detail" d="M458 396 h108 q-14 36 -42 54 q-12 8 -24 0 q-28 -18 -42 -54 z"/>
-  <path class="region-detail" d="M480 450 q32 22 64 0 q-6 22 -32 26 q-26 -4 -32 -26 z"/>
+  <path class="region-detail" d="M473 396L551 396Q566 396 559.6 410.2Q546.2 435.8 524 450Q512 458 500 450Q477.8 435.8 464.4 410.2Q458 396 473 396Z"/>
+  <path class="region-detail" d="M492.4 456.9Q512 465.1 531.6 456.9Q544 450 538.5 461.8Q530.1 473.2 512 476Q493.9 473.2 485.5 461.8Q480 450 492.4 456.9Z"/>
+  <ellipse fill="#f2a0b3" opacity="0.55" cx="374" cy="404" rx="32" ry="18"/>
+  <ellipse fill="#f2a0b3" opacity="0.55" cx="650" cy="404" rx="32" ry="18"/>
 </svg>

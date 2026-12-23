@@ -1,17 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-fur{fill:var(--region-fur,#b0855a)}.region-accent{fill:var(--region-accent,#e8d5b5)}.region-detail{fill:var(--region-detail,#c98f3f)}</style>
+  <style>.region-fur{fill:var(--region-fur,#caa179)}.region-accent{fill:var(--region-accent,#f0dec1)}.region-detail{fill:var(--region-detail,#ce9952)}</style>
   <!-- Gryphon head: raptor beak with feline tufted ears, feathered cheek fluff, and brow feathers. -->
-  <path class="region-fur" d="M348 118 q-20 -34 -18 -62 q26 16 40 46 z"/>
-  <path class="region-fur" d="M676 118 q20 -34 18 -62 q-26 16 -40 46 z"/>
-  <path class="region-fur" d="M394 224 L338 92 Q400 108 452 170 Q420 194 394 224 Z"/>
-  <path class="region-fur" d="M630 224 L686 92 Q624 108 572 170 Q604 194 630 224 Z"/>
-  <path class="region-detail" d="M394 208 L362 122 Q404 138 434 176 Q412 190 394 208 Z"/>
-  <path class="region-detail" d="M630 208 L662 122 Q620 138 590 176 Q612 190 630 208 Z"/>
+  <g class="ear-l"><path class="region-fur" d="M342.9 108.8Q332 87.5 330.2 68.7Q330 56 341.6 64.3Q355.9 76.3 365.7 93.6Q370 102 362.5 107.4L355.5 112.6Q348 118 342.9 108.8Z"/><path class="region-fur" d="M388.1 210.2L343.9 105.8Q338 92 350.7 95.8Q399.1 112.3 441.1 157.7Q452 170 440.2 179.2Q420.9 194.9 404 212.9Q394 224 388.1 210.2Z"/><path class="region-detail" d="M388.8 193.9L367.2 136.1Q362 122 375.2 127.7Q402.4 141 424.1 164.4Q434 176 421.5 184.5Q412.8 190.8 404.8 197.9Q394 208 388.8 193.9Z"/></g>
+  <g class="ear-r"><path class="region-fur" d="M681.1 108.8Q692 87.5 693.8 68.7Q694 56 682.4 64.3Q668.1 76.3 658.3 93.6Q654 102 661.5 107.4L668.5 112.6Q676 118 681.1 108.8Z"/><path class="region-fur" d="M635.9 210.2L680.1 105.8Q686 92 673.3 95.8Q624.9 112.3 582.9 157.7Q572 170 583.8 179.2Q603.1 194.9 620 212.9Q630 224 635.9 210.2Z"/><path class="region-detail" d="M635.2 193.9L656.8 136.1Q662 122 648.8 127.7Q621.6 141 599.9 164.4Q590 176 602.5 184.5Q611.2 190.8 619.2 197.9Q630 208 635.2 193.9Z"/></g>
   <circle class="region-fur" cx="512" cy="330" r="200"/>
-  <path class="region-fur" d="M344 340 Q296 372 288 428 Q316 424 336 404 Q330 442 346 472 Q372 452 380 418 Q392 380 368 348 Z"/>
-  <path class="region-fur" d="M680 340 Q728 372 736 428 Q708 424 688 404 Q694 442 678 472 Q652 452 644 418 Q632 380 656 348 Z"/>
+  <path class="region-fur" d="M337 345Q301.3 371.8 290.8 413.7Q288 428 302.3 424.8Q314.4 420.9 324.8 413.5Q336 404 334.5 419.4Q333.6 440.7 340.3 459.2Q346 472 356.6 462.5Q373.8 444.5 380 418Q390.7 384.1 372.8 355Q368 348 359.8 345.3L352.2 342.7Q344 340 337 345Z"/>
+  <path class="region-fur" d="M687 345Q722.7 371.8 733.2 413.7Q736 428 721.7 424.8Q709.6 420.9 699.2 413.5Q688 404 689.5 419.4Q690.4 440.7 683.7 459.2Q678 472 667.4 462.5Q650.2 444.5 644 418Q633.3 384.1 651.2 355Q656 348 664.2 345.3L671.8 342.7Q680 340 687 345Z"/>
   <ellipse class="region-accent" cx="512" cy="380" rx="110" ry="86"/>
-  <path class="region-accent" d="M400 252 q40 -18 84 -6 l-6 22 q-40 -10 -74 4 z"/>
-  <path class="region-accent" d="M624 252 q-40 -18 -84 -6 l6 22 q40 -10 74 4 z"/>
-  <path class="region-detail" d="M458 392 h108 q2 40 -28 62 q-14 10 -20 24 q-6 -18 -20 -30 q-42 -28 -40 -56 z"/>
+  <path class="region-accent" d="M406.2 249.4Q439.9 236.3 476.4 244.1Q484 246 482 253.5L480 260.5Q478 268 470.1 266.2Q438.1 260.1 410.1 269.7Q404 272 402.6 265.2L401.4 258.8Q400 252 406.2 249.4Z"/>
+  <path class="region-accent" d="M617.8 249.4Q584.1 236.3 547.6 244.1Q540 246 542 253.5L544 260.5Q546 268 553.9 266.2Q585.9 260.1 613.9 269.7Q620 272 621.4 265.2L622.6 258.8Q624 252 617.8 249.4Z"/>
+  <path class="region-detail" d="M473 392L551 392Q566 392 565.6 406.9Q562.2 436.3 538 454Q528.8 460.6 523 468.9Q518 478 513.8 467.9Q507.9 456.5 498 448Q464 425.3 458.8 402.7Q458 392 473 392Z"/>
+  <ellipse fill="#f2a0b3" opacity="0.55" cx="374" cy="404" rx="32" ry="18"/>
+  <ellipse fill="#f2a0b3" opacity="0.55" cx="650" cy="404" rx="32" ry="18"/>
 </svg>

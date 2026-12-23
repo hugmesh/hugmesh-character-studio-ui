@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-fur{fill:var(--region-fur,#a6663d)}.region-accent{fill:var(--region-accent,#e0c08a)}.region-detail{fill:var(--region-detail,#6b4526)}</style>
+  <style>.region-fur{fill:var(--region-fur,#ca8c66)}.region-accent{fill:var(--region-accent,#efd19f)}.region-detail{fill:var(--region-detail,#856043)}</style>
   <!-- Kobold tail: thin whippy draconic tail drooping off the hip with a curled flick tip, pale underside bands and tiny back spikes -->
-  <ellipse class="region-fur" cx="640" cy="692" rx="36" ry="46" transform="rotate(-18 640 692)"/>
-  <path class="region-fur" d="M620 662 Q750 650 846 710 Q930 764 924 856 Q920 906 884 934 Q872 942 866 930 Q862 918 872 908 Q898 884 900 852 Q902 774 830 726 Q744 672 622 696 Z"/>
-  <path class="region-accent" d="M640 692 Q744 676 826 726 L812 744 Q740 700 644 714 Z"/>
-  <path class="region-accent" d="M846 742 Q898 782 898 846 L878 842 Q876 792 832 758 Z"/>
-  <path class="region-accent" d="M896 866 Q890 898 872 916 L886 926 Q906 906 914 872 Z"/>
-  <path class="region-detail" d="M636 648 l10 -20 l12 22 z"/>
-  <path class="region-detail" d="M700 656 l12 -22 l12 24 z"/>
-  <path class="region-detail" d="M780 676 l14 -20 l10 26 z"/>
-  <path class="region-detail" d="M846 716 l16 -16 l6 26 z"/>
-  <path class="region-detail" d="M872 936 l-6 26 l22 -12 z"/>
+  <path class="region-fur" d="M637.2 629C657.7 623.6 679.4 636.3 687.2 657.4C695.1 678.4 686.1 699.8 667.2 705.1C647.6 710.4 623.8 697.7 615.1 676.7C606.5 655.7 616.4 634.3 637.2 629Z"/>
+  <path class="region-fur" d="M641.8 640.2Q767 632.7 859 682.7Q943 729.7 937 809.7Q933 853.2 897 877.6Q885 884.5 879 874.1Q875 863.7 885 855Q911 834.1 913 806.2Q915 738.4 843 696.6Q760.9 651.8 644.1 668.8Q633 670.5 632.3 660.5L631.5 651Q630.8 640.9 641.8 640.2Z"/>
+  <path class="region-accent" d="M659.8 666.2Q756 655 833.1 693.6Q839 696.6 834.2 701.9L829.8 707Q825 712.3 819.2 709.3Q751.9 675.8 664.1 685.3Q657 686.2 655.6 679.7L654.2 673.5Q652.8 667 659.8 666.2Z"/>
+  <path class="region-accent" d="M864.7 714.6Q908.1 746.4 910.8 794.6Q911 801 904.2 799.8L897.8 798.7Q891 797.5 890.5 791.4Q886.2 754.9 850.9 728.6Q845 724.5 849.8 719.7L854.2 715.3Q859 710.5 864.7 714.6Z"/>
+  <path class="region-accent" d="M907.4 825Q901.6 845.3 888.7 858.4Q885 861.9 889.8 864.9L894.2 867.7Q899 870.6 902.8 867.1Q917.7 852.4 925.1 830.1Q927 823.6 920.9 821.9L915.1 820.2Q909 818.4 907.4 825Z"/>
+  <path class="region-detail" d="M652 622.8L655.4 617.3Q659 611.4 662.7 617.2L666.9 624Q671 630.5 663.3 629.9L655.3 629.3Q648.4 628.8 652 622.8Z"/>
+  <path class="region-detail" d="M717.1 629.2L720.9 623.1Q725 616.6 728.8 623.2L732.9 630.4Q737 637.5 728.8 636.9L720.7 636.3Q713 635.7 717.1 629.2Z"/>
+  <path class="region-detail" d="M797.8 647.2L802.2 641.6Q807 635.7 810.1 642.7L813.6 650.7Q817 658.3 808.8 656.6L800.4 654.7Q793 653.1 797.8 647.2Z"/>
+  <path class="region-detail" d="M864.4 683.2L869.6 678.7Q875 674 876.8 681L879 688.9Q881 696.6 873.6 693.7L865.7 690.6Q859 687.9 864.4 683.2Z"/>
+  <path class="region-detail" d="M883.2 885.9L881 894.2Q879 901.9 886.2 898.5L894.8 894.4Q901 891.5 895.6 887.4L890.4 883.5Q885 879.3 883.2 885.9Z"/>
 </svg>

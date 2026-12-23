@@ -1,20 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <style>.region-fur{fill:var(--region-fur,#6f5136)}.region-accent{fill:var(--region-accent,#d9c3a3)}.region-detail{fill:var(--region-detail,#3a2a22)}</style>
+  <style>.region-fur{fill:var(--region-fur,#a08268)}.region-accent{fill:var(--region-accent,#e8d3b5)}.region-detail{fill:var(--region-detail,#4f4049)}</style>
   <!-- Otter head: broad rounded skull with cheek bulges, tiny low-set round ears, wide blunt cream whisker muzzle, big rounded nose, dark whisker strokes fanning out -->
-  <circle class="region-fur" cx="352" cy="212" r="42"/>
-  <circle class="region-fur" cx="672" cy="212" r="42"/>
-  <circle class="region-detail" cx="352" cy="212" r="20"/>
-  <circle class="region-detail" cx="672" cy="212" r="20"/>
-  <path class="region-fur" d="M512 132 Q332 132 316 320 Q310 424 388 486 Q446 530 512 530 Q578 530 636 486 Q714 424 708 320 Q692 132 512 132 Z"/>
-  <path class="region-fur" d="M322 360 Q288 396 298 442 Q336 450 368 428 Z"/>
-  <path class="region-fur" d="M702 360 Q736 396 726 442 Q688 450 656 428 Z"/>
-  <path class="region-accent" d="M420 380 Q512 352 604 380 Q626 436 596 482 Q556 512 512 514 Q468 512 428 482 Q398 436 420 380 Z"/>
-  <path class="region-detail" d="M472 396 Q512 382 552 396 Q558 424 534 444 Q512 456 490 444 Q466 424 472 396 Z"/>
-  <path class="region-detail" d="M508 452 L516 452 L514 476 L510 476 Z"/>
-  <path class="region-detail" d="M446 414 L354 394 L446 424 Z"/>
-  <path class="region-detail" d="M448 438 L350 436 L448 448 Z"/>
-  <path class="region-detail" d="M446 460 L358 478 L446 470 Z"/>
-  <path class="region-detail" d="M578 414 L670 394 L578 424 Z"/>
-  <path class="region-detail" d="M576 438 L674 436 L576 448 Z"/>
-  <path class="region-detail" d="M578 460 L666 478 L578 470 Z"/>
+  <g class="ear-l"><circle class="region-fur" cx="352" cy="212" r="42"/><circle class="region-detail" cx="352" cy="212" r="20"/></g>
+  <g class="ear-r"><circle class="region-fur" cx="672" cy="212" r="42"/><circle class="region-detail" cx="672" cy="212" r="20"/></g>
+  <path class="region-fur" d="M512 132Q332 132 316 320Q310 424 388 486Q446 530 512 530Q578 530 636 486Q714 424 708 320Q692 132 512 132Z"/>
+  <path class="region-fur" d="M312.5 371.4Q293.8 397.3 296 428Q298 442 312.5 444Q335.1 445.3 355.4 435.4Q368 428 359.6 415.6L330.4 372.4Q322 360 312.5 371.4Z"/>
+  <path class="region-fur" d="M711.5 371.4Q730.2 397.3 728 428Q726 442 711.5 444Q688.9 445.3 668.6 435.4Q656 428 664.4 415.6L693.6 372.4Q702 360 711.5 371.4Z"/>
+  <path class="region-accent" d="M434.4 376Q512 356 589.6 376Q604 380 608.9 394.4Q622.1 442 596 482Q556 512 512 514Q468 512 428 482Q401.9 442 415.1 394.4Q420 380 434.4 376Z"/>
+  <path class="region-detail" d="M486.2 391.9Q512 386.1 537.8 391.9Q552 396 553.1 409.5Q552 429 534 444Q512 456 490 444Q472 429 470.9 409.5Q472 396 486.2 391.9Z"/>
+  <path class="region-detail" d="M510.7 452L513.3 452Q516 452 515.8 454.7L514.1 474.6Q514 476 512.6 476L511.4 476Q510 476 509.9 474.6L508.2 454.7Q508 452 510.7 452Z"/>
+  <path class="region-detail" d="M442.7 413.3L368.7 397.2Q354 394 368.3 398.7L442.8 422.9Q446 424 446 420.6L446 417.4Q446 414 442.7 413.3Z"/>
+  <path class="region-detail" d="M444.6 437.9L365 436.3Q350 436 364.9 437.8L444.6 447.6Q448 448 448 444.6L448 441.4Q448 438 444.6 437.9Z"/>
+  <path class="region-detail" d="M442.7 460.7L372.7 475Q358 478 372.9 476.6L442.6 470.3Q446 470 446 466.6L446 463.4Q446 460 442.7 460.7Z"/>
+  <path class="region-detail" d="M581.3 413.3L655.3 397.2Q670 394 655.7 398.7L581.2 422.9Q578 424 578 420.6L578 417.4Q578 414 581.3 413.3Z"/>
+  <path class="region-detail" d="M579.4 437.9L659 436.3Q674 436 659.1 437.8L579.4 447.6Q576 448 576 444.6L576 441.4Q576 438 579.4 437.9Z"/>
+  <path class="region-detail" d="M581.3 460.7L651.3 475Q666 478 651.1 476.6L581.4 470.3Q578 470 578 466.6L578 463.4Q578 460 581.3 460.7Z"/>
+  <ellipse fill="#f2a0b3" opacity="0.55" cx="374" cy="404" rx="32" ry="18"/>
+  <ellipse fill="#f2a0b3" opacity="0.55" cx="650" cy="404" rx="32" ry="18"/>
 </svg>
