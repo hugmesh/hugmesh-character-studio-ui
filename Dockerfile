@@ -16,6 +16,8 @@ COPY . .
 # carried this as an UNCOMMITTED local edit; committed here so a clean clone
 # builds a working image.
 RUN npm run build:character-studio -- --base-href=/character-studio/
+# The user's 2D character for other pages (Go live), as one plain script.
+RUN npm run build:talking-figure
 
 # ---- serve ----
 FROM nginxinc/nginx-unprivileged:1.27-alpine
