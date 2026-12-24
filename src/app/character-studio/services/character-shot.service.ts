@@ -4,17 +4,26 @@ import { SlotTransform, VnCharacter, clampSlotTransform } from '../models/vn-cha
 import { DEFAULT_LIFE, LOOP_SECONDS } from '../rig/life';
 import { Box, boxCenter } from '../rig/rig-fit';
 import { FaceBox, FaceMap, writeFace } from '../util/face-map';
+import { Viseme } from '../lipsync/viseme';
 import { svgToCanvas, svgToPngBlob } from '../util/svg-export.util';
 import { MOUTH_SLOT, SvgRigService } from './svg-rig.service';
 
 /** `full` is the whole canvas with its backdrop; the others are cut-outs. */
 export type Framing = 'full' | 'face' | 'bust' | 'body';
 
+/** One moment of a talking figure; `half` and `open` go over `shut` at `at`. */
+export interface TalkingFrame {
+  shut: HTMLCanvasElement;
+  half: HTMLCanvasElement | null;
+  open: HTMLCanvasElement | null;
+  at: Box | null;
+}
+
 const BACKDROP = 'backdrop';
 /** What a head on its own is made of, bottom layer first. */
 const HEAD_SLOTS = ['head', 'ears', 'feature', 'brows', 'eyes', 'mouth', 'hair', 'accessory'];
 /** Ten pictures a second is enough for breathing and hopping, and keeps a sticker small. */
-const FRAME_COUNT = 32;
+export const FRAME_COUNT = 32;
 export const FRAME_MS = (LOOP_SECONDS * 1000) / FRAME_COUNT;
 /** An eye flatter than this is drawn shut, and a shut eye does not blink. */
 const OPEN_EYE = 0.55;
@@ -53,6 +62,33 @@ export class CharacterShotService {
       const clock = { at: (i * LOOP_SECONDS) / FRAME_COUNT, frozen: true };
       yield await svgToCanvas(await this.rig.compose(def, pack, expressionSlots, { view, omit, clock }), size, size);
     }
+  }
+
+  /**
+   * The same round, `FRAME_MS` apart, for somebody who talks: the whole figure
+   * with its mouth shut, and only the patch around the mouth for the two open
+   * shapes. (Three full rounds would hold three times the memory.)
+   */
+  async *talking(
+    def: VnCharacter, pack: PartManifest, expressionSlots: Record<string, string>, framing: Framing, size: number,
+  ): AsyncGenerator<TalkingFrame> {
+    const { view, omit } = await this.framed(def, pack, expressionSlots, framing);
+    const mouthBox = await this.mouthArea(def, pack, expressionSlots);
+    const at = mouthBox && patchAround(mouthBox.placed, view, size);
+    for (let i = 0; i < FRAME_COUNT; i++) {
+      const clock = { at: (i * LOOP_SECONDS) / FRAME_COUNT, frozen: true };
+      const draw = async (viseme: Viseme) => svgToCanvas(await this.rig.compose(
+        def, pack, expressionSlots, { view, omit, clock, viseme, mouthBox: mouthBox?.art ?? null }), size, size);
+      const shut = await draw('closed');
+      yield { shut, at, half: at && cut(await draw('half'), at), open: at && cut(await draw('open'), at) };
+    }
+  }
+
+  private async mouthArea(
+    def: VnCharacter, pack: PartManifest, slots: Record<string, string>,
+  ): Promise<{ art: Box; placed: Box } | null> {
+    const art = (await this.rig.boundsOf(MOUTH_SLOT, def, pack, slots))?.box;
+    return art ? { art, placed: placed(art, art, def.slotTransforms?.[MOUTH_SLOT]) } : null;
   }
 
   private async framed(
@@ -152,6 +188,26 @@ export class CharacterShotService {
     return at && at[3] > 250
       ? `#${[at[0], at[1], at[2]].map(v => v.toString(16).padStart(2, '0')).join('')}` : null;
   }
+}
+
+/** The pixels a talking mouth can reach: open it is almost twice as tall, and the head sways. */
+function patchAround(mouth: Box, view: Box, size: number): Box {
+  const k = size / view.w;
+  const x = Math.max(0, Math.floor((mouth.x - mouth.w * 0.4 - view.x) * k));
+  const y = Math.max(0, Math.floor((mouth.y - mouth.h * 1.5 - view.y) * k));
+  return {
+    x, y,
+    w: Math.min(size - x, Math.ceil(mouth.w * 1.8 * k)),
+    h: Math.min(size - y, Math.ceil(mouth.h * 4 * k)),
+  };
+}
+
+function cut(from: HTMLCanvasElement, at: Box): HTMLCanvasElement {
+  const patch = document.createElement('canvas');
+  patch.width = at.w;
+  patch.height = at.h;
+  patch.getContext('2d')!.drawImage(from, -at.x, -at.y);
+  return patch;
 }
 
 function whole(pack: PartManifest): Box {

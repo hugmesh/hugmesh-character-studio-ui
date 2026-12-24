@@ -184,6 +184,8 @@ face proportions as the platform's companion 3D avatar project, so a character's
 
 - `npm ci` — install (Angular 22 / native-federation; npm only).
 - `npm run build:character-studio` — production federation build.
+- `npm run build:talking-figure` — after the build: `talking-figure.js`, one plain script that lets another
+  page draw the signed-in user's 2D character, breathing and talking (`src/talking-figure/`). Go live uses it.
 - `npm start` — standalone dev server on `:4209`.
 - `npm test` — Karma/Jasmine unit tests (`ng test character-studio --watch=false
   --browsers=ChromeHeadlessCI`); 150 specs in 22 spec files, covering the
