@@ -3,7 +3,9 @@
 # Built + deployed only when the OPTIONAL character-studio mesh feature is enabled.
 
 # ---- build ----
-FROM node:24-alpine AS build
+# The build stage runs on the builder's own processor: what it makes (a jar or static
+# files) is the same for every architecture. Only the final stage is per platform.
+FROM --platform=$BUILDPLATFORM node:24-alpine AS build
 WORKDIR /app
 COPY package.json package-lock.json* ./
 RUN npm ci --no-audit --no-fund
