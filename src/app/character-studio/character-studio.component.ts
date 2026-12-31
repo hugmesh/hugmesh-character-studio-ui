@@ -1,6 +1,7 @@
 import { Component, OnDestroy, OnInit, computed, effect, inject, signal } from '@angular/core';
 import { AssetManifestService } from './services/asset-manifest.service';
 import { CharacterBffService } from './services/character-bff.service';
+import { CharacterShotService } from './services/character-shot.service';
 import { CharacterStateService } from './services/character-state.service';
 import { StudioCanvasComponent } from './canvas/studio-canvas.component';
 import { PackPickerComponent } from './pack-picker/pack-picker.component';
@@ -115,6 +116,10 @@ export class CharacterStudioComponent implements OnInit, OnDestroy {
    */
   private lastPersisted: string | null = null;
   private saveTimer: ReturnType<typeof setTimeout> | null = null;
+  private previewTimer: ReturnType<typeof setTimeout> | undefined;
+  private readonly shots = inject(CharacterShotService);
+  /** True while the character is being saved as another one. */
+  readonly adding = signal(false);
   /**
    * The autosave write chain while one is running, else null — the in-flight
    * guard. Every save goes through {@link saveNow}, which serializes on this so
@@ -383,7 +388,7 @@ export class CharacterStudioComponent implements OnInit, OnDestroy {
       return false;
     }
     try {
-      await this.characterBff.saveDefinition(def);
+      this.keepPreview(await this.characterBff.saveDefinition(def), def);
       this.lastPersisted = serialized;
       // This pack now owns the save — switching away is a browse from here on.
       this.persistedPackId.set(def.packId);
@@ -478,7 +483,8 @@ export class CharacterStudioComponent implements OnInit, OnDestroy {
       saved = null;
     }
     // Nothing on the server: this browser may hold what could not be saved there.
-    saved ??= this.localCopy.load();
+    const fromHere = saved ? null : this.localCopy.load();
+    saved ??= fromHere;
     if (!saved) {
       return;
     }
@@ -516,6 +522,49 @@ export class CharacterStudioComponent implements OnInit, OnDestroy {
     this.status.set(
       `Loaded ${pack.slots.length} slot(s) from “${pack.displayName}”. Restored your saved character.`,
     );
+    if (fromHere) {
+      // The account does not have it yet: hand it over now, not at the next edit.
+      this.lastPersisted = '';
+      void this.saveNow();
+    }
+  }
+
+  /** Keep the character on screen beside the one it was made from, under its own name. */
+  async saveAsAnother(name: string): Promise<void> {
+    const label = name.trim();
+    if (!label || this.adding()) {
+      return;
+    }
+    this.adding.set(true);
+    try {
+      // The character it was made from keeps its last edit.
+      this.flushPendingSave();
+      await this.saving;
+      const def = { ...this.state.character()!, name: label.slice(0, 120) };
+      this.keepPreview(await this.characterBff.addCharacter(def), def);
+      // Only now: a rename before this would have renamed the one it was made from.
+      this.lastPersisted = JSON.stringify(def);
+      this.state.rename(label);
+      this.persistedPackId.set(def.packId);
+      this.saveState.set('saved');
+      this.status.set(`Saved as “${label}”. You are working on it now.`);
+    } catch {
+      this.status.set('It was not saved as another character. You may have as many as you can keep, or be signed out.');
+    } finally {
+      this.adding.set(false);
+    }
+  }
+
+  /** Draw the picture for the page with all characters, once the edits have paused. */
+  private keepPreview(id: string | undefined, def: VnCharacter): void {
+    clearTimeout(this.previewTimer);
+    const pack = this.pack();
+    if (!id || !pack || pack.packId !== def.packId) {
+      return;
+    }
+    this.previewTimer = setTimeout(() => {
+      this.shots.shot(def, pack, {}, 'bust', 256).then(png => this.characterBff.savePreview(id, png), () => undefined);
+    }, 2000);
   }
 
   /**

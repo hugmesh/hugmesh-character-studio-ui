@@ -24,6 +24,10 @@ export class CharacterStateService {
 
   /** The live character definition (null until {@link init}). */
   readonly character = this._character.asReadonly();
+
+  rename(name: string): void {
+    this._character.update(c => (c ? { ...c, name: name.slice(0, 120) } : c));
+  }
   readonly pack = this._pack.asReadonly();
   readonly expressions = this._expressions.asReadonly();
 
