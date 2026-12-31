@@ -26,8 +26,6 @@ describe('StickerMakerComponent', () => {
     canvas.getContext('2d')!.fillRect(8, 8, 40, 48);
     const png = await new Promise<Blob>(r => canvas.toBlob(b => r(b!), 'image/png'));
     const shot = spyOn(TestBed.inject(CharacterShotService), 'shot').and.resolveTo(await writeFace(png, face));
-    spyOn(TestBed.inject(CharacterShotService), 'drawing').and.resolveTo(
-      '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect x="8" y="8" width="40" height="48"/></svg>');
     const fixture = TestBed.createComponent(StickerMakerComponent);
     fixture.componentRef.setInput('pack', pack);
     fixture.detectChanges();
@@ -43,29 +41,6 @@ describe('StickerMakerComponent', () => {
     for (const tile of maker.tiles()) {
       expect(readFace(await tile.blob.arrayBuffer())).withContext(tile.title).not.toBeNull();
     }
-  });
-
-  it('makes a still one a drawing that looks like its picture, and saves both', async () => {
-    const { maker } = await create();
-    await maker.makeAll();
-    const [{ id }] = maker.tiles();
-    await maker.onCaption(id, { target: { value: 'a <b> & c' } } as unknown as Event);
-    const [tile] = maker.tiles();
-    expect(tile.svg!.type).toBe('image/svg+xml');
-    const pixels = async (blob: Blob) => {
-      const image = new Image();
-      image.src = URL.createObjectURL(blob);
-      await image.decode();
-      const ctx = new OffscreenCanvas(128, 128).getContext('2d')!;
-      ctx.drawImage(image, 0, 0, 128, 128);
-      return ctx.getImageData(0, 0, 128, 128).data;
-    };
-    const [drawn, picture] = [await pixels(tile.svg!), await pixels(tile.blob)];
-    const off = drawn.reduce((n, v, i) => n + (Math.abs(v - picture[i]) > 60 ? 1 : 0), 0) / drawn.length;
-    expect(off).withContext('share of the picture that differs').toBeLessThan(0.03);
-    const upload = spyOn(TestBed.inject(StickerPackService), 'upload').and.resolveTo({ ok: true, message: '' });
-    await maker.save(tile);
-    expect(upload).toHaveBeenCalledOnceWith('neutral', tile.blob, tile.svg);
   });
 
   it('makes moving ones that play in a loop, trimmed as one picture', async () => {
@@ -85,7 +60,7 @@ describe('StickerMakerComponent', () => {
     maker.moving.set(true);
     await maker.makeAll();
     const [tile] = maker.tiles();
-    const decoder = new ImageDecoder({ data: await tile.blob.arrayBuffer(), type: 'image/gif' });
+    const decoder = new ImageDecoder({ data: await tile.blob.arrayBuffer(), type: 'image/png' });
     await decoder.tracks.ready;
     await decoder.completed;
     expect(decoder.tracks.selectedTrack!.frameCount).toBe(2);

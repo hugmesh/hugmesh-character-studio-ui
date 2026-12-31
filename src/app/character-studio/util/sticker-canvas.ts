@@ -1,6 +1,5 @@
+import { Frame, encodeApng } from './apng';
 import { FaceBox, FaceMap, readFace, writeFace } from './face-map';
-import { encodeGif } from './gif';
-import { Frame } from './palette';
 
 /**
  * Turns a transparent PNG of a character into a finished sticker: trimmed to
@@ -68,7 +67,7 @@ export async function renderMovingSticker(sources: readonly Blob[], style: Stick
     for (;;) {
       const frames: Frame[] = images.map(image =>
         context(draw(image, { ...style, size }, box).canvas).getImageData(0, 0, size, size));
-      const blob = encodeGif(frames, frameMs);
+      const blob = await encodeApng(frames, frameMs);
       if (blob.size <= STICKER_MAX_BYTES || size <= 128) {
         return blob;
       }
@@ -113,8 +112,7 @@ function drawnBox(images: readonly ImageBitmap[]): Bounds {
   return box;
 }
 
-/** Where everything goes on the finished sticker. */
-function layout(style: StickerStyle, box: Bounds) {
+function draw(image: ImageBitmap, style: StickerStyle, box: Bounds): Drawing {
   const { size } = style;
   const caption = style.caption.trim().slice(0, MAX_CAPTION);
   const edge = style.outline ? Math.round(size * 0.022) : 0;
@@ -127,41 +125,6 @@ function layout(style: StickerStyle, box: Bounds) {
   const h = box.h * scale;
   const x = (size - w) / 2;
   const y = margin + (room.h - h) / 2;
-  return { size, caption, edge, scale, x, y, w, h, captionY: size - margin - captionSpace * 0.42 };
-}
-
-/**
- * The same finish as `renderSticker` for a drawing: it stays sharp at any size.
- * `picture` is the drawing as a PNG, which shows what of it is drawn on.
- */
-export async function renderStickerSvg(drawing: string, picture: Blob, style: StickerStyle): Promise<Blob> {
-  const image = await createImageBitmap(picture);
-  const box = drawnBox([image]);
-  const { size, caption, edge, scale, x, y, captionY } = layout(style, box);
-  const side = image.width * scale;
-  image.close();
-  const n = (v: number) => String(Math.round(v * 100) / 100);
-  const figure = drawing.replace(/^<svg /,
-    `<svg x="${n(x - box.x * scale)}" y="${n(y - box.y * scale)}" width="${n(side)}" height="${n(side)}" `);
-  // Widened, then blurred and cut hard again, or its corners would be square.
-  const filter = edge ? `<defs><filter id="hug-edge" filterUnits="userSpaceOnUse" x="0" y="0" width="${size}" height="${size}">`
-    + `<feMorphology in="SourceAlpha" operator="dilate" radius="${n(edge * 0.7)}"/><feGaussianBlur stdDeviation="${n(edge * 0.3)}"/>`
-    + '<feComponentTransfer result="shape"><feFuncA type="linear" slope="10" intercept="-1.5"/></feComponentTransfer>'
-    + '<feFlood flood-color="#fff"/><feComposite in2="shape" operator="in" result="edge"/>'
-    + '<feMerge><feMergeNode in="edge"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>' : '';
-  let words = '';
-  if (caption) {
-    const px = captionSize(context(canvas(1, 1)), caption, size);
-    words = `<text x="${size / 2}" y="${n(captionY)}" text-anchor="middle" dominant-baseline="central" `
-      + `style="font:700 ${px}px ${CAPTION_FONT};fill:#1d1a2b;stroke:#fff;stroke-width:${n(px * 0.28)};stroke-linejoin:round;paint-order:stroke">`
-      + `${caption.replace(/[&<>]/g, c => `&#${c.charCodeAt(0)};`)}</text>`;
-  }
-  return new Blob([`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${size} ${size}" width="${size}" height="${size}">`
-    + `${filter}<g${edge ? ' filter="url(#hug-edge)"' : ''}>${figure}${words}</g></svg>`], { type: 'image/svg+xml' });
-}
-
-function draw(image: ImageBitmap, style: StickerStyle, box: Bounds): Drawing {
-  const { size, caption, edge, scale, x, y, w, h, captionY } = layout(style, box);
 
   const place = ([bx, by, bw, bh]: FaceBox): FaceBox => [
     ((bx * image.width - box.x) * scale + x) / size, ((by * image.height - box.y) * scale + y) / size,
@@ -172,7 +135,7 @@ function draw(image: ImageBitmap, style: StickerStyle, box: Bounds): Drawing {
   figureCtx.imageSmoothingQuality = 'high';
   figureCtx.drawImage(image, box.x, box.y, box.w, box.h, x, y, w, h);
   if (caption) {
-    drawCaption(figureCtx, caption, size, captionY);
+    drawCaption(figureCtx, caption, size, size - margin - captionSpace * 0.42);
   }
   if (!edge) {
     return { canvas: figure, place };
@@ -196,23 +159,16 @@ function draw(image: ImageBitmap, style: StickerStyle, box: Bounds): Drawing {
   return { canvas: out, place };
 }
 
-const CAPTION_FONT = "system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif";
-
-/** Sets the font on `ctx` as well. */
-function captionSize(ctx: CanvasRenderingContext2D, text: string, size: number): number {
+function drawCaption(ctx: CanvasRenderingContext2D, text: string, size: number, y: number): void {
   let px = Math.round(size * 0.13);
-  ctx.font = `700 ${px}px ${CAPTION_FONT}`;
+  const font = (n: number) => `700 ${n}px system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif`;
+  ctx.font = font(px);
   const width = ctx.measureText(text).width;
   const room = size * 0.88;
   if (width > room) {
     px = Math.max(10, Math.floor((px * room) / width));
-    ctx.font = `700 ${px}px ${CAPTION_FONT}`;
+    ctx.font = font(px);
   }
-  return px;
-}
-
-function drawCaption(ctx: CanvasRenderingContext2D, text: string, size: number, y: number): void {
-  const px = captionSize(ctx, text, size);
   ctx.textAlign = 'center';
   ctx.textBaseline = 'middle';
   ctx.lineJoin = 'round';
