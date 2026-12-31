@@ -35,6 +35,16 @@
         (click)="surpriseMe()"
       >Surprise me</button>
     </div>
+    @if (state.character(); as c) {
+      <div class="studio-header" role="group" aria-label="This character and your others">
+        <label>Name
+          <input #cname type="text" maxlength="120" autocomplete="off" data-testid="cs-name" [value]="c.name"
+                 (change)="state.rename(cname.value.trim() || c.name)" /></label>
+        <button type="button" data-testid="cs-save-another" [disabled]="adding()"
+                (click)="saveAsAnother(cname.value === c.name ? c.name + ' 2' : cname.value)">Save as another character</button>
+        <a href="/user/characters" data-testid="cs-all">All my characters and stickers</a>
+      </div>
+    }
     <!-- Browsing another art set: the studio saves ONE character, so while the
          open pack is not the one holding it, nothing is written and the save is
          left alone. Says where the save is and offers the explicit swap. -->
