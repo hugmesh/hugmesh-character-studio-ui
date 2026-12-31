@@ -45,6 +45,14 @@ export class CharacterShotService {
     return this.noted(png, def, pack, expressionSlots, view);
   }
 
+  /** The drawing `shot` takes its picture of. */
+  async drawing(
+    def: VnCharacter, pack: PartManifest, expressionSlots: Record<string, string>, framing: Framing,
+  ): Promise<string> {
+    const { view, omit } = await this.framed(def, pack, expressionSlots, framing);
+    return this.rig.compose(def, pack, expressionSlots, { view, omit });
+  }
+
   /**
    * One round of its movements as separate pictures, `FRAME_MS` apart: played
    * on repeat they loop without a jump.

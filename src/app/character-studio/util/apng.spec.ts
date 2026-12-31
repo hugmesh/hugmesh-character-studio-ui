@@ -1,4 +1,5 @@
-import { Frame, encodeApng } from './apng';
+import { encodeApng } from './apng';
+import { Frame } from './palette';
 
 function frame(paint: (x: number, y: number) => [number, number, number, number], width = 16, height = 8): Frame {
   const data = new Uint8ClampedArray(width * height * 4);
