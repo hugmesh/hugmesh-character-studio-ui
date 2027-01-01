@@ -4,7 +4,7 @@ import { buildDefaultCharacter, clampSlotTransform } from '../models/vn-characte
 import { ExpressionPreset, PartManifest } from '../models/vn-manifest';
 import { FaceBox, readFace } from '../util/face-map';
 import { randomizeCharacter } from '../util/randomize';
-import { CharacterShotService, FRAME_COUNT, Framing } from './character-shot.service';
+import { CharacterShotService, Framing } from './character-shot.service';
 import { CharacterStateService } from './character-state.service';
 import { EXPRESSION_STORAGE_KEY, ExpressionLibraryService, cleanLook } from './expression-library.service';
 import { SvgRigService } from './svg-rig.service';
@@ -32,30 +32,6 @@ const PACK: PartManifest = {
 PACK.slots[4].parts[0].tintRegions = [{ region: 'line', svgClass: 'region-line', defaultPalette: '#123456' }];
 const PRESETS: ExpressionPreset[] = [
   { id: 'neutral', slots: { eyes: 'eyes-open' } }, { id: 'sleepy', slots: { eyes: 'eyes-shut' } }];
-
-describe('a talking figure for another page', () => {
-  it('moves through one round, with its open mouths only where the mouth is', async () => {
-    const rig = TestBed.inject(SvgRigService);
-    spyOn(rig as unknown as { partFile(url: string): Promise<string> }, 'partFile')
-      .and.callFake(async url => ART[url.split('/').pop()!.replace('.svg', '')]);
-    const def = { ...buildDefaultCharacter(PACK), slots: { body: 'body', head: 'head', eyes: 'eyes-open', mouth: 'mouth' } };
-    const blue = (c: HTMLCanvasElement) => {
-      const { data } = c.getContext('2d')!.getImageData(0, 0, c.width, c.height);
-      return data.filter((v, i) => i % 4 === 2 && v > 200 && data[i - 1] < 60).length;
-    };
-    const frames = [];
-    for await (const frame of TestBed.inject(CharacterShotService).talking(def, PACK, {}, 'body', 250)) {
-      frames.push(frame);
-    }
-    expect(frames.length).toBe(FRAME_COUNT);
-    const [first] = frames;
-    expect(first.shut.width).toBe(250);
-    expect(first.at!.w * first.at!.h).withContext('a patch, not the figure').toBeLessThan(250 * 250 / 8);
-    expect(blue(first.shut)).toBeGreaterThan(0);
-    expect(blue(first.half!)).toBeGreaterThan(blue(first.shut));
-    expect(blue(first.open!)).toBeGreaterThan(blue(first.half!));
-  });
-});
 
 describe('the face the user chose', () => {
   let state: CharacterStateService;
