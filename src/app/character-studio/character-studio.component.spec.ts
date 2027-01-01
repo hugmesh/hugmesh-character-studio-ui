@@ -4,7 +4,6 @@ import { AssetManifestService } from './services/asset-manifest.service';
 import { CharacterBffService } from './services/character-bff.service';
 import { CharacterStateService } from './services/character-state.service';
 import { LocalCopyService } from './services/local-copy.service';
-import { CharacterShotService } from './services/character-shot.service';
 import { SvgRigService } from './services/svg-rig.service';
 import { PartManifest } from './models/vn-manifest';
 import { VnCharacter } from './models/vn-character';
@@ -748,48 +747,5 @@ describe('CharacterStudioComponent — character persistence wiring', () => {
 
     expect(saveSpy.calls.count()).toBe(2);
     expect(component.saveState()).toBe('saved');
-  }));
-
-  it('hands the character this browser kept to the account as soon as it can', fakeAsync(() => {
-    TestBed.inject(LocalCopyService).save(savedA);
-    create();
-    tick(3000); flushMicrotasks();
-    expect(saveSpy).toHaveBeenCalledOnceWith(jasmine.objectContaining({ name: savedA.name }));
-    expect(TestBed.inject(LocalCopyService).load()).toBeNull();
-  }));
-
-  it('saves as another character, and leaves the first one with its last edit', fakeAsync(() => {
-    loadActiveSpy.and.resolveTo(savedA);
-    const add = spyOn(bff, 'addCharacter').and.resolveTo(undefined);
-    const component = create();
-    state.setPalette('fur', '#00ff00'); fixture.detectChanges();
-    void component.saveAsAnother('  Twin '); flushMicrotasks(); tick(3000); fixture.detectChanges(); flushMicrotasks();
-    expect(saveSpy).toHaveBeenCalledOnceWith(jasmine.objectContaining({ name: savedA.name, palette: { fur: '#00ff00' } }));
-    expect(add).toHaveBeenCalledOnceWith(jasmine.objectContaining({ name: 'Twin' }));
-    expect(state.character()!.name).toBe('Twin');
-    editAndSettle(() => state.setPalette('fur', '#0000ff'));
-    expect(saveSpy.calls.mostRecent().args[0].name).toBe('Twin');
-  }));
-
-  it('keeps the name when another character could not be saved', fakeAsync(() => {
-    loadActiveSpy.and.resolveTo(savedA);
-    spyOn(bff, 'addCharacter').and.rejectWith(new Error('422'));
-    const component = create();
-    void component.saveAsAnother('Twin'); flushMicrotasks(); tick(3000);
-    expect(state.character()!.name).toBe(savedA.name);
-    expect(component.status()).toContain('was not saved');
-    expect(saveSpy).not.toHaveBeenCalled();
-  }));
-
-  it('stores a small picture once the edits pause', fakeAsync(() => {
-    saveSpy.and.resolveTo('id-1');
-    const png = new Blob(['x']);
-    spyOn(TestBed.inject(CharacterShotService), 'shot').and.resolveTo(png);
-    const preview = spyOn(bff, 'savePreview').and.resolveTo();
-    create();
-    editAndSettle(() => state.setSlot('body', 'body_1'));
-    expect(preview).not.toHaveBeenCalled();
-    tick(3000); flushMicrotasks();
-    expect(preview).toHaveBeenCalledOnceWith('id-1', png);
   }));
 });

@@ -71,29 +71,10 @@ export class CharacterBffService {
     }
   }
 
-  /** Persist the active character definition (subject derived server-side); its id. */
-  saveDefinition(def: VnCharacter): Promise<string | undefined> {
-    return this.store('PUT', 'vn-character', def);
-  }
-
-  /** Keep this character beside the others, and use it from now on. */
-  addCharacter(def: VnCharacter): Promise<string | undefined> {
-    return this.store('POST', 'vn-characters', def);
-  }
-
-  /** The small picture for the page with all characters. That page works without it, so this never throws. */
-  async savePreview(id: string, png: Blob): Promise<void> {
-    await fetch(`${this.base}/vn-characters/${id}/preview`, {
+  /** Persist the active character definition (subject derived server-side). */
+  async saveDefinition(def: VnCharacter): Promise<void> {
+    const res = await fetch(`${this.base}/vn-character`, {
       method: 'PUT',
-      headers: { 'Content-Type': 'image/png' },
-      credentials: this.session.credentials,
-      body: png,
-    }).catch(() => undefined);
-  }
-
-  private async store(method: string, path: string, def: VnCharacter): Promise<string | undefined> {
-    const res = await fetch(`${this.base}/${path}`, {
-      method,
       headers: { 'Content-Type': 'application/json' },
       credentials: this.session.credentials,
       body: JSON.stringify(def),
@@ -101,7 +82,6 @@ export class CharacterBffService {
     if (!res.ok) {
       throw new Error(`saveDefinition ${res.status}`);
     }
-    return ((await res.json().catch(() => null)) as { id?: string } | null)?.id;
   }
 
   /**
