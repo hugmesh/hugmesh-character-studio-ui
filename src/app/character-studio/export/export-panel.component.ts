@@ -4,8 +4,7 @@ import { CharacterShotService, FRAME_MS } from '../services/character-shot.servi
 import { CharacterBffService, PlatformResult } from '../services/character-bff.service';
 import { SvgRigService } from '../services/svg-rig.service';
 import { PartManifest } from '../models/vn-manifest';
-import { encodeApng } from '../util/apng';
-import { Frame } from '../util/palette';
+import { Frame, encodeApng } from '../util/apng';
 import { saveBlob } from '../util/save-blob';
 import { safeFileName } from '../util/zip';
 
